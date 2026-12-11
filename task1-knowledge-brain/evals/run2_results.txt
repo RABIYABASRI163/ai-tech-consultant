@@ -1,0 +1,22 @@
+PASS | top1 how do I connect my outlook email account | top1 was: Connect An Email Account to Microsoft Outlook
+PASS | top1 how do I send emails through my gmail account | top1 was: How To Send Emails Through A Gmail Account
+PASS | top1 how do I edit an email template | top1 was: Managing and Editing Email Templates
+PASS | how do I add a signature to website emails | top1 was: Settings » General Settings Tab
+PASS | top1 how do I stop spam emails | top1 was: How to Prevent and Minimize Unwanted Spam Emails
+FAIL | I want my emails to also go to another inbox | top1 was: Emails » Email Outbox
+PASS | how do I turn on payment reminder emails for members | top1 was: Billing Reminder Email Templates
+PASS | my email setup is not working, what should I check | top1 was: Install Billing Reminder Email Settings - Dashboard Installer
+PASS | what placeholder codes can I put inside an email | top1 was: Account Dashboard » Update Profile
+PASS | I use google workspace and need to verify my account for email | top1 was: Email Forwarders
+FAIL | I want to change where my domain receives its mail | top1 was: Settings » Domain Manager » Mailboxes and Email Routing
+PASS | can two members share one email address | top1 was: Settings » Advanced Settings » Sign Ups & Billing
+FAIL | can I send one email to all my members at once | top1 was: Settings » Advanced Settings » Sign Ups & Billing
+FAIL | where do form submissions show up | top1 was: Admin Universal Search
+FAIL | why are my emails landing in spam | top1 was: Emails » Email Outbox
+FAIL | how do I see the emails sent to my leads | top1 was: Managing Leads From A Member's Perspective
+PASS | can I read my website email in another app | top1 was: How to Turn The Brilliant Directories Directory Website into a Mobile Application for Apple & Android
+PASS | top1 I use microsoft 365 and want to manage my website email there | top1 was: Manage Your Website's Email Accounts With Microsoft 365
+PASS | top1 how do I remove a member from my mailing list with code | top1 was: Unsubscribe API - Unsubscribe Members from Email Campaigns
+FAIL | what are the common questions about managing emails | top1 was: Emails » Email Accounts
+
+hit@1: 6/20   hit@5: 13/20

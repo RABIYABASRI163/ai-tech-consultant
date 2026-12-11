@@ -1,0 +1,22 @@
+PASS | top1 how do I connect my outlook email account | top1 was: Connect An Email Account to Microsoft Outlook
+PASS | top1 how do I send emails through my gmail account | top1 was: How To Send Emails Through A Gmail Account
+PASS | top1 how do I edit an email template | top1 was: Managing and Editing Email Templates
+PASS | how do I add a signature to website emails | top1 was: Emails » Email Templates » New Email Template
+PASS | top1 how do I stop spam emails | top1 was: How to Prevent and Minimize Unwanted Spam Emails
+FAIL | I want my emails to also go to another inbox | top1 was: Emails » Email Outbox
+PASS | how do I turn on payment reminder emails for members | top1 was: Billing Reminder Emails - From A Member's Perspective
+PASS | top1 my email setup is not working, what should I check | top1 was: Email Set Up (Troubleshooting)
+FAIL | what placeholder codes can I put inside an email | top1 was: Emails » Email Templates » New Email Template
+PASS | top1 I use google workspace and need to verify my account for email | top1 was: Verification For A G Suite Account (Gmail) For Email
+PASS | top1 I want to change where my domain receives its mail | top1 was: How To Change Email MX Records
+PASS | can two members share one email address | top1 was: Settings » Advanced Settings » Sign Ups & Billing
+FAIL | can I send one email to all my members at once | top1 was: Email Forwarders
+FAIL | where do form submissions show up | top1 was: Edit Form Settings » Developer Settings
+FAIL | why are my emails landing in spam | top1 was: How to Prevent and Minimize Unwanted Spam Emails
+PASS | how do I see the emails sent to my leads | top1 was: The Email Variables Used with the Leads Module
+PASS | top1 can I read my website email in another app | top1 was: How To Setup A Third Party Email Application To Access The Email Accounts
+PASS | top1 I use microsoft 365 and want to manage my website email there | top1 was: Manage Your Website's Email Accounts With Microsoft 365
+PASS | top1 how do I remove a member from my mailing list with code | top1 was: Unsubscribe API - Unsubscribe Members from Email Campaigns
+PASS | top1 what are the common questions about managing emails | top1 was: Email Management FAQ
+
+hit@1: 11/20   hit@5: 15/20

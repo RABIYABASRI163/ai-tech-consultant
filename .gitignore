@@ -1,0 +1,8 @@
+.env
+*.backup.json
+task1-knowledge-brain/ingestion/raw/
+task1-knowledge-brain/ingestion/articles/
+task1-knowledge-brain/retrieval/chunks*.json
+task1-knowledge-brain/retrieval/embeddings*.jsonl
+__pycache__/
+.env.txt

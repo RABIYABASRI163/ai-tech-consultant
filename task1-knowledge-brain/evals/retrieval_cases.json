@@ -1,0 +1,22 @@
+[
+  {"question": "how do I connect my outlook email account", "expected_title": "Connect An Email Account to Microsoft Outlook"},
+  {"question": "how do I send emails through my gmail account", "expected_title": "How To Send Emails Through A Gmail Account"},
+  {"question": "how do I edit an email template", "expected_title": "Managing and Editing Email Templates"},
+  {"question": "how do I add a signature to website emails", "expected_title": "How to Edit the Website Email Signature"},
+  {"question": "how do I stop spam emails", "expected_title": "How to Prevent and Minimize Unwanted Spam Emails"},
+  {"question": "I want my emails to also go to another inbox", "expected_title": "Email Forwarders"},
+  {"question": "how do I turn on payment reminder emails for members", "expected_title": "Billing Reminder Email Settings"},
+  {"question": "my email setup is not working, what should I check", "expected_title": "Email Set Up (Troubleshooting)"},
+  {"question": "what placeholder codes can I put inside an email", "expected_title": "Email Template Variables"},
+  {"question": "I use google workspace and need to verify my account for email", "expected_title": "Verification For A G Suite Account (Gmail) For Email"},
+  {"question": "I want to change where my domain receives its mail", "expected_title": "How To Change Email MX Records"},
+  {"question": "can two members share one email address", "expected_title": "Allowing Multiple Accounts Under Same Email Address"},
+  {"question": "can I send one email to all my members at once", "expected_title": "Can I Send A Mass Email Campaign Using Brilliant Directories?"},
+  {"question": "where do form submissions show up", "expected_title": "Emails » Forms Inbox"},
+  {"question": "why are my emails landing in spam", "expected_title": "Settings » Domain Manager » Emails and Sender Authentication"},
+  {"question": "how do I see the emails sent to my leads", "expected_title": "Leads » Lead Emails"},
+  {"question": "can I read my website email in another app", "expected_title": "How to Setup A Third Party Email Application To Access The Email Accounts"},
+  {"question": "I use microsoft 365 and want to manage my website email there", "expected_title": "Manage Your Website's Email Accounts With Microsoft 365"},
+  {"question": "how do I remove a member from my mailing list with code", "expected_title": "Unsubscribe API - Unsubscribe Members from Email Campaigns"},
+  {"question": "what are the common questions about managing emails", "expected_title": "Email Management FAQ"}
+]
