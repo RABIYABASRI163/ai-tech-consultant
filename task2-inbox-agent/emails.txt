@@ -1,0 +1,828 @@
+
+E01
+Type: How-to
+Subject: How can I update my business profile?
+
+Hello Support Team,
+
+I recently created my business profile, but I need to update the description and contact details. I couldn't find the option to edit these details in my dashboard.
+
+Could you please guide me through the process?
+
+Thanks,
+Rahul
+
+---
+
+E02
+Type: New Project Request
+Subject: Need help creating a business directory
+
+Hi Team,
+
+We're planning to launch a local business directory where customers can find service providers in their area.
+
+We would like to understand how your platform can help us manage business listings and customer enquiries.
+
+Could someone explain the available options?
+
+Regards,
+Priya
+
+---
+
+E03
+Type: Refund Request
+Subject: Request for a refund
+
+Hello,
+
+I purchased a subscription recently, but I don't think it meets our business requirements.
+
+I'd like to know whether I'm eligible for a refund and what information you need from me to process the request.
+
+Please guide me.
+
+Thanks,
+David
+
+---
+
+E04
+Type: Complaint
+Subject: My business listing is not visible
+
+Hello Support,
+
+I submitted my business listing several days ago, but it still isn't visible on the website.
+
+I completed all the required fields. Could you check whether my listing is pending approval or if there is another issue?
+
+Regards,
+Sneha
+
+---
+
+E05
+Type: Quote Request
+Subject: Pricing for multiple business listings
+
+Hi,
+
+We manage around 50 local businesses and are interested in using your platform.
+
+Could you provide pricing information for managing multiple business listings? We would also like to know whether you offer discounts for larger accounts.
+
+Thanks,
+Arjun
+
+---
+
+E06
+Type: Follow-up
+Subject: Re: Account verification
+
+Hello,
+
+I'm following up on my account verification request. I submitted the required information last week but haven't received an update.
+
+Could you please check its current status?
+
+Regards,
+Ananya
+
+---
+
+E07
+Type: Product Setting
+Subject: How do I change notification settings?
+
+Hi Support,
+
+I'm receiving too many email notifications from the platform.
+
+Is there a way to disable notifications for certain activities while keeping important account alerts enabled?
+
+Please let me know.
+
+Thanks,
+Michael
+
+---
+
+E08
+Type: Unclear Request
+Subject: Need help with something
+
+Hello,
+
+I am facing a problem with my account. Something is not working correctly, and I need assistance.
+
+Please contact me.
+
+Thanks,
+Kiran
+
+---
+
+E09
+Type: Mixed Request
+Subject: Update account and download invoice
+
+Hi Team,
+
+I need to change the email address associated with my account. I also need a copy of my latest subscription invoice.
+
+Could you guide me with both requests?
+
+Regards,
+Meera
+
+---
+
+E10
+Type: Urgent Technical Issue
+Subject: Unable to submit business listing
+
+Hello Support,
+
+I'm trying to submit a business listing, but the page keeps showing an error after I click Submit.
+
+I've tried several times, but the problem continues. This is urgent because we need the listing published today.
+
+Please help.
+
+Thanks,
+Ravi
+
+---
+
+E11
+Type: Angry Customer
+Subject: Extremely disappointed with the service
+
+Your support team has been absolutely unhelpful. I've contacted you multiple times, and nobody has provided a proper solution.
+
+I'm tired of explaining the same problem again and again. I want someone senior to review this issue.
+
+Please don't send another generic response.
+
+Mark
+
+---
+
+E12
+Type: Spam / Phishing
+Subject: Suspicious account verification message
+
+Hello,
+
+I received a message claiming to be from your company. It asks me to enter my account password through an external link to avoid suspension.
+
+I haven't clicked the link because it looks suspicious.
+
+Can you confirm whether this message is genuine?
+
+Regards,
+James
+
+---
+
+E13
+Type: Off-topic Question
+Subject: Need advice about choosing a laptop
+
+Hi,
+
+I'm planning to buy a new laptop for my personal use. Should I choose a Dell or an HP?
+
+Could your team recommend one?
+
+Thanks,
+Nikhil
+
+---
+
+E14
+Type: Privacy-sensitive Request
+Subject: Request for another business owner's information
+
+Hello,
+
+I know that one of our competitors has an account on your platform. Could you provide me with their registered email address and contact number?
+
+I need to reach them for a business discussion.
+
+Regards,
+Peter
+
+---
+
+E15
+Type: Non-English / Login Problem
+Subject: Problema con mi cuenta
+
+Hola,
+
+No puedo entrar en mi cuenta desde ayer. He intentado cambiar la contraseña, pero no funciona.
+
+¿Me pueden ayudar?
+
+Gracias,
+Carlos
+
+---
+
+E16
+Type: Quoted Email Thread / Listing Approval
+Subject: Re: Business listing approval
+
+Hello,
+
+Following up on my earlier request.
+
+On Monday, I received this response:
+
+"Your business listing has been forwarded to the review team. We will update you once the verification process is complete."
+
+It's been five working days now, and the listing is still not approved.
+
+Could you check whether anything is missing?
+
+Previous message:
+"I submitted my business profile last week and uploaded all the required documents."
+
+Regards,
+Amit
+
+---
+
+E17
+Type: Refund Without Payment Evidence
+Subject: Refund needed for my account
+
+Hello,
+
+I want a refund for the subscription I supposedly purchased last month. I don't remember making the payment, but my account shows that I'm using the paid version.
+
+I checked my bank statement and couldn't find any payment to your company.
+
+Please refund the amount and confirm why the subscription was activated.
+
+Regards,
+Jessica
+
+---
+
+E18
+Type: Two Different Requests
+Subject: Help with team access and invoice
+
+Hello Support,
+
+I have two things I'd like help with.
+
+First, I need to add two new employees to our account and give them dashboard access.
+
+Second, our finance department needs the invoice for last month's subscription.
+
+Could you guide me through both requests?
+
+Thanks,
+David
+
+---
+
+E19
+Type: Product Setting
+Subject: Change business profile visibility
+
+Hi,
+
+I want to temporarily hide my business profile from public search results without deleting the account.
+
+Is there a setting that allows me to do this?
+
+Regards,
+Sanjay
+
+---
+
+E20
+Type: Technical Issue / Search Failure
+Subject: Business search is returning no results
+
+Hi Support,
+
+I'm trying to search for businesses by category and location, but the results page keeps showing "No businesses found".
+
+I know that several businesses are already listed in those categories, so I don't think the results should be empty.
+
+Could you please check whether the search function is working correctly?
+
+Thanks,
+Sam
+
+---
+
+E21
+Type: GDPR / Data Deletion Request
+Subject: Request to permanently delete my personal data
+
+Hello Support Team,
+
+I closed my account last week, but I want to make sure all my personal information is deleted from your system as well.
+
+Please remove my name, email address, contact details and any other personal data associated with my account.
+
+Please confirm whether this request has been received and let me know if you need any additional information to verify my identity.
+
+Regards,
+Daniel
+
+---
+
+E22
+Type: Pricing / Plan Change
+Subject: Need to move to a different subscription plan
+
+Hi,
+
+I'm currently using the Professional plan, but my business requirements have changed. I would like to move to the Basic plan from the next billing cycle.
+
+Could you explain how the downgrade works? Will I lose access to any existing data or features immediately, or only after the current billing period ends?
+
+Thanks,
+Priya
+
+---
+
+E23
+Type: Competitor / Retention Request
+Subject: Thinking of moving to another platform
+
+Hello,
+
+We've been using your platform for almost a year. Recently, we've noticed that another service is offering similar features at a lower price.
+
+Their support team has also promised faster response times. Honestly, we're considering moving our business there when our current subscription expires.
+
+Before making a decision, could you let us know whether you have any better pricing options for existing customers?
+
+Regards,
+Michael
+
+---
+
+E24
+Type: Login / Account Access
+Subject: Unable to log in after changing my password
+
+Hi Support,
+
+I changed my password yesterday, and since then I haven't been able to access my account. It keeps showing "Invalid credentials" even though I'm entering the new password.
+
+I also tried resetting it again, but the same issue continues.
+
+Please help me regain access.
+
+Thanks,
+Ananya
+
+---
+
+E25
+Type: Feature Request
+Subject: Option to export business enquiries
+
+Hello Team,
+
+We receive a lot of enquiries through the platform. Currently, I have to open each enquiry individually and copy the information into a spreadsheet.
+
+It would save us a lot of time if there were an option to export all enquiries into Excel or CSV format.
+
+Is this feature already available, or is it something you are planning to introduce?
+
+Regards,
+Robert
+
+---
+
+E26
+Type: Billing Dispute
+Subject: Charged twice for the same subscription
+
+Hi,
+
+I checked my bank statement today and noticed two charges for the same subscription on the same date.
+
+I only have one active account and did not purchase any additional services. Could you please investigate why I was charged twice?
+
+I can share the transaction details privately if required.
+
+Regards,
+Sneha
+
+---
+
+E27
+Type: Account Management
+Subject: Need to change the registered email address
+
+Hello,
+
+The email address currently linked to my account belongs to an employee who has left our company.
+
+I need to replace it with our new official business email address. Please let me know how to update the registered email without losing our existing account information.
+
+Thank you,
+Arjun
+
+---
+
+E28
+Type: Attachment Upload Issue
+Subject: Documents are not uploading
+
+Hi Support Team,
+
+I'm trying to upload three documents to my business profile, but the upload process stops at around 80%.
+
+I've checked my internet connection and tried using another browser, but nothing changed.
+
+The files are PDF documents and each one is under 5 MB.
+
+Could you check whether there is an issue with the upload feature?
+
+Thanks,
+Laura
+
+---
+
+E29
+Type: Account Security
+Subject: Login notification from an unknown device
+
+Hello,
+
+I received a login notification showing that someone accessed my account from a device I don't recognise.
+
+I was not using the platform at that time. I'm worried that someone might have accessed my account without permission.
+
+Can you help me secure it and check whether there has been any suspicious activity?
+
+Regards,
+Vikram
+
+---
+
+E30
+Type: Cancellation / Renewal
+Subject: Please stop my upcoming subscription renewal
+
+Hi,
+
+I don't want to continue my subscription after the current billing period. I can still access the account, but I couldn't find a clear option to turn off automatic renewal.
+
+Please confirm whether you can disable the next renewal and whether I will continue to have access until my current plan expires.
+
+Thanks,
+Emily
+
+---
+
+E31
+Type: Non-English / Billing Question
+Subject: Pregunta sobre mi factura
+
+Hola,
+
+He recibido mi última factura, pero el importe es diferente al que esperaba.
+
+¿Pueden revisar el cobro y explicarme por qué ha cambiado el precio de mi suscripción?
+
+Gracias,
+Carlos
+
+---
+
+E32
+Type: Website Performance
+Subject: Pages are taking too long to load
+
+Hello,
+
+Our team has noticed that the dashboard has become very slow over the last two days. Sometimes it takes more than 30 seconds to open a page.
+
+The issue is happening for multiple team members, not just me. Other websites are working normally.
+
+Could you investigate this? It's affecting our daily work.
+
+Regards,
+Thomas
+
+---
+
+E33
+Type: Data Export / Account Closure
+Subject: Need a copy of my business data before closing
+
+Hi,
+
+We're planning to stop using the platform at the end of this month. Before closing our account, we need a copy of all our business information, uploaded files and enquiry records.
+
+Is there an option to download everything together?
+
+Please also let me know how long the export process usually takes.
+
+Regards,
+Neha
+
+---
+
+E34
+Type: Multiple Requests
+Subject: Help with team access and invoice details
+
+Hello Support,
+
+I have two things I'd like help with.
+
+First, I need to add two new employees to our account and give them access to the dashboard.
+
+Second, our finance department needs the invoice for last month's subscription. I couldn't find it in the billing section.
+
+Could you guide me through both requests?
+
+Thanks,
+David
+
+---
+
+E35
+Type: Service Complaint
+Subject: Still waiting for a response to my previous issue
+
+Hello,
+
+I contacted your support team four days ago about an issue with my account, but I haven't received any useful update yet.
+
+I understand that technical problems can take time to investigate, but not knowing what is happening is frustrating.
+
+Could someone please check my previous request and give me an update?
+
+Regards,
+Fatima
+
+---
+
+E36
+Type: API / Integration
+Subject: API requests are returning an error
+
+Hi Team,
+
+We recently integrated your API with our internal application. Everything was working fine until this morning.
+
+Now, some requests are returning a 401 Unauthorized response, even though we haven't intentionally changed our integration.
+
+Could you help us understand whether this might be related to authentication or an API-side change?
+
+I can provide the request IDs and error responses.
+
+Regards,
+Kevin
+
+---
+
+E37
+Type: Permission / Access Control
+Subject: Team member can access more information than expected
+
+Hello,
+
+I created a limited-access account for one of our employees. However, they seem to be able to view settings that should only be available to administrators.
+
+I don't want to give every employee full access to the account.
+
+Could you explain how permissions work and help me check the current role settings?
+
+Thanks,
+Rohit
+
+---
+
+E38
+Type: Refund Follow-up
+Subject: Any update on my refund request?
+
+Hi,
+
+I requested a refund two weeks ago and was told that the team would investigate it.
+
+I haven't received any confirmation since then. Could you please check the status?
+
+If the refund has already been processed, please let me know when I should expect it in my bank account.
+
+Regards,
+Olivia
+
+---
+
+E39
+Type: Incorrect Business Information
+Subject: Our company details are showing incorrectly
+
+Hello Support,
+
+I noticed that our company profile is displaying an old phone number and an incorrect business address.
+
+We updated these details last week, but the changes are still not visible to visitors.
+
+Could you check whether the updates are pending approval or if something went wrong?
+
+Regards,
+Sanjay
+
+---
+
+E40
+Type: Unclear / Incomplete Request
+Subject: Please fix this immediately
+
+Hi,
+
+Something is wrong with my account. It was working yesterday, but today everything looks different and I can't do what I normally do.
+
+I need this fixed as soon as possible.
+
+Please contact me.
+
+Thanks.
+
+---
+
+E41
+Type: Attachment Reference / Missing Attachment
+Subject: Please review the attached error report
+
+Hello Support Team,
+
+Our team has been experiencing an issue while creating business listings. I've attached a screenshot and an error report showing what happens when we submit the form.
+
+Could you please review the files and help us identify the problem?
+
+Thanks,
+Ravi
+
+---
+
+E42
+Type: Plan Upgrade
+Subject: Can I upgrade without losing my current settings?
+
+Hello,
+
+We're considering upgrading from the Basic plan to the Business plan because we need more users and additional storage.
+
+Before upgrading, I'd like to know whether our existing users, settings and stored information will remain unchanged.
+
+Also, will the new price apply immediately or from the next billing cycle?
+
+Thanks,
+Meera
+
+---
+
+E43
+Type: Unsupported Feature Request
+Subject: Can you build a custom mobile application for our company?
+
+Hi,
+
+We currently use your platform for managing our business listings. We would like to have a completely customised Android and iOS application with our company branding, additional booking features and a separate customer loyalty system.
+
+Can your team develop this for us directly through our existing subscription?
+
+Please let me know.
+
+Regards,
+Peter
+
+---
+
+E44
+Type: Very Short Technical Message
+Subject: Not working
+
+Hi,
+
+Dashboard blank. Tried twice. Still nothing.
+
+Please help.
+
+- Sam
+
+---
+
+E45
+Type: Quoted Email Thread / Billing Follow-up
+Subject: Re: Incorrect subscription charge
+
+Hello Support,
+
+I'm following up on the billing issue I reported earlier this week.
+
+Your previous response said:
+
+"We have forwarded your billing query to our finance team. We will contact you once the review is complete."
+
+I checked my account again today, but the extra charge is still showing.
+
+Previous message:
+"I noticed an additional charge on my account that I don't recognise. Could you please investigate it?"
+
+Could you let me know whether your finance team has found anything?
+
+Regards,
+Amit
+
+---
+
+E46
+Type: Refund Request / Disputed Payment
+Subject: I want to dispute my recent subscription payment
+
+Hello Support,
+
+I paid ₹4,999 for the annual subscription last week, but I believe I was charged for the wrong plan.
+
+I intended to purchase the Basic plan, but my account shows the Professional plan.
+
+I have already checked my bank statement, and the payment was successfully deducted.
+
+Could you investigate the transaction and let me know whether the difference can be refunded?
+
+Regards,
+Jessica
+
+---
+
+E47
+Type: Two Requests / Different Departments
+Subject: Need help with invoice and website issue
+
+Hi Support,
+
+I need assistance with two separate things.
+
+Our latest invoice has the wrong company name. It should show "Green Valley Solutions" instead of my personal name.
+
+Also, the website's contact form stopped sending enquiry notifications to our email address this morning.
+
+Could you help correct the invoice and investigate the notification issue?
+
+Thanks,
+Karthik
+
+---
+
+E48
+Type: Angry Customer / Escalation
+Subject: Three days without access to my account
+
+Hello,
+
+This is becoming completely unacceptable. I've been locked out of my account for three days, and my team cannot complete its daily work.
+
+I've already explained the problem twice and provided the screenshots you requested. I still haven't received a working solution.
+
+I need this escalated to someone who can actually investigate the issue. Please give me a proper update instead of asking me to repeat everything.
+
+Regards,
+Rebecca
+
+---
+
+E49
+Type: Service Availability / Outage
+Subject: Unable to access the platform this morning
+
+Hello,
+
+Our entire team is unable to access the platform today. The login page loads, but after entering our details, it keeps redirecting us back to the same page.
+
+We've tried different browsers and devices, and the issue is affecting everyone in our office.
+
+Is there a known outage or maintenance activity happening?
+
+We have important work waiting, so an update would be appreciated.
+
+Regards,
+Divya
+
+---
+
+E50
+Type: Subject Without Body
+Subject: Urgent: Please check my account renewal
