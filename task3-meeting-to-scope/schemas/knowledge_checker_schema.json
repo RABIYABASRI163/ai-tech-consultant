@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge Checker Output",
+  "description": "Defines the output returned by the Task 3 Knowledge Checker agent.",
+  "type": "object",
+  "required": [
+    "requirement_id",
+    "requirement",
+    "relevant_documentation",
+    "source_citations",
+    "support_status",
+    "custom_development_may_be_required",
+    "additional_information_needed",
+    "review_note"
+  ],
+  "properties": {
+    "requirement_id": {
+      "type": "string"
+    },
+    "requirement": {
+      "type": "string"
+    },
+    "relevant_documentation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "content", "citation"],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "citation": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "source_citations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "support_status": {
+      "type": "string",
+      "enum": [
+        "SUPPORTED",
+        "NOT_SUPPORTED",
+        "NEEDS_REVIEW",
+        "UNKNOWN"
+      ]
+    },
+    "custom_development_may_be_required": {
+      "type": ["string", "boolean"],
+      "enum": [
+        "UNKNOWN",
+        true,
+        false
+      ]
+    },
+    "additional_information_needed": {
+      "type": "boolean"
+    },
+    "review_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
