@@ -1,0 +1,158 @@
+
+Date: 18 December 2026
+Participants:
+- Consultant: Rabiya
+- Client: shiva
+Duration: 21 minutes
+
+Consultant: Hi! Good afternoon. Can you hear me?
+
+Client: Yeah, I can hear you. Hi, how are you?
+
+Consultant: I'm good. So, did you get a chance to look at the updated requirements I shared after our last meeting?
+
+Client: Yeah, I had a look. Actually, we discussed it with our management yesterday. They liked the idea, but now they are asking for a few more things.
+
+Consultant: Okay, sure. Tell me. Are these changes related to the existing website or are you thinking about something completely new?
+
+Client: A little bit of both, I guess. The biggest thing is they want a mobile app also.
+
+Consultant: Oh, okay. You mean an Android and iOS application along with the website?
+
+Client: Yes. They feel people will use an app more easily. Especially if they want to search for businesses regularly.
+
+Consultant: Right. Just to clarify, do they want the app in the first release itself, or would they be comfortable launching the website first and adding the app later?
+
+Client: Honestly, they want everything as soon as possible. But I think we can launch the website first. The app can come after that, maybe.
+
+Consultant: That's probably easier to plan. Building Android and iOS apps will add quite a bit of work. We should treat that as a separate phase unless management confirms it must be included in the first release.
+
+Client: Yeah, I understand. But please don't forget it. We definitely want it.
+
+Consultant: Sure. I'll record it as a proposed future requirement for now. What else did management discuss?
+
+Client: They want to earn money from the platform. At first, we said no payments, but now they are thinking about subscriptions for business owners.
+
+Consultant: Okay, that's a change from our earlier discussion. How would the subscriptions work?
+
+Client: Maybe three plans. One free plan and two paid plans.
+
+Consultant: Do you already know what features each plan should include?
+
+Client: Not exactly. The free one can have basic business details. The paid ones should probably get more visibility or something. We haven't decided everything.
+
+Consultant: That's okay. We need to define the differences before estimating the payment and subscription functionality properly. Do you have any idea about the prices?
+
+Client: We were discussing something like 499 and 999. But I'm not sure if that's monthly or yearly.
+
+Consultant: So the pricing is not final yet. Would you like customers to be able to choose monthly and annual subscriptions?
+
+Client: Yes, I think both. Some business owners may not want to pay for a full year.
+
+Consultant: Makes sense. And when a subscription expires, what should happen to the business listing?
+
+Client: Hmm... maybe it should go back to the free plan. We shouldn't just remove the business completely.
+
+Consultant: Okay, so the listing remains available, but paid features are disabled when the subscription expires?
+
+Client: Yeah, exactly. That sounds better.
+
+Consultant: Do you have a payment provider in mind? For example, Razorpay or something similar?
+
+Client: We were thinking Razorpay, but management hasn't approved it yet. They may have another suggestion.
+
+Consultant: No problem. I'll keep the payment provider undecided until you confirm. We should also discuss payment failures, refunds and subscription cancellations when the plans are finalised.
+
+Client: Yeah, that's fine. We haven't thought about all those details yet.
+
+Consultant: Okay. Anything else?
+
+Client: Yes, notifications. We discussed email notifications earlier, but management now wants WhatsApp notifications too.
+
+Consultant: What kind of notifications do you want to send through WhatsApp?
+
+Client: Mainly when a customer sends an enquiry. The business owner should get a WhatsApp message. Email can continue as well.
+
+Consultant: So both email and WhatsApp notifications for new enquiries?
+
+Client: Yes. And maybe when a listing gets approved or rejected, the owner should get a message too.
+
+Consultant: Okay. Should those approval updates also go through WhatsApp, or is email enough for those?
+
+Client: I think both would be better. But I don't know if WhatsApp charges extra for these messages.
+
+Consultant: It can involve provider charges and setup requirements. We'll need to check the WhatsApp Business integration and its costs before confirming that part.
+
+Client: Okay, please check that.
+
+Consultant: Sure. Do you want customers to receive WhatsApp notifications too, or only business owners?
+
+Client: For now, only business owners. Customers can continue getting the normal confirmation email.
+
+Consultant: Got it. Any changes to the admin side?
+
+Client: Actually, yes. We want to know how much money we are making from subscriptions. The main admin should be able to see payments and active subscriptions.
+
+Consultant: So an admin dashboard showing active plans, expired plans and payment history?
+
+Client: Yeah. And maybe how many businesses are using each plan.
+
+Consultant: Okay. Should regional reviewers have access to payment information?
+
+Client: No, no. They only need to handle business listings. Payment details should be visible only to the main admin.
+
+Consultant: That's clear. We'll keep those permissions separate.
+
+Client: Also, one more thing. Some businesses may want to promote their listings. Like if someone pays extra, their business should appear near the top.
+
+Consultant: You mean sponsored or featured listings?
+
+Client: Yeah, exactly. Something like that. We haven't decided the price, but it would be useful.
+
+Consultant: Okay. Would you want that as part of the paid subscription plans or as a separate payment?
+
+Client: Hmm... maybe separate. A business owner might have a free plan but still want to promote their listing.
+
+Consultant: That makes sense, but we'll need to define how long the promotion lasts, where it appears and how the payment works.
+
+Client: Yeah, we can decide that later. Just include the idea for now.
+
+Consultant: Sure. I want to check something about the timeline. Earlier, we were discussing launching the website in around three months. With subscriptions, payments, WhatsApp and the mobile app request, that original timeline may need to change.
+
+Client: I know. Management still wants it quickly, though. They don't want the project to take six months.
+
+Consultant: I understand. We can prioritise the core website first and estimate the additional features separately. That way we can give you a realistic timeline instead of promising everything at once.
+
+Client: Okay, that works. But the subscription feature is important. They don't want to launch the platform and then wait too long to start earning money.
+
+Consultant: Understood. So would you say the website with business listings and search is the first priority, followed by subscriptions and payments as early as possible?
+
+Client: Yes. The mobile app can come later. WhatsApp notifications are also important, but we can discuss the exact implementation.
+
+Consultant: Alright. And have you finalised the domain and hosting since our last meeting?
+
+Client: Not yet. Our management is checking a few options. We should know soon.
+
+Consultant: Okay. We'll keep that pending. Also, for the subscription plans, can you share the final prices and features once management decides?
+
+Client: Yes, I'll try to get that by next week. I also need to confirm the payment provider.
+
+Consultant: Great. One last question. Are we still keeping the website in English only for the first release?
+
+Client: Yes, let's keep that. We don't want to add more complexity right now.
+
+Consultant: Perfect. I think we have covered the new requests. Some of them are quite significant changes compared with what we originally discussed, especially the subscription system, payment integration and mobile application.
+
+Client: Yeah, I know. Things keep changing because different people are giving suggestions.
+
+Consultant: That's normal. We just need to make sure we agree on what's included in the first release and what will be handled later. I'll update the scope with these new requests and mark the details that still need your confirmation.
+
+Client: Okay, please do that. I'll speak with management and get back to you about the pricing and payment provider.
+
+Consultant: Sounds good. Thanks for your time.
+
+Client: Thank you, Rabiya. Talk to you soon.
+
+Consultant: Sure. Bye!
+
+Client: Bye.

@@ -1,0 +1,262 @@
+
+TASK 3 - MEETING TO SCOPE OF WORK
+AGENT DESIGN
+
+PROJECT OVERVIEW
+
+This project converts client meeting transcripts into a structured project scope, effort estimate, and proposal.
+
+It uses six AI agents. Each agent performs one specific task and passes its output to the next agent. The system compares multiple meetings to identify new requirements, changed requirements, and removed requirements.
+
+All generated documents remain drafts until a human reviews and approves them. Nothing is sent to the client automatically.
+
+
+--------------------------------------------------
+1. EXTRACTOR AGENT
+--------------------------------------------------
+
+Agent name:
+Extractor
+
+What problem does this agent solve?
+It reads client meeting transcripts and identifies the project requirements discussed by the client.
+
+What does it receive as input?
+It receives meeting transcripts from meeting1.txt, meeting2.txt, and meeting3.txt. Long transcripts are divided into smaller chunks before processing.
+
+What does it return as output?
+It returns structured JSON containing:
+- Requirement ID
+- Requirement description
+- Exact client sentence from the transcript
+- Meeting number
+- Requirement category
+- Priority, if clearly stated
+- Confidence level
+- Whether clarification is required
+
+Which agent receives its output next?
+The Questioner Agent and Diff Agent receive the extracted requirements.
+
+What should it do when it is not sure?
+It should not invent requirements. It should mark unclear statements as NEEDS_CLARIFICATION and preserve the original client sentence.
+
+
+--------------------------------------------------
+2. QUESTIONER AGENT
+--------------------------------------------------
+
+Agent name:
+Questioner
+
+What problem does this agent solve?
+It identifies missing information and unclear requirements that need to be discussed with the client.
+
+What does it receive as input?
+It receives the extracted requirements and their original client statements from the Extractor Agent.
+
+What does it return as output?
+It returns a list of clarification questions, including:
+- Question ID
+- Related requirement
+- Question to ask the client
+- Why clarification is needed
+- Information that is still missing
+
+Which agent receives its output next?
+The Knowledge Checker and Estimator Agents receive the questions and clarification information.
+
+What should it do when it is not sure?
+It should ask a clear question instead of assuming what the client means. For example, if the client says "make search better", it should ask what improvement is expected.
+
+
+--------------------------------------------------
+3. KNOWLEDGE CHECKER AGENT
+--------------------------------------------------
+
+Agent name:
+Knowledge Checker
+
+What problem does this agent solve?
+It checks whether the requested features can be supported by existing product documentation and settings.
+
+What does it receive as input?
+It receives extracted requirements and searches the Task 1 Knowledge Brain through its API.
+
+What does it return as output?
+It returns:
+- Requirement ID
+- Relevant documentation
+- Source citations
+- Whether an existing product feature or setting supports the requirement
+- Whether custom development may be required
+- Whether more information is needed
+
+Which agent receives its output next?
+The Estimator Agent receives the knowledge-checking results.
+
+What should it do when it is not sure?
+It should clearly mark the result as UNKNOWN or NEEDS_REVIEW. It must not claim that a feature exists without supporting documentation.
+
+
+--------------------------------------------------
+4. ESTIMATOR AGENT
+--------------------------------------------------
+
+Agent name:
+Estimator
+
+What problem does this agent solve?
+It estimates the development effort required for each confirmed or proposed project feature.
+
+What does it receive as input?
+It receives extracted requirements, clarification questions, and Knowledge Checker results.
+
+What does it return as output?
+It returns structured JSON containing:
+- Requirement ID
+- Development task
+- Estimated hours
+- Assumptions
+- Dependencies
+- Whether client confirmation is required
+
+Which agent receives its output next?
+The Writer Agent receives the estimates. The Diff Agent also uses estimates when comparing changes between meetings.
+
+What should it do when it is not sure?
+It should mark the estimate as tentative and explain the missing information. It must not invent a fixed estimate without stating assumptions.
+
+
+--------------------------------------------------
+5. DIFF AGENT
+--------------------------------------------------
+
+Agent name:
+Diff Agent
+
+What problem does this agent solve?
+It compares consecutive client meetings and identifies how the project requirements have changed.
+
+What does it receive as input?
+It receives the extracted requirements from the current meeting and the previous meeting.
+
+What does it return as output?
+It returns:
+- Newly added requirements
+- Changed requirements
+- Removed requirements
+- Unchanged requirements
+- Out-of-scope requests
+- Additional estimated effort, where available
+- Items requiring client confirmation
+
+Which agent receives its output next?
+The Writer Agent receives the comparison results.
+
+What should it do when it is not sure?
+It should preserve both versions of an unclear requirement and mark the change for human review instead of deciding what the client intended.
+
+
+--------------------------------------------------
+6. WRITER AGENT
+--------------------------------------------------
+
+Agent name:
+Writer
+
+What problem does this agent solve?
+It combines the outputs from the other agents and creates the final project documents.
+
+What does it receive as input?
+It receives:
+- Extracted requirements
+- Clarification questions
+- Knowledge Checker results
+- Development estimates
+- Changes between meetings
+
+What does it return as output?
+It creates three documents:
+
+1. scope.md
+   Contains project goals, included features, excluded features, assumptions, and open questions.
+
+2. estimate.json
+   Contains development tasks, estimated hours, assumptions, and client confirmation requirements.
+
+3. proposal.md
+   Contains a client-facing project overview, proposed scope, estimated effort, and important conditions.
+
+All three documents must have the status:
+DRAFT - requires human approval.
+
+Which agent receives its output next?
+The human reviewer receives the documents for approval.
+
+What should it do when it is not sure?
+It should mark uncertain information as NEEDS_REVIEW and keep unsupported requirements out of the confirmed scope.
+
+
+--------------------------------------------------
+HUMAN APPROVAL AND REJECTION
+--------------------------------------------------
+
+Where does a human approve or reject the output?
+
+After the Writer Agent generates scope.md, estimate.json, and proposal.md, a human reviewer checks all three documents.
+
+The reviewer checks:
+- Whether the requirements match the client conversations.
+- Whether any important feature is missing.
+- Whether estimates have reasonable assumptions.
+- Whether new and removed requirements are identified correctly.
+- Whether unsupported features are marked for clarification.
+
+What happens after approval?
+
+The reviewer manually approves the documents. Their status can then be changed to APPROVED.
+
+The proposal can be shared with the client only after human approval.
+
+What happens after rejection?
+
+The documents remain in DRAFT or REJECTED status. The reviewer provides corrections or feedback, and the relevant agent runs again.
+
+The revised documents must go through human review again. Nothing is sent automatically.
+
+
+--------------------------------------------------
+ERROR HANDLING AND VALIDATION
+--------------------------------------------------
+
+What is the first thing that breaks if an agent returns bad JSON?
+
+The next agent may fail to read the output because the expected JSON fields or structure are missing.
+
+To prevent this:
+- Validate every agent's JSON output.
+- Check that required fields are present.
+- Check that data types are correct.
+- Reject invalid JSON.
+- Retry or request corrected output.
+- Stop the workflow if validation still fails.
+- Never pass malformed data to the next agent.
+
+The system should log errors so they can be investigated and corrected.
+
+
+--------------------------------------------------
+OVERALL AGENT WORKFLOW
+--------------------------------------------------
+
+1. Client meeting transcripts are provided.
+2. Extractor identifies requirements.
+3. Questioner identifies missing information.
+4. Knowledge Checker checks the Task 1 Knowledge Brain.
+5. Estimator calculates development effort.
+6. Diff Agent compares requirements between meetings.
+7. Writer generates the scope, estimate, and proposal.
+8. Human reviewer approves or rejects the documents.
+
+No proposal is sent to the client without human approval.

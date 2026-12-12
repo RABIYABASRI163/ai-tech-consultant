@@ -1,0 +1,109 @@
+Date: 12 December 2026
+Participants:
+- Consultant: Rabiya
+- Client: Muskaan
+Duration: 22 minutes
+
+Consultant: Hi, good morning! Can you hear me properly?
+
+Client: Yeah, yeah, I can hear you. Good morning.
+
+Consultant: Great. So, thanks for taking the time today. Before we get into the website and everything, could you tell me a little about your business and what you're planning?
+
+Client: Yeah, actually, we want to start something like a business directory. There are a lot of small businesses around our area, like shops, service providers, repair people, all those kinds of businesses. We want people to find them easily.
+
+Consultant: Okay, so basically one place where people can search for different businesses instead of asking around?
+
+Client: Exactly. Right now, if somebody needs a plumber or electrician, they usually ask friends or search randomly on Google. Sometimes they don't even get the correct contact number.
+
+Consultant: Right, that makes sense. And who are you expecting to use this website? Mainly customers, or business owners too?
+
+Client: Both, actually. Customers should be able to search, and business owners should be able to put their business details there.
+
+Consultant: Okay. So business owners will register and create their own profiles?
+
+Client: Yeah, something like that. But we don't want everyone directly publishing whatever they want. Some people may enter wrong information.
+
+Consultant: So you would prefer an approval process before a listing becomes visible?
+
+Client: Yes, yes. Somebody from our side should check it first. Then only it should appear on the website.
+
+Consultant: Got it. What information should a business owner be able to add?
+
+Client: Business name, phone number, address, maybe photos, description... and what services they provide. Basic things.
+
+Consultant: Should customers be able to search by location and business category?
+
+Client: Definitely location. Category also. Like if I search for a dentist in Hanamkonda, it should show dentists around that area.
+
+Consultant: What about searching by the business name itself?
+
+Client: Yeah, that also. If someone already knows the shop name, they should be able to find it directly.
+
+Consultant: Okay. And once customers find a business, how do you want them to contact it?
+
+Client: They should see the phone number. Maybe there should be an enquiry option also, where they can send a message.
+
+Consultant: Right. So a customer can submit an enquiry through the website?
+
+Client: Yes. That would be useful. The business owner should get that enquiry somehow.
+
+Consultant: Do you want customers to make payments or book appointments through the website?
+
+Client: Hmm... not now. I don't think we need payments at this stage. We just want people to find businesses and contact them.
+
+Consultant: That's fine. We can keep the first version simple. What about customer reviews and ratings? Is that something you want?
+
+Client: Maybe later. For now, no. We don't want to make it complicated.
+
+Consultant: Sure. How many businesses do you think will register initially?
+
+Client: We have some contacts already. Maybe around 200, I think. It could increase later.
+
+Consultant: Okay, around 200 to start with. Do you already have a website or domain name?
+
+Client: No, not yet. We are starting from scratch.
+
+Consultant: No problem. Do you have a particular design in mind? Any website you have seen and liked?
+
+Client: Not really. I want it to look clean. It shouldn't look too crowded. Even people who are not very technical should be able to use it.
+
+Consultant: Yeah, that's important. We'll make sure the search and contact options are easy to find. Should it work on mobile phones as well?
+
+Client: Obviously, yes. Most people will open it on their phones. It should work on laptops too, but mobile is very important.
+
+Consultant: Definitely. And from your side, who will manage the business listings and approve them?
+
+Client: Initially, I think two or three people from our team. We can manage it ourselves.
+
+Consultant: Okay. So you'll need an admin area where your team can view submitted listings and approve or reject them?
+
+Client: Yes. And if something is wrong, we should be able to edit it or ask the owner to correct it.
+
+Consultant: That makes sense. Do you have a fixed deadline for launching the website?
+
+Client: We were thinking maybe three months. Is that realistic?
+
+Consultant: It depends on the final requirements, but for the first version, three months sounds like a reasonable target to plan around.
+
+Client: Okay, good. We don't want something very complicated in the beginning. We can add more features later.
+
+Consultant: That's actually a good approach. One more thing, do you have a budget range decided?
+
+Client: Not exactly. We haven't finalised that yet. First we want to understand what all is possible and how much it might cost.
+
+Consultant: Sure, that's understandable. I'll use today's discussion to put together the initial scope. Before I close, is there anything important that I haven't asked about?
+
+Client: I think we covered most things. Just make sure business owners can update their details later. Sometimes phone numbers or addresses change.
+
+Consultant: Yes, that's important. We'll include profile updates, with changes going through approval if needed.
+
+Client: Okay, perfect.
+
+Consultant: Great. Thanks for explaining everything. I think I have a good understanding of what you're looking for. We can discuss the detailed features and any changes in our next conversation.
+
+Client: Sure. Thanks, Rabiya.
+
+Consultant: Thank you. Have a good day!
+
+Client: You too. Bye.

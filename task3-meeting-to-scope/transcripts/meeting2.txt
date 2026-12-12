@@ -1,0 +1,152 @@
+
+Date: 15 December 2026
+Participants:
+- Consultant: Rabiya
+- Client: Sahana
+Duration: 19 minutes
+
+Consultant: Hey, good morning! How are you?
+
+Client: I'm good, thanks. How about you?
+
+Consultant: I'm good too. So, last time we discussed the business directory website. I started organising the requirements, but before I go further, you mentioned you wanted to discuss a few changes, right?
+
+Client: Yeah, actually. We discussed it internally after our last meeting. A few things came up. I think we need to change some of the features.
+
+Consultant: Sure, no problem. Tell me what you have in mind.
+
+Client: First, about the search. We initially said customers should search using the business name also. But I don't think we need that now.
+
+Consultant: Okay, so you want to remove business-name search completely?
+
+Client: Yeah. I mean, category and location are enough for now. Most people don't know the exact business name anyway. They just search for the service they need.
+
+Consultant: Right. So someone searches for a plumber in a particular area, and the website shows matching businesses. That's what you want?
+
+Client: Exactly. Keep it simple.
+
+Consultant: Okay, I'll change that. What else?
+
+Client: The approval process. We were saying two or three people from our team would approve listings, but now we think that might become difficult.
+
+Consultant: Oh, okay. What's the concern?
+
+Client: See, we have different people handling different areas. One person may know the businesses in one area, but another person may not. So we don't want everybody approving everything.
+
+Consultant: So are you thinking of assigning approvals based on location?
+
+Client: Yes, something like that. Maybe we can have one main admin who assigns the listings to the right person.
+
+Consultant: Let me understand. A business owner submits a listing. The main admin checks it and assigns it to a regional reviewer. That reviewer verifies the information and approves or rejects it?
+
+Client: Yeah, that sounds better. But the main admin should still have full control. If something goes wrong, they should be able to change the decision.
+
+Consultant: Sure. Should regional reviewers be able to edit listings themselves, or should they only approve and reject them?
+
+Client: Hmm... they should be able to suggest corrections. Maybe they can send it back to the business owner if something is missing. The main admin can edit anything.
+
+Consultant: Okay, so regional reviewers can review, approve, reject or request corrections, but only the main admin has full editing access?
+
+Client: Yes, that's what we need.
+
+Consultant: Got it. That means we'll need different access levels for the main admin and regional reviewers.
+
+Client: Yes. Also, can we have a reason when someone rejects a listing? Otherwise the business owner won't know what went wrong.
+
+Consultant: Definitely. We can provide a reason or comment when the listing is rejected or sent back for correction.
+
+Client: Good. One more thing. We didn't discuss verification properly last time.
+
+Consultant: You mean verifying the business owner's account?
+
+Client: Yeah. We don't want fake people submitting hundreds of listings. At least their email should be verified.
+
+Consultant: Okay, so after registration, the user receives an email with a verification link before they can submit a listing?
+
+Client: Yes, that's fine. And if they forget their password, there should be a way to reset it.
+
+Consultant: Sure. We'll include email verification and password reset.
+
+Client: Also, some business owners have more than one shop. Like one person may own three branches. Can they add multiple businesses from one account?
+
+Consultant: That's a good point. Yes, we can allow one account to manage multiple listings. Each listing will have its own business details and address.
+
+Client: Perfect. We don't want them creating separate accounts for every shop.
+
+Consultant: Understood. Now, about enquiries. Last time you said business owners should receive enquiries. Do you want any changes there?
+
+Client: Actually, yes. We want email notifications. Whenever a customer sends an enquiry, the business owner should get an email.
+
+Consultant: Okay. Should the customer also receive a confirmation?
+
+Client: Yeah, just a simple message saying their enquiry was submitted successfully.
+
+Consultant: That's easy to include. Do you want SMS or WhatsApp notifications as well?
+
+Client: Not right now. Email is enough. We can think about WhatsApp later.
+
+Consultant: Fine. Another thing I wanted to clarify is the admin team. How many people will manage the website initially?
+
+Client: We discussed it again. Let's say three admins for now.
+
+Consultant: All three with the same permissions?
+
+Client: Yes, initially. Actually, wait... maybe one of them should be the main admin, and the other two can be regional reviewers.
+
+Consultant: Okay, so one main admin and two regional reviewers at launch?
+
+Client: Yes. We can add more people later if needed.
+
+Consultant: No problem. What about the business information? Should owners be able to delete their listings whenever they want?
+
+Client: I don't think they should delete them directly. They can request deletion, and our admin team can check it.
+
+Consultant: Okay, so a deletion request goes to the admin for approval. The listing won't disappear immediately.
+
+Client: Correct.
+
+Consultant: Great. I also wanted to ask about the design. Are we still keeping the website in English only?
+
+Client: For now, yes. Maybe later we can add Telugu, but not in the first version.
+
+Consultant: And the mobile-friendly design is still important?
+
+Client: Very important. Please don't make it look good only on a laptop. Most of our customers will use phones.
+
+Consultant: Absolutely. We'll keep the responsive website requirement.
+
+Client: Also, one small thing. Can we have some protection against spam? We don't want random people sending too many enquiries.
+
+Consultant: Yes, we can add CAPTCHA to the enquiry form to reduce automated spam submissions.
+
+Client: Okay, good.
+
+Consultant: So, just to check one thing: are we still keeping payments and subscriptions out of this first version?
+
+Client: Yeah, for now. No payments. Just listings and enquiries.
+
+Consultant: Alright. I think these changes are clear. One thing about the hosting and domain: have you arranged anything?
+
+Client: No, not yet. We still need to discuss that with our management.
+
+Consultant: That's fine. We'll leave it as something to confirm. Do you have any other changes?
+
+Client: I think that's it for now. Oh, and one more thing. We should be able to see how many businesses are registered. Maybe just a count on the admin dashboard.
+
+Consultant: Yes, we can show the total number of listings and maybe how many are pending approval and how many are approved.
+
+Client: Yeah, that's useful. Nothing too complicated, just basic information.
+
+Consultant: Sure. I think we have a clearer picture now. We'll need to update the original requirements with these changes.
+
+Client: Yes, please. I don't want the old search feature included if we have decided not to use it.
+
+Consultant: Understood. I'll update that, along with the new reviewer roles, email verification, multiple listings per account and enquiry notifications.
+
+Client: Great. Let's review the updated version once you have it.
+
+Consultant: Sounds good. Thanks for your time again.
+
+Client: Thank you. Bye.
+
+Consultant: Bye. Have a good day!
