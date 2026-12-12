@@ -1,0 +1,42 @@
+TASK 3 - KNOWLEDGE CHECKER GEMINI INTEGRATION TEST
+
+Test ID: KC-001
+
+Client Requirement:
+Businesses can claim imported listings and add more relevant information.
+
+Execution:
+1. Connected to Task 1 Knowledge Brain API.
+2. Retrieved five relevant documentation articles.
+3. Sent retrieved evidence to Gemini for evaluation.
+4. Gemini analyzed the documentation and classified the requirement.
+5. Validated the output against knowledge_checker_schema.json.
+
+RESULT:
+
+Support Status: SUPPORTED
+
+Custom Development Required: UNKNOWN
+
+Additional Information Needed: FALSE
+
+Relevant Documentation:
+Claimable Business Listings
+
+Source:
+https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings
+
+Gemini Explanation:
+The Claimable Business Listings Add-On allows businesses to find their imported business profile, claim the listing, take over the account, and add more relevant information about their business.
+
+VALIDATION:
+JSON Schema Validation: PASSED
+Task 1 API Integration: PASSED
+Gemini Integration: PASSED
+Evidence-based Classification: PASSED
+
+OBSERVATION:
+Gemini successfully classified the requirement using retrieved product documentation.
+Response time was longer than expected and needs optimization.
+
+OVERALL STATUS: PASSED
