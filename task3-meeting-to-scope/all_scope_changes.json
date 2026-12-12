@@ -1,0 +1,346 @@
+{
+    "changes": [
+        {
+            "requirement_id": "REQ-M1-001",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Allow business owners to submit their business details, including business name, phone number, address, photos, description, and services provided.",
+            "updated_requirement": "Allow business owners to submit their business details, including business name, phone number, address, photos, description, and services provided.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-002",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Implement an administrative approval workflow where submitted business listings must be reviewed and approved by the internal team before appearing publicly on the website.",
+            "updated_requirement": "Implement an administrative approval workflow where submitted business listings must be reviewed and approved by the internal team before appearing publicly on the website.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-003",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Enable customers to search for businesses filtered by location and business category.",
+            "updated_requirement": "Enable customers to search for businesses filtered by location and business category.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-005",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Display the contact phone number of the business on its listing so customers can contact them directly.",
+            "updated_requirement": "Display the contact phone number of the business on its listing so customers can contact them directly.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-006",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Provide an enquiry option on business listings allowing customers to send a message to the business owner.",
+            "updated_requirement": "Provide an enquiry option on business listings allowing customers to send a message to the business owner.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-007",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The user interface must be clean, uncluttered, and simple enough for non-technical users to navigate effortlessly.",
+            "updated_requirement": "The user interface must be clean, uncluttered, and simple enough for non-technical users to navigate effortlessly.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-008",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The website must be fully responsive and optimized for mobile devices while remaining functional on laptops and desktops.",
+            "updated_requirement": "The website must be fully responsive and optimized for mobile devices while remaining functional on laptops and desktops.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-009",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Provide admin portal functionality allowing internal team members to view, edit listing information, or request corrections from business owners.",
+            "updated_requirement": "Provide admin portal functionality allowing internal team members to view, edit listing information, or request corrections from business owners.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-010",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Target delivery and launch timeframe for the initial version of the website is within three months.",
+            "updated_requirement": "Target delivery and launch timeframe for the initial version of the website is within three months.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M1-011",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Enable registered business owners to update their profile and listing details (e.g., phone numbers or addresses) after creation.",
+            "updated_requirement": "Enable registered business owners to update their profile and listing details (e.g., phone numbers or addresses) after creation.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-001",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Users must be able to search for businesses by category and location only, omitting search by business name.",
+            "updated_requirement": "Users must be able to search for businesses by category and location only, omitting search by business name.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-002",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The system must support an approval workflow where a main admin assigns submitted listings to regional reviewers based on location, while retaining full override authority.",
+            "updated_requirement": "The system must support an approval workflow where a main admin assigns submitted listings to regional reviewers based on location, while retaining full override authority.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-003",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Regional reviewers must have permissions to review, approve, reject, or request corrections from listing owners, while only the main admin possesses full direct editing access.",
+            "updated_requirement": "Regional reviewers must have permissions to review, approve, reject, or request corrections from listing owners, while only the main admin possesses full direct editing access.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-004",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The system must require a reason or comment to be provided when a listing is rejected or returned to the business owner for corrections.",
+            "updated_requirement": "The system must require a reason or comment to be provided when a listing is rejected or returned to the business owner for corrections.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-005",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Business owners must complete email verification after registration prior to submitting listings.",
+            "updated_requirement": "Business owners must complete email verification after registration prior to submitting listings.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-006",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The platform must provide a self-service password reset mechanism for registered users.",
+            "updated_requirement": "The platform must provide a self-service password reset mechanism for registered users.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-007",
+            "change_type": "UNCHANGED",
+            "original_requirement": "A single business owner account must be able to create and manage multiple business listings/branches.",
+            "updated_requirement": "A single business owner account must be able to create and manage multiple business listings/branches.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-008",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The system must send an automated email notification to the business owner whenever a customer submits an enquiry.",
+            "updated_requirement": "The system must send an automated email notification to the business owner whenever a customer submits an enquiry.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-009",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Customers must receive an on-screen confirmation message indicating their enquiry was submitted successfully.",
+            "updated_requirement": "Customers must receive an on-screen confirmation message indicating their enquiry was submitted successfully.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-010",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Business owners must not be able to delete listings directly; they must submit a deletion request subject to admin review and approval.",
+            "updated_requirement": "Business owners must not be able to delete listings directly; they must submit a deletion request subject to admin review and approval.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-011",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The initial release of the website must be implemented in English only.",
+            "updated_requirement": "The initial release of the website must be implemented in English only.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-012",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The website must feature a fully responsive design optimized for mobile phone users.",
+            "updated_requirement": "The website must feature a fully responsive design optimized for mobile phone users.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-013",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The enquiry form must include anti-spam protection (such as CAPTCHA) to prevent automated submissions.",
+            "updated_requirement": "The enquiry form must include anti-spam protection (such as CAPTCHA) to prevent automated submissions.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-014",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Payment processing and subscription billing features are strictly excluded from the first version.",
+            "updated_requirement": "Payment processing and subscription billing features are strictly excluded from the first version.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-015",
+            "change_type": "UNCHANGED",
+            "original_requirement": "The admin dashboard must display listing counts, including total registered businesses and listing statuses.",
+            "updated_requirement": "The admin dashboard must display listing counts, including total registered businesses and listing statuses.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M2-016",
+            "change_type": "UNCHANGED",
+            "original_requirement": "Hosting infrastructure and domain registration must be determined and finalized.",
+            "updated_requirement": "Hosting infrastructure and domain registration must be determined and finalized.",
+            "reason": "Requirement description is unchanged.",
+            "scope_impact": "NO_IMPACT",
+            "requires_human_approval": false
+        },
+        {
+            "requirement_id": "REQ-M3-001",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Develop mobile applications for Android and iOS to enable users to search for businesses, planned as a secondary phase following the initial website launch.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-002",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Implement a tiered subscription model for business owners consisting of one free plan and two paid plans with enhanced visibility.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-003",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Provide both monthly and annual billing frequency options for paid business subscription plans.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-004",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Automatically downgrade business listings to the free plan and disable paid features upon subscription expiration rather than removing the listing.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-005",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Integrate an online payment gateway (tentatively Razorpay) to process business owner subscription payments.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-006",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Send automated WhatsApp notifications to business owners when customers submit new enquiries and upon listing approval or rejection.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-007",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Provide a reporting dashboard in the main admin panel to view subscription revenue, active and expired plans, payment history, and business counts per plan.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-008",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Restrict access to subscription and payment data exclusively to the main admin, preventing regional reviewers from viewing financial details.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-009",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Enable business owners to pay a separate fee to promote or sponsor their listings near the top of search results independently of their base subscription plan.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-010",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "Project implementation timeline must not exceed a duration of six months.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M3-011",
+            "change_type": "ADDED",
+            "original_requirement": "",
+            "updated_requirement": "The first release of the website platform must support English language only.",
+            "reason": "Requirement appears in the updated meetings only.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        },
+        {
+            "requirement_id": "REQ-M1-004",
+            "change_type": "REMOVED",
+            "original_requirement": "Enable customers to search directly for a business by its name.",
+            "updated_requirement": "",
+            "reason": "Requirement is missing from updated meetings.",
+            "scope_impact": "NEEDS_APPROVAL",
+            "requires_human_approval": true
+        }
+    ]
+}

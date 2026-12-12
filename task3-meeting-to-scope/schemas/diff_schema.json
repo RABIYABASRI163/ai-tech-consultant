@@ -1,0 +1,61 @@
+
+{
+  "type": "object",
+  "properties": {
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "requirement_id": {
+            "type": "string"
+          },
+          "change_type": {
+            "type": "string",
+            "enum": [
+              "ADDED",
+              "CHANGED",
+              "REMOVED",
+              "UNCHANGED",
+              "NEEDS_REVIEW"
+            ]
+          },
+          "original_requirement": {
+            "type": ["string", "null"]
+          },
+          "updated_requirement": {
+            "type": ["string", "null"]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "scope_impact": {
+            "type": "string",
+            "enum": [
+              "IN_SCOPE",
+              "OUT_OF_SCOPE",
+              "ADDITIONAL_COST",
+              "NEEDS_APPROVAL",
+              "NO_IMPACT"
+            ]
+          },
+          "requires_human_approval": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "requirement_id",
+          "change_type",
+          "original_requirement",
+          "updated_requirement",
+          "reason",
+          "scope_impact",
+          "requires_human_approval"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["changes"],
+  "additionalProperties": false
+}

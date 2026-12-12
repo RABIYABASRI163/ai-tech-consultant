@@ -1,12 +1,16 @@
 
 import json
+import time
 import urllib.request
 import urllib.error
 from pathlib import Path
 
 
+MAX_RETRIES = 4
+RETRY_DELAYS = [5, 10, 20]
+
+
 def get_api_key():
-    # Locate the existing Task 1 .env file
     env_path = (
         Path(__file__).resolve().parents[1]
         / "task1-knowledge-brain"
@@ -54,21 +58,62 @@ def generate_text(prompt):
         headers={"Content-Type": "application/json"}
     )
 
-    try:
-        with urllib.request.urlopen(request, timeout=180) as response:
-            data = json.loads(response.read())
+    retryable_errors = {429, 500, 502, 503, 504}
 
-        return data["candidates"][0]["content"]["parts"][0]["text"]
+    for attempt in range(MAX_RETRIES):
 
-    except urllib.error.HTTPError as error:
-        error_details = error.read().decode("utf-8")
+        try:
+            with urllib.request.urlopen(
+                request,
+                timeout=180
+            ) as response:
 
-        raise RuntimeError(
-            f"Gemini API error: {error.code} - {error_details}"
-        )
+                data = json.loads(response.read())
+
+            return data["candidates"][0]["content"]["parts"][0]["text"]
+
+        except urllib.error.HTTPError as error:
+
+            error_details = error.read().decode("utf-8")
+
+            if error.code not in retryable_errors:
+                raise RuntimeError(
+                    f"Gemini API error: {error.code} - {error_details}"
+                )
+
+            if attempt == MAX_RETRIES - 1:
+                raise RuntimeError(
+                    f"Gemini failed after {MAX_RETRIES} attempts: "
+                    f"{error.code} - {error_details}"
+                )
+
+            delay = RETRY_DELAYS[attempt]
+
+            print(
+                f"Gemini temporarily unavailable "
+                f"({error.code}). Retrying in {delay} seconds..."
+            )
+
+            time.sleep(delay)
+
+        except urllib.error.URLError as error:
+
+            if attempt == MAX_RETRIES - 1:
+                raise RuntimeError(
+                    f"Gemini connection failed: {error}"
+                )
+
+            delay = RETRY_DELAYS[attempt]
+
+            print(
+                f"Connection problem. Retrying in {delay} seconds..."
+            )
+
+            time.sleep(delay)
 
 
 if __name__ == "__main__":
+
     prompt = (
         "Explain what a Knowledge Checker agent does "
         "in two simple sentences."

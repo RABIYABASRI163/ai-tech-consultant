@@ -1,0 +1,78 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Estimator Agent Output",
+  "type": "object",
+  "properties": {
+    "estimates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "requirement_id": {
+            "type": "string"
+          },
+          "development_tasks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "task": {
+                  "type": "string"
+                },
+                "estimated_hours": {
+                  "type": ["number", "null"],
+                  "minimum": 0
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "dependencies": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "client_confirmation_required": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "task",
+                "estimated_hours",
+                "assumptions",
+                "dependencies",
+                "client_confirmation_required"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "total_estimated_hours": {
+            "type": ["number", "null"],
+            "minimum": 0
+          },
+          "estimate_status": {
+            "type": "string",
+            "enum": [
+              "TENTATIVE",
+              "READY_FOR_REVIEW",
+              "NEEDS_CLARIFICATION"
+            ]
+          }
+        },
+        "required": [
+          "requirement_id",
+          "development_tasks",
+          "total_estimated_hours",
+          "estimate_status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["estimates"],
+  "additionalProperties": false
+}

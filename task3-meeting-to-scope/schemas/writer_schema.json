@@ -1,0 +1,58 @@
+
+{
+  "type": "object",
+  "properties": {
+    "proposal_title": {
+      "type": "string"
+    },
+    "project_summary": {
+      "type": "string"
+    },
+    "included_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "excluded_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_hours": {
+      "type": ["number", "null"]
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pending_confirmations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "PENDING_APPROVAL",
+        "APPROVED"
+      ]
+    }
+  },
+  "required": [
+    "proposal_title",
+    "project_summary",
+    "included_features",
+    "excluded_features",
+    "estimated_hours",
+    "assumptions",
+    "pending_confirmations",
+    "approval_status"
+  ],
+  "additionalProperties": false
+}

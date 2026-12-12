@@ -1,0 +1,74 @@
+{
+    "clarification_questions": [
+        {
+            "question_id": "Q-001",
+            "related_requirement_id": "REQ-M1-006",
+            "question": "Could you clarify the following detail: Need to clarify the delivery mechanism for enquiries to business owners (e.g., email notification, SMS, or an in-platform dashboard).",
+            "reason": "This information is needed to define the requirement 'Provide an enquiry option on business listings allowing customers to send a message to the business owner.' accurately.",
+            "missing_information": "Need to clarify the delivery mechanism for enquiries to business owners (e.g., email notification, SMS, or an in-platform dashboard)."
+        },
+        {
+            "question_id": "Q-002",
+            "related_requirement_id": "REQ-M1-009",
+            "question": "Could you clarify the following detail: Specific workflow for requesting corrections from business owners (e.g., automated email notifications, listing status changes) needs definition.",
+            "reason": "This information is needed to define the requirement 'Provide admin portal functionality allowing internal team members to view, edit listing information, or request corrections from business owners.' accurately.",
+            "missing_information": "Specific workflow for requesting corrections from business owners (e.g., automated email notifications, listing status changes) needs definition."
+        },
+        {
+            "question_id": "Q-003",
+            "related_requirement_id": "REQ-M2-016",
+            "question": "Could you clarify the following detail: Client has not yet finalized domain and hosting arrangements and must discuss them internally with management.",
+            "reason": "This information is needed to define the requirement 'Hosting infrastructure and domain registration must be determined and finalized.' accurately.",
+            "missing_information": "Client has not yet finalized domain and hosting arrangements and must discuss them internally with management."
+        },
+        {
+            "question_id": "Q-004",
+            "related_requirement_id": "REQ-M3-001",
+            "question": "Could you clarify the following detail: Specific platform requirements, feature scope, and launch timeline need formal confirmation from management.",
+            "reason": "This information is needed to define the requirement 'Develop mobile applications for Android and iOS to enable users to search for businesses, planned as a secondary phase following the initial website launch.' accurately.",
+            "missing_information": "Specific platform requirements, feature scope, and launch timeline need formal confirmation from management."
+        },
+        {
+            "question_id": "Q-005",
+            "related_requirement_id": "REQ-M3-002",
+            "question": "Could you clarify the following detail: Specific features included in each plan and exact plan pricing remain undecided by management.",
+            "reason": "This information is needed to define the requirement 'Implement a tiered subscription model for business owners consisting of one free plan and two paid plans with enhanced visibility.' accurately.",
+            "missing_information": "Specific features included in each plan and exact plan pricing remain undecided by management."
+        },
+        {
+            "question_id": "Q-006",
+            "related_requirement_id": "REQ-M3-003",
+            "question": "Could you clarify the following detail: Exact price points for monthly versus annual billing cadences need to be finalized.",
+            "reason": "This information is needed to define the requirement 'Provide both monthly and annual billing frequency options for paid business subscription plans.' accurately.",
+            "missing_information": "Exact price points for monthly versus annual billing cadences need to be finalized."
+        },
+        {
+            "question_id": "Q-007",
+            "related_requirement_id": "REQ-M3-005",
+            "question": "Could you clarify the following detail: Management has not yet approved the choice of payment provider, and policies for payment failures, refunds, and cancellations are unconfirmed.",
+            "reason": "This information is needed to define the requirement 'Integrate an online payment gateway (tentatively Razorpay) to process business owner subscription payments.' accurately.",
+            "missing_information": "Management has not yet approved the choice of payment provider, and policies for payment failures, refunds, and cancellations are unconfirmed."
+        },
+        {
+            "question_id": "Q-008",
+            "related_requirement_id": "REQ-M3-006",
+            "question": "Could you clarify the following detail: WhatsApp Business API integration costs, approval workflows, and provider setup require confirmation.",
+            "reason": "This information is needed to define the requirement 'Send automated WhatsApp notifications to business owners when customers submit new enquiries and upon listing approval or rejection.' accurately.",
+            "missing_information": "WhatsApp Business API integration costs, approval workflows, and provider setup require confirmation."
+        },
+        {
+            "question_id": "Q-009",
+            "related_requirement_id": "REQ-M3-009",
+            "question": "Could you clarify the following detail: Pricing, promotion duration, placement specifications, and payment workflows remain undecided.",
+            "reason": "This information is needed to define the requirement 'Enable business owners to pay a separate fee to promote or sponsor their listings near the top of search results independently of their base subscription plan.' accurately.",
+            "missing_information": "Pricing, promotion duration, placement specifications, and payment workflows remain undecided."
+        },
+        {
+            "question_id": "Q-010",
+            "related_requirement_id": "REQ-M3-010",
+            "question": "Could you clarify the following detail: The delivery schedule must be realigned against newly added scope items like subscriptions, payments, WhatsApp integration, and mobile apps.",
+            "reason": "This information is needed to define the requirement 'Project implementation timeline must not exceed a duration of six months.' accurately.",
+            "missing_information": "The delivery schedule must be realigned against newly added scope items like subscriptions, payments, WhatsApp integration, and mobile apps."
+        }
+    ]
+}

@@ -40,3 +40,195 @@ Gemini successfully classified the requirement using retrieved product documenta
 Response time was longer than expected and needs optimization.
 
 OVERALL STATUS: PASSED
+============================================================
+TASK 3 - ESTIMATOR AGENT TEST
+
+Test ID: EST-001
+
+Input:
+Requirement ID: REQ-001
+Requirement: Businesses can claim imported listings and add more relevant information.
+
+Execution:
+1. Passed extracted requirements to the Estimator Agent.
+2. Gemini decomposed the requirement into development tasks.
+3. Generated hour estimates, assumptions, dependencies, and client confirmation flags.
+4. Validated the output against estimator_schema.json.
+5. Independently checked the total estimated hours.
+
+RESULT:
+
+Development Tasks: 5
+Total Estimated Hours: 44
+Estimate Status: TENTATIVE
+
+VALIDATION:
+Estimator Execution: PASSED
+JSON Schema Validation: PASSED
+Total Hours Calculation: PASSED
+Assumptions Generated: PASSED
+Dependencies Generated: PASSED
+Client Confirmation Flags: PASSED
+
+OBSERVATION:
+The Estimator Agent successfully decomposed a requirement into
+development tasks and generated a tentative estimate.
+The estimate requires human review before being used in a client proposal.
+
+OVERALL STATUS: PASSED
+============================================================
+TASK 3 - DIFF AGENT TEST
+
+Test ID: DIFF-001
+
+Input:
+Original requirements: Business directory website and listing management.
+Updated requirements: Added Android/iOS applications and subscription payments.
+
+RESULT:
+
+Unchanged Requirements: 2
+Added Requirements: 2
+Changed Requirements: 0
+Removed Requirements: 0
+
+New Requirements:
+REQ-003: Android and iOS applications
+REQ-004: Monthly and annual subscription payments
+
+Scope Analysis:
+Both new requirements identified as OUT_OF_SCOPE.
+Both require human approval.
+
+VALIDATION:
+Diff Agent Execution: PASSED
+JSON Schema Validation: PASSED
+Change Detection: PASSED
+Scope Impact Detection: PASSED
+Human Approval Flags: PASSED
+
+OVERALL STATUS: PASSED
+
+============================================================
+TASK 3 - HUMAN APPROVAL AGENT TEST
+
+Test ID: APPROVAL-001
+
+Input:
+Two additional requirements:
+REQ-003: Android and iOS applications
+REQ-004: Monthly and annual subscription payments
+
+Execution:
+1. Submitted changes for human review.
+2. Simulated an approval decision for testing.
+3. Stored the reviewer and approved requirement IDs.
+4. Saved the approval record in approval.json.
+
+RESULT:
+
+Approval Status: APPROVED
+Reviewer: Project Manager
+Approved Requirements: 2
+Rejected Requirements: 0
+
+VALIDATION:
+Approval Agent Execution: PASSED
+Approval Record Creation: PASSED
+Requirement Tracking: PASSED
+JSON Persistence: PASSED
+
+OBSERVATION:
+The approval agent records human review decisions.
+The test uses a simulated approval and does not represent actual client approval.
+
+OVERALL STATUS: PASSED
+
+
+============================================================
+TASK 3 - PROPOSAL WRITER AGENT TEST
+
+Test ID: WRITER-001
+
+Input:
+Original requirements, estimator results, scope changes,
+and approval record.
+
+RESULT:
+Proposal Generation: PASSED
+Project Summary: PASSED
+Included Features: PASSED
+Excluded Features: PASSED
+Estimated Hours: 44
+Assumptions: Generated
+Pending Confirmations: Generated
+JSON Output: PASSED
+
+Approval Status: APPROVED (SIMULATED TEST APPROVAL)
+
+OBSERVATION:
+The Writer Agent successfully generated a structured proposal.
+The approval record was simulated for testing and does not
+represent actual client approval.
+
+OVERALL STATUS: PASSED
+
+
+============================================================
+TASK 3 - UNAPPROVED PROPOSAL SAFETY TEST
+
+Test ID: WRITER-002
+
+Input:
+Original requirements, additional scope changes,
+and a PENDING approval record.
+
+RESULT:
+Original Features Retained: PASSED
+Unapproved Features Excluded: PASSED
+Pending Confirmations Generated: PASSED
+Approval Status: PENDING_APPROVAL
+Schema Validation: PASSED
+
+OBSERVATION:
+The Writer Agent correctly prevented unapproved additional
+features from being included in the proposal scope.
+
+OVERALL STATUS: PASSED
+
+============================================================
+TASK 3 - EXTRACTOR AGENT TEST
+
+Test ID: EXTRACT-001
+
+Input:
+Meeting 1 client transcript.
+
+RESULT:
+Requirements Extracted: 11
+Requirement IDs Generated: PASSED
+Original Client Quotes Preserved: PASSED
+Requirement Categories: PASSED
+Unclear Requirements Flagged: PASSED
+JSON Output: PASSED
+
+OVERALL STATUS: PASSED
+
+
+============================================================
+TASK 3 - QUESTIONER AGENT TEST
+
+Test ID: QUESTION-001
+
+Input:
+Extracted requirements from Meeting 1.
+
+RESULT:
+Clarification Questions Generated: 3
+Related Requirement IDs: PASSED
+Reasons Provided: PASSED
+Missing Information Identified: PASSED
+Unnecessary Questions Avoided: PASSED
+JSON Output: PASSED
+
+OVERALL STATUS: PASSED

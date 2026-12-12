@@ -1,0 +1,72 @@
+
+{
+  "type": "object",
+  "properties": {
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "requirement_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "client_quote": {
+            "type": "string"
+          },
+          "meeting_number": {
+            "type": "integer"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "FUNCTIONAL",
+              "NON_FUNCTIONAL",
+              "TECHNICAL",
+              "BUSINESS",
+              "CONSTRAINT"
+            ]
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "HIGH",
+              "MEDIUM",
+              "LOW",
+              "NOT_STATED"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "clarification_required": {
+            "type": "boolean"
+          },
+          "clarification_reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requirement_id",
+          "description",
+          "client_quote",
+          "meeting_number",
+          "category",
+          "priority",
+          "confidence",
+          "clarification_required",
+          "clarification_reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "requirements"
+  ],
+  "additionalProperties": false
+}

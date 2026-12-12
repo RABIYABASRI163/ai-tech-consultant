@@ -1,0 +1,125 @@
+{
+    "requirements": [
+        {
+            "requirement_id": "REQ-M1-001",
+            "description": "The platform must allow business owners to register and add their business details to the directory.",
+            "client_quote": "Both, actually. Customers should be able to search, and business owners should be able to put their business details there.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-002",
+            "description": "Business listings must undergo an internal verification and approval workflow before becoming publicly visible on the website.",
+            "client_quote": "Yes, yes. Somebody from our side should check it first. Then only it should appear on the website.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-003",
+            "description": "Business listings must capture business name, contact phone number, address, description, services provided, and optionally photos.",
+            "client_quote": "Business name, phone number, address, maybe photos, description... and what services they provide. Basic things.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 0.9,
+            "clarification_required": true,
+            "clarification_reason": "Client stated 'maybe photos', requiring clarification on photo upload requirements, quantity limits, and supported formats."
+        },
+        {
+            "requirement_id": "REQ-M1-004",
+            "description": "The platform must support searching and filtering directory listings by location and business category.",
+            "client_quote": "Definitely location. Category also. Like if I search for a dentist in Hanamkonda, it should show dentists around that area.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-005",
+            "description": "The platform must allow customers to search directly by business name.",
+            "client_quote": "Yeah, that also. If someone already knows the shop name, they should be able to find it directly.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-006",
+            "description": "Customers must be able to view business phone numbers and submit enquiry messages directly to businesses through the website.",
+            "client_quote": "They should see the phone number. Maybe there should be an enquiry option also, where they can send a message.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 0.85,
+            "clarification_required": true,
+            "clarification_reason": "The delivery channel for enquiry messages to the business owner (e.g., email notification, SMS, internal dashboard) needs to be defined."
+        },
+        {
+            "requirement_id": "REQ-M1-007",
+            "description": "The website user interface must be clean, uncluttered, and intuitive for non-technical users.",
+            "client_quote": "Not really. I want it to look clean. It shouldn't look too crowded. Even people who are not very technical should be able to use it.",
+            "meeting_number": 1,
+            "category": "NON_FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 0.95,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-008",
+            "description": "The website must be fully responsive across mobile phones and desktop/laptop devices.",
+            "client_quote": "Obviously, yes. Most people will open it on their phones. It should work on laptops too, but mobile is very important.",
+            "meeting_number": 1,
+            "category": "TECHNICAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-009",
+            "description": "An administrative portal must allow the internal team to review listings, edit details, and approve listings or request corrections from owners.",
+            "client_quote": "Yes. And if something is wrong, we should be able to edit it or ask the owner to correct it.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 0.95,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-010",
+            "description": "Business owners must have the capability to update their existing listing details (such as phone numbers or addresses).",
+            "client_quote": "Just make sure business owners can update their details later. Sometimes phone numbers or addresses change.",
+            "meeting_number": 1,
+            "category": "FUNCTIONAL",
+            "priority": "NOT_STATED",
+            "confidence": 1.0,
+            "clarification_required": false,
+            "clarification_reason": ""
+        },
+        {
+            "requirement_id": "REQ-M1-011",
+            "description": "The first version of the platform has a target delivery timeline of three months.",
+            "client_quote": "We were thinking maybe three months. Is that realistic?",
+            "meeting_number": 1,
+            "category": "CONSTRAINT",
+            "priority": "NOT_STATED",
+            "confidence": 0.8,
+            "clarification_required": true,
+            "clarification_reason": "Client framed the 3-month launch window as an inquiry; target date needs formal confirmation against the agreed final scope."
+        }
+    ]
+}

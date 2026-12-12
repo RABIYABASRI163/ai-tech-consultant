@@ -1,0 +1,25 @@
+{
+    "clarification_questions": [
+        {
+            "question_id": "CQ-001",
+            "related_requirement_id": "REQ-M1-003",
+            "question": "Should business owners be able to upload photos for their listing in the first release, and if so, how many photos should be allowed per listing?",
+            "reason": "Determines storage infrastructure requirements, upload file handling, and page layout design for business profiles.",
+            "missing_information": "Confirmation of whether photo uploads are in scope for the initial release and the maximum number of photos permitted per business."
+        },
+        {
+            "question_id": "CQ-002",
+            "related_requirement_id": "REQ-M1-006",
+            "question": "How should business owners receive customer enquiry messages (for example, via email, SMS, or an account dashboard on the website)?",
+            "reason": "Identifies necessary third-party messaging integrations (such as email service providers or SMS gateways) and the required user interface for viewing messages.",
+            "missing_information": "The preferred delivery channel and notification method for customer enquiries sent to business owners."
+        },
+        {
+            "question_id": "CQ-003",
+            "related_requirement_id": "REQ-M1-011",
+            "question": "Is the three-month timeline a hard deadline tied to a specific launch event, or is it a flexible target date?",
+            "reason": "Clarifies project constraints to help prioritize core features versus nice-to-have capabilities for the initial launch.",
+            "missing_information": "Whether the three-month delivery expectation is a firm contractual deadline or an estimated target."
+        }
+    ]
+}

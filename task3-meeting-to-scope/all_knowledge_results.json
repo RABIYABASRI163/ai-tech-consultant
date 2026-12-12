@@ -1,0 +1,1598 @@
+[
+    {
+        "requirement_id": "REQ-M1-001",
+        "requirement": "Allow business owners to submit their business details, including business name, phone number, address, photos, description, and services provided.",
+        "relevant_documentation": [
+            {
+                "title": "Create Custom Checkout And Sign Up Forms",
+                "content": "Only ask for information that is needed during signup. Move non-essential profile details to the member dashboard after signup. Avoid asking for the same information in multiple ways. Use clear field labels so members understand what to enter. Keep required fields limited to the most important information. Use optional fields for details that are helpful but not required. For example, a paid business plan may need the member’s name, email, company name, phone number, billing information, and payment details at checkout. However, details such as a full business description, social media links, extra images, certifications, or extended profile content can often be collected later from the member dashboard.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109267-create-custom-checkout-and-sign-up-forms"
+            },
+            {
+                "title": "Member Export Fields Overview",
+                "content": "The table includes various columns designed to capture all the necessary information for a comprehensive listing. These columns help build a detailed profile that encompasses both personal identifiers and business-related data. These also ensure that users can interact with, locate, and learn about the profiles in an organized manner. listing_type : The type of listing, such as business or individual. logo : URL of the logo associated with the listing. profile_photo : URL of the profile photo of the listing. first_name : The first name of the individual associated with the listing. last_name : The last name of the individual associated with the listing. name : The full name of the individual or business. email : The email address for the listing. company : The name of the company associated with the listing. phone_number : The best contact phone number for the listing. fax_number : The fax number for the listing. address1 : Primary street address.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "Select the preferred attributes to be included. Please note that while the system will attempt to include all details, some attributes may not always be available. Email Address Phone Number Website URL Updated Last 30 Days",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Finance » Manage Offers",
+                "content": "In addition to enabling the pre-loaded Business Toolkit offers, admins can also create their own custom offers. This is useful if the admin wants to recommend a specific tool, product, or service that is not already included, or if the admin has their own affiliate or partnership links they'd like to promote. Steps to Add a Custom Offer: Click the Add New Offer button for the section that fits best. Click the Add New Offer button for the section that fits best. Enter the ' New Offer' name , Description , and an optional Image or Logo for the tool or service. Enter the ' New Offer' name , Description , and an optional Image or Logo for the tool or service. Provide the Offer Link . This can be a standard link or the admin's own affiliate/referral link. Provide the Offer Link . This can be a standard link or the admin's own affiliate/referral link. Save the Offer details. Save the Offer details. Set the Status to 'ON' to make the offer available. By default, it will be OFF.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000104741-finance-manage-offers"
+            },
+            {
+                "title": "Claimable Business Listings",
+                "content": "The list of documents below provide a detailed guide on how to use Claimable listings The Ultimate Guide To Claim Listings - Part 1 The Ultimate Guide To Claim Listings - Part 2 The Ultimate Guide To Claim Listings – Part 3 How Do I Manage Leads Sent To Claim Listings? VIDEO: Claimable Business Listings - Best Practices & Use Cases Highly Recommended VIDEO: Claimable Business Listings - Best Practices & Use Cases Highly Recommended",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109267-create-custom-checkout-and-sign-up-forms",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104741-finance-manage-offers",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-002",
+        "requirement": "Implement an administrative approval workflow where submitted business listings must be reviewed and approved by the internal team before appearing publicly on the website.",
+        "relevant_documentation": [
+            {
+                "title": "Setup Wizard",
+                "content": "Once the process is completed, it will show the screen below where the admin is able to go to the admin area to keep working on the site setup, Import Business Listings and watch additional tutorial videos.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard"
+            },
+            {
+                "title": "Advanced Post Moderation",
+                "content": "To manually p ublish content from any of the websites post types, follow the steps below: Go to My Content Click on Manage Posts Click on the top where the posts that need approval will show. This will redirect to the post to be approved: Hover over Actions and click on \"View Post\" to review the content or edit the post before approving: Once the admin viewed, edited or confirmed the user's content, hover over Actions and click on \"Set to Published\":",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000062070-advanced-post-moderation"
+            },
+            {
+                "title": "How to Verify a Listing",
+                "content": "Submitted verification requests are stored in the Forms Inbox and can be reviewed by the administrator before a verification decision is made. Reference: Emails » Forms Inbox",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "If you encounter widespread issues with the data, please contact our customer support team for assistance. What types of businesses are included in the listings? Our listings cover over 5,000 business categories from worldwide locations, ensuring comprehensive coverage for various industries. Our listings cover over 5,000 business categories from worldwide locations, ensuring comprehensive coverage for various industries. How do I integrate the data into my site? Integrating the data is simple and efficient. The system will automatically add the business data as listings on your site with just a few clicks. Additionally, the data can be exported and used in other ways to suit your needs. How do I integrate the data into my site? Integrating the data is simple and efficient. The system will automatically add the business data as listings on your site with just a few clicks. Additionally, the data can be exported and used in other ways to suit your needs. Are email addresses included?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Claimable Business Listings",
+                "content": "Start generating passive revenue with the Claimable Business Listing Add-On. This tool converts imported business data into paying members – a strategy used by Yelp and Yellow Pages. When they find their business profile on the website, they can pay the website to CLAIM that listing and take over the account and add more relevant information about their business. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Claimable Business Listings Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000062070-advanced-post-moderation",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-003",
+        "requirement": "Enable customers to search for businesses filtered by location and business category.",
+        "relevant_documentation": [
+            {
+                "title": "Instant Business Data",
+                "content": "This filter allows admins to select from Main and Specific categories using the drop downs. Main Category Specific Category Match Options There are two additional filter options for the categories that can focus or broaden the results. Primary Category Match *Focused Search *Fewer Results : This search option narrows results to only include businesses listed under a specific primary category. For example, when searching for \"Pizza Restaurant,\" only businesses with \"Pizza Restaurant\" as their primary category will be found. Use this option for precise and targeted search results. This search option narrows results to only include businesses listed under a specific primary category. For example, when searching for \"Pizza Restaurant,\" only businesses with \"Pizza Restaurant\" as their primary category will be found. Use this option for precise and targeted search results.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "My Members Search Members » Search Filters",
+                "content": "Filters members based on their geographic location.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters"
+            },
+            {
+                "title": "Settings » Advanced Settings » Search",
+                "content": "This section focuses on enhancing location-based search and URL functionality.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search"
+            },
+            {
+                "title": "Multi-Location Listing",
+                "content": "The admin as well has the option to include any of the members in ALL the locations around the world. This means any time someone searches for any location around the world they should appear as long that they fit the category criteria as well. Go to My Members > Search Members and click on Quick Edit for the member will appear in all locations: Click on the Listing Settings and enable this option here:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000030829-multi-location-listing"
+            },
+            {
+                "title": "Setup Essentials - Required Steps to Setup the Directory",
+                "content": "To rapidly populate the directory with relevant, up-to-date business records. The Instant Business Data service enables the ability to search for businesses by industry, location, and other criteria, then instantly import them to the website as listings. Read the following article to access more information on what can be done in this section: Instant Business Data",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000030829-multi-location-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-004",
+        "requirement": "Enable customers to search directly for a business by its name.",
+        "relevant_documentation": [
+            {
+                "title": "Setup Essentials - Required Steps to Setup the Directory",
+                "content": "To rapidly populate the directory with relevant, up-to-date business records. The Instant Business Data service enables the ability to search for businesses by industry, location, and other criteria, then instantly import them to the website as listings. Read the following article to access more information on what can be done in this section: Instant Business Data",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "R elated Category Match *Broader Search *More Results : This search option expands results by including businesses in both the primary and related categories. For example, a business listed under \"Pizza Restaurant\" may also appear in searches for \"Restaurant\" or \"Pizza Shop.\" Choose this option to find a wider range of related businesses.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Predictive Keyword Search",
+                "content": "Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Predictive Keyword Search Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search"
+            },
+            {
+                "title": "Claimable Business Listings",
+                "content": "Start generating passive revenue with the Claimable Business Listing Add-On. This tool converts imported business data into paying members – a strategy used by Yelp and Yellow Pages. When they find their business profile on the website, they can pay the website to CLAIM that listing and take over the account and add more relevant information about their business. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Claimable Business Listings Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "Admin Universal Search",
+                "content": "Access customer or member reviews quickly by keyword.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000105576-admin-universal-search"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105576-admin-universal-search"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-005",
+        "requirement": "Display the contact phone number of the business on its listing so customers can contact them directly.",
+        "relevant_documentation": [
+            {
+                "title": "Claimable Business Listings",
+                "content": "Go to Members >> Search Members >> Click on Actions >> View Live Profile: Now the admin can see that there is a Claim Listing message, the prospective member will need to click the Claim Listing button to claim their listing: Once they clicked the button, the system will take them to the pricing page to select the Membership Level or Product, that they would like to acquire on the website: The website will take them to a secure page to add their email and password: Lastly, they can add all of their details to their profile:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "My Members » Search Members » Members Table",
+                "content": "For individual listings, this field displays the company name if provided. For company listings, it shows the primary contact person’s name.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000103850-my-members-search-members-members-table"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "Select the preferred attributes to be included. Please note that while the system will attempt to include all details, some attributes may not always be available. Email Address Phone Number Website URL Updated Last 30 Days",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Member Export Fields Overview",
+                "content": "The table includes various columns designed to capture all the necessary information for a comprehensive listing. These columns help build a detailed profile that encompasses both personal identifiers and business-related data. These also ensure that users can interact with, locate, and learn about the profiles in an organized manner. listing_type : The type of listing, such as business or individual. logo : URL of the logo associated with the listing. profile_photo : URL of the profile photo of the listing. first_name : The first name of the individual associated with the listing. last_name : The last name of the individual associated with the listing. name : The full name of the individual or business. email : The email address for the listing. company : The name of the company associated with the listing. phone_number : The best contact phone number for the listing. fax_number : The fax number for the listing. address1 : Primary street address.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview"
+            },
+            {
+                "title": "Click to Call Member Add-on",
+                "content": "Navigate to Finance - Membership Plans: Click on \"Edit\" for the membership plan that needs to be activate it for: Click on the \"Profile Page\" tab: 2. Scroll down to the Select Member Information to Display on Profiles and make sure that the ability to show the phone number is set to \"Yes\"; if this is set to \"No\" the phone numbers will not show at all. 3. Finish activating this by selecting \" Yes \" to Enable Click to Call. 4. Click on \"Save Changes\". The profile will now show like this: For the Search Results page, it will display as shown below:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000035358-click-to-call-member-add-on"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000103850-my-members-search-members-members-table",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000035358-click-to-call-member-add-on"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-006",
+        "requirement": "Provide an enquiry option on business listings allowing customers to send a message to the business owner.",
+        "relevant_documentation": [
+            {
+                "title": "Claimable Business Listings",
+                "content": "Start generating passive revenue with the Claimable Business Listing Add-On. This tool converts imported business data into paying members – a strategy used by Yelp and Yellow Pages. When they find their business profile on the website, they can pay the website to CLAIM that listing and take over the account and add more relevant information about their business. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Claimable Business Listings Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "How to Verify a Listing",
+                "content": "Once the member has been set to Verified in the Quick Edit module, the administrator can notify the member by sending the built-in verified confirmation email. The email template to use is: business-listing-verified This template can be customized within the email templates settings before sending.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+                "title": "How To Manage Leads Sent To Claim Listings",
+                "content": "When this happens, it creates an opportunity to engage the business owner and encourage them to claim or activate their listing. When a Claim Listing receives a lead the recommendation is to: 1. Search online for the business's current email address and phone number. 2. Update the listing with the correct contact information. 3. Move the listing to a separate membership level dedicated to Claim Listings that have received leads. This makes it easier to identify and follow up with businesses that have already demonstrated interest from directory visitors. After updating the listing's contact information, resend the lead notification from the Admin Dashboard. This step is important because the original notification may have been sent to an outdated or invalid email address. After resending the lead notification, contact the business owner directly. The objectives of the call are: • Confirm that the business owner received the lead notification email. • Help them access their account.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000007991-how-to-manage-leads-sent-to-claim-listings"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "If you encounter widespread issues with the data, please contact our customer support team for assistance. What types of businesses are included in the listings? Our listings cover over 5,000 business categories from worldwide locations, ensuring comprehensive coverage for various industries. Our listings cover over 5,000 business categories from worldwide locations, ensuring comprehensive coverage for various industries. How do I integrate the data into my site? Integrating the data is simple and efficient. The system will automatically add the business data as listings on your site with just a few clicks. Additionally, the data can be exported and used in other ways to suit your needs. How do I integrate the data into my site? Integrating the data is simple and efficient. The system will automatically add the business data as listings on your site with just a few clicks. Additionally, the data can be exported and used in other ways to suit your needs. Are email addresses included?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Setup Essentials - Required Steps to Setup the Directory",
+                "content": "To rapidly populate the directory with relevant, up-to-date business records. The Instant Business Data service enables the ability to search for businesses by industry, location, and other criteria, then instantly import them to the website as listings. Read the following article to access more information on what can be done in this section: Instant Business Data",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000007991-how-to-manage-leads-sent-to-claim-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-007",
+        "requirement": "The user interface must be clean, uncluttered, and simple enough for non-technical users to navigate effortlessly.",
+        "relevant_documentation": [
+            {
+                "title": "Changelog - September 2015",
+                "content": "Streaming Widgets will now only show if they have at least one item on their list instead of showing up empty. New maps (USA, UK, Australia, South Africa, New Zealand & Canada) that offer flexibility, adaptability and can pull/push information on your system. New way of managing the Member's Wizard for filling out Contact information, photo upload and more. New Location Based system that will use the full power of Google and enhance your SEO ranking in many ways. New Form Manager System that will offer better flexibility to handle new data types New Menu Manager System that will offer better flexibility to handle new data types New Design Settings that offer an incredible amount of flexibility to custom design your site Enhancements / Fixes Updates to Currency List (Better support for Site Pricing) More than 200+ Fixes to many widgets and core items that will improve the speed of your site, enhance compatibility with 3rd party widgets and more.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000093647-changelog-september-2015"
+            },
+            {
+                "title": "Admin Dashboard Modules",
+                "content": "The Cleanup Tools menu at the top of the My Website Resources module helps reduce disk and bandwidth usage as well as optimize the website's performance.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules"
+            },
+            {
+                "title": "10/16/2026 - Software Updates",
+                "content": "Admin Design Released a redesigned Widget Manager page. One search box and one software version selector now drive both the Customized and Default tables, used-by counts are shown as chips, and Preview opens as a read-only popup. Released a redesigned Sidebar Manager . The edit screen adds a preview column and an Actions menu for copying, cloning, saving history, enabling or disabling and deleting a sidebar. Released a redesigned Activity Tracker page, with the same activity list, filters and details. Fixed an issue that caused the page to freeze for about twenty seconds while typing in a font Search box. Improved the speed of the colour pickers and colour sets, which had made the page slow to load and respond. In addition, Custom Content code now saves correctly. Member File Uploads Files that members upload through form file fields are now given an unguessable name, so a file address can no longer be worked out from when it was uploaded.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110169-10-16-2026-software-updates"
+            },
+            {
+                "title": "Brilliant Directories Mobile App: Manage Your Website From Anywhere",
+                "content": "The Brilliant Directories app is useful when an admin needs quick access to important website information without opening the full Admin Dashboard. For example, an admin could use the app to check whether a new member has joined, confirm recent revenue, review a Contact Us submission, or see recent website activity while away from a computer. For more extensive website configuration, content management, design changes, billing administration, or other advanced management tasks, the full Brilliant Directories Admin Dashboard remains the primary workspace.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109533-brilliant-directories-mobile-app-manage-your-website-from-anywhere"
+            },
+            {
+                "title": "Quick Create Wizard - Create Web Page",
+                "content": "The admin can create the prompt from scratch or by using the Suggested prompts a general prompt will show that is easily customizable for any needs:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000106505-quick-create-wizard-create-web-page"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093647-changelog-september-2015",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110169-10-16-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109533-brilliant-directories-mobile-app-manage-your-website-from-anywhere",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000106505-quick-create-wizard-create-web-page"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-008",
+        "requirement": "The website must be fully responsive and optimized for mobile devices while remaining functional on laptops and desktops.",
+        "relevant_documentation": [
+            {
+                "title": "Settings » Advanced Settings » Global",
+                "content": "If enabled, the first web page visited from a mobile device will display a brief loading message, which helps improve page speed metrics.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+            },
+            {
+                "title": "Optimizing Website Performance",
+                "content": "When the advanced setting Front-End Optimization: Mobile Preloader (front_end_optimization_mobile_preloader) is enabled, the first page visited from a mobile device will display a brief loading screen. This feature helps improve perceived page speed and performance metrics. The loading screen appears only once per device during the initial visit and does not display again while navigating the site from the same device. An example of this behavior is illustrated in the GIF below: To activate the setting, go to Settings >> Advanced Settings:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance"
+            },
+            {
+                "title": "How to use Bootstrap",
+                "content": "You only need to change the code once to make it work on your Desktop, Tablet, smart phone and more. Saves time (When loading, developing and more) Compatible with future Web technologies Bootstrap is simply an amazing way to get your site the way you want it, adapt any visual changes very quickly and not worry about developing 3 or more types of code to make it work on different devices. It does this and more for you. In the case you do not wish to apply this code by yourself or do not have the knowledge to get started, we offer training sessions and through the market place, 3rd party developers that can develop the responsive deign for you the way you want. Please watch the following video showcasing the potential of the Grid System for your Brilliant Directories platform: Creating Static Pages with the Bootstrap Grid System",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000005863-how-to-use-bootstrap"
+            },
+            {
+                "title": "Settings » Domain Manager » Speed Tests",
+                "content": "Compare the mobile and desktop scores separately. Review the metrics, flagged issues, and suggested improvements below the scores. Scores describe the test conditions at that time; they are not a guarantee of every visitor's experience or a promised search ranking. Alongside performance, the results show Google's Accessibility , Best practices , SEO , and Agentic browsing scores. Use the history to compare measurements after a website change. If a test fails, confirm that the homepage loads over HTTPS and review the error before retrying when permitted. Example test results. A comparison graph becomes available after a second saved test.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests"
+            },
+            {
+                "title": "Design Settings » Homepage » Select Content to Display » About Website and Join Offer",
+                "content": "This setting controls if this section will be displayed on mobile devices or not. No This will show the section on mobile devices. Yes This will hide the section on mobile devices",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000098610-design-settings-homepage-select-content-to-display-about-website-and-join-offer"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000005863-how-to-use-bootstrap",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000098610-design-settings-homepage-select-content-to-display-about-website-and-join-offer"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-009",
+        "requirement": "Provide admin portal functionality allowing internal team members to view, edit listing information, or request corrections from business owners.",
+        "relevant_documentation": [
+            {
+                "title": "Edit Member URL Dashboard Internal Pages",
+                "content": "A portion of the URL used when a member fills out the \"Listing Details\" form in the Member Dashboard.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100652-edit-member-url-dashboard-internal-pages"
+            },
+            {
+                "title": "Quick Edit Module For Members",
+                "content": "Information entered in these fields is displayed directly on the member's public profile. Which fields appear publicly depends on the Listing Type setting (Individual vs. Company) configured in the Basic Information section above.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members"
+            },
+            {
+                "title": "Admin Role Permissions",
+                "content": "This add-on includes extra features, with some activated dynamically based on specific scenarios.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions"
+            },
+            {
+                "title": "Admin Dashboard Modules",
+                "content": "The information bar will display basic member information from the site.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules"
+            },
+            {
+                "title": "BD Butler",
+                "content": "BD Butler can also be opened from any admin page through the BD Butler menu in the top right of the admin header. Click BD Butler , then Ask BD Butler , the first option in the menu. The create wizards are listed below it (see Quick Create Wizard ). On white-label websites the menu and option are labeled AI Assist and Ask AI Assist . What Ask BD Butler opens depends on the page: Web Page Builder, Email Templates, Send Newsletter and Custom Widgets editors: it opens the same BD Butler as the editor's own BD Butler button, working on the page, email or widget being edited. Every other admin page: it opens a general BD Butler chat. When BD Butler is opened from content-focused areas, it can help generate pages, email copy, layouts, widgets, and code-based components. When BD Butler is opened from data-focused areas such as Search Members or Transaction History , it can help answer questions about member activity, revenue, payments, subscriptions, and related website performance data.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000107806-bd-butler"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100652-edit-member-url-dashboard-internal-pages",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107806-bd-butler"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-010",
+        "requirement": "Target delivery and launch timeframe for the initial version of the website is within three months.",
+        "relevant_documentation": [
+            {
+                "title": "What The Brilliant Directories Support Team Can Help With",
+                "content": "When submitting a request to the Marketplace , allow 1 - 2 business days to receive a response, as it may take the 3rd party developers who are receiving the request some additional time to analyze the request before getting back with an answer: We do have limited staff that works through the weekends and most holidays, but note that our staff needs a break every once in a while too, but will be excited to respond to any requests as soon as they are available.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with"
+            },
+            {
+                "title": "Daily Website Backups",
+                "content": "When this add-on is added to the website, the daily backups is stored for up to 14 days back. If the admin wants for us to retrieve a site back up within the 14-day stored backups , all that is required is to submit a TICKET asking for this service. We will do this as soon as possible once we get the request. When submitting the request, the following information is required: Website ID of the site to be restored The date to which the site would be restored. All backups are taken between 3am - 6am Eastern Time.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000030823-daily-website-backups"
+            },
+            {
+                "title": "Setup Wizard",
+                "content": "Once the admin clicks on the Generate Website Now button, a status bar will show indicating that is currently working on creating the website and within a minute or two, everything is done automatically.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard"
+            },
+            {
+                "title": "Website Notifications / Activity Tracker",
+                "content": "By default, the website can track notifications for up to 30 days. Notifications older than 30 days will be removed from the notification center unless the add-on is active on the site.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000005145-website-notifications-activity-tracker"
+            },
+            {
+                "title": "10/30/2026 - Software Updates",
+                "content": "Page - Lead Purchase Fixed an issue that caused search suggestions to take minutes to load on websites with a large number of posts, which also held up the search results page.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110334-10-30-2026-software-updates"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000030823-daily-website-backups",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000005145-website-notifications-activity-tracker",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110334-10-30-2026-software-updates"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M1-011",
+        "requirement": "Enable registered business owners to update their profile and listing details (e.g., phone numbers or addresses) after creation.",
+        "relevant_documentation": [
+            {
+                "title": "Member Export Fields Overview",
+                "content": "The table includes various columns designed to capture all the necessary information for a comprehensive listing. These columns help build a detailed profile that encompasses both personal identifiers and business-related data. These also ensure that users can interact with, locate, and learn about the profiles in an organized manner. listing_type : The type of listing, such as business or individual. logo : URL of the logo associated with the listing. profile_photo : URL of the profile photo of the listing. first_name : The first name of the individual associated with the listing. last_name : The last name of the individual associated with the listing. name : The full name of the individual or business. email : The email address for the listing. company : The name of the company associated with the listing. phone_number : The best contact phone number for the listing. fax_number : The fax number for the listing. address1 : Primary street address.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "Select the preferred attributes to be included. Please note that while the system will attempt to include all details, some attributes may not always be available. Email Address Phone Number Website URL Updated Last 30 Days",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Quick Create Wizard - Create New Member",
+                "content": "Here the admin will need to select whether this member represents a company or an individual. For more information about listing types What are Listing Types and the Differences Between Company vs. Individual Profiles",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000105769-quick-create-wizard-create-new-member"
+            },
+            {
+                "title": "Claimable Business Listings",
+                "content": "Go to Members >> Search Members >> Click on Actions >> View Live Profile: Now the admin can see that there is a Claim Listing message, the prospective member will need to click the Claim Listing button to claim their listing: Once they clicked the button, the system will take them to the pricing page to select the Membership Level or Product, that they would like to acquire on the website: The website will take them to a secure page to add their email and password: Lastly, they can add all of their details to their profile:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "How to Complete a Profile as a Member",
+                "content": "Type of Listing: Choose between Individual or Company/Organization. This selection determines whether the listing displays an individual's name or a company name. It also affects the listing's image: selecting Company/Organization will display the company logo, while Individual will show the profile image. Best Describes you : Choose the Top Level Category. Enter First name (applies for individual type of listing). Enter Last name (applies for individual type of listing). Email address : This field will automatically be filled out with the email entered upon registration. Phone Number : Enter phone number. Enter Company Name (applies for company/organization type of listing). Your Position : Add a position when choosing individual type of listing. Short Description: Enter a short description that will display under the name on search results pages. Where are you located?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000090343-how-to-complete-a-profile-as-a-member"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000101428-member-export-fields-overview",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105769-quick-create-wizard-create-new-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000090343-how-to-complete-a-profile-as-a-member"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-001",
+        "requirement": "Users must be able to search for businesses by category and location only, omitting search by business name.",
+        "relevant_documentation": [
+            {
+                "title": "Instant Business Data",
+                "content": "This filter allows admins to select from Main and Specific categories using the drop downs. Main Category Specific Category Match Options There are two additional filter options for the categories that can focus or broaden the results. Primary Category Match *Focused Search *Fewer Results : This search option narrows results to only include businesses listed under a specific primary category. For example, when searching for \"Pizza Restaurant,\" only businesses with \"Pizza Restaurant\" as their primary category will be found. Use this option for precise and targeted search results. This search option narrows results to only include businesses listed under a specific primary category. For example, when searching for \"Pizza Restaurant,\" only businesses with \"Pizza Restaurant\" as their primary category will be found. Use this option for precise and targeted search results.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+                "title": "Google Maps: Removing All Maps",
+                "content": "By default the website will come with the Category and Location search: Do not use any of the \" Location Search \" or Maps.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000069061-google-maps-removing-all-maps"
+            },
+            {
+                "title": "Multi-Location Listing",
+                "content": "The admin as well has the option to include any of the members in ALL the locations around the world. This means any time someone searches for any location around the world they should appear as long that they fit the category criteria as well. Go to My Members > Search Members and click on Quick Edit for the member will appear in all locations: Click on the Listing Settings and enable this option here:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000030829-multi-location-listing"
+            },
+            {
+                "title": "How to Localize the Website",
+                "content": "Also, if the Location Search Suggestions setting is configured to Include All Countries , the country associated with the Service Areas will be displayed: If the setting is configured to Only Search Within Primary Country , the country associated with the Service Areas will be hidden:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000003018-how-to-localize-the-website"
+            },
+            {
+                "title": "All About Service areas / Multi Location Add-on",
+                "content": "If a member is listed in a service area of one of the types above, they will appear in search results for any location that is larger than it and contains it. If a member is listed in a larger service area, then they will appear in search results for any locations that it contains. For example, if I am listed in the zip code 90210, my selected service area looks like this (ordered from largest location type to smallest): Since the member is listed in the zip code 90210, then I will be one of the search results for any of those larger locations: \"United States\", \"California\", \"Los Angeles County\", and \"Beverly Hills\". However, I will NOT show up in search results for a zipcode 50 miles away from 90210, a city far away from 90210, any county that is not \"Los Angeles County\", any state that is not \"California\", or any country that is not \"United States.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000000821-all-about-service-areas-multi-location-add-on"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000069061-google-maps-removing-all-maps",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000030829-multi-location-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000003018-how-to-localize-the-website",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000000821-all-about-service-areas-multi-location-add-on"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-002",
+        "requirement": "The system must support an approval workflow where a main admin assigns submitted listings to regional reviewers based on location, while retaining full override authority.",
+        "relevant_documentation": [
+            {
+                "title": "Approving Member Reviews from the Admin",
+                "content": "Administrators manage every review on the website from Interactions » Member Reviews . The number next to Member Reviews in the menu counts the reviews waiting for a decision: reviews that are Pending (waiting for the member) or in Admin Review (waiting for an administrator). To see only those reviews, pick Admin Review or Pending in the status filter above the list.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000682630-approving-member-reviews-from-the-admin"
+            },
+            {
+                "title": "Setting Up How Member Reviews Are Approved On The Website",
+                "content": "Require All Reviews To be Approved by Admin First: SET TO YES Ability to Accept and Delete Reviews: SET TO YES Every review is set to Admin Review . The admin gets an email notification that a review was submitted (when Notify Admin when review submitted? is on in the review settings) and approves the review on the Member Reviews page. » Approving Member Reviews from the Admin",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website"
+            },
+            {
+                "title": "Google Location Administrative Levels",
+                "content": "Although Google defines locations using bounding boxes, Brilliant Directories applies additional filtering for larger administrative areas. For example, Country , State , and County searches return only members located within the selected administrative area, even if the Google bounding box extends beyond its actual boundaries. For example, searching for Los Angeles County returns only members located within Los Angeles County.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000005055-google-location-administrative-levels"
+            },
+            {
+                "title": "Multi-Location Add-on - Dashboard Installer",
+                "content": "This installer prepares the website's database for the Multi-Location Add-on, the feature that lets a single member cover more than one location. Members select the areas they serve (a city, a zip code, and so on), and each selection is stored as a record in the database. This update adds new database columns so each of those records can describe an actual region with a name, instead of just a single point on the map.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109029-multi-location-add-on-dashboard-installer"
+            },
+            {
+                "title": "Setting Up Locations For UK Directories",
+                "content": "Google assigns \"United Kingdom\" as the \"Country\" location type and \"England\" as the \"Administrative Area Level 1\" type which is normally reserved for States and Provinces. In all, Brilliant Directories uses five location types that you can set to either \"bounds\" or \"radius\". The Bounding and Radius Location Searches articles outlines in detail the difference between these settings and what each means. It is important to understand that although only five settings appear in the admin, there are 24 total location types that are controlled by these six primary settings, and all are based on the Google Location response.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021026-setting-up-locations-for-uk-directories"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682630-approving-member-reviews-from-the-admin",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000005055-google-location-administrative-levels",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109029-multi-location-add-on-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021026-setting-up-locations-for-uk-directories"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-003",
+        "requirement": "Regional reviewers must have permissions to review, approve, reject, or request corrections from listing owners, while only the main admin possesses full direct editing access.",
+        "relevant_documentation": [
+            {
+                "title": "Finance » Membership Plans - Profile Page",
+                "content": "If YES, admins will be required to manually approve reviews before they are published. The members will not be notified about receiving a review until the review is approved.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049272-finance-membership-plans-profile-page"
+            },
+            {
+                "title": "Approving Member Reviews from the Admin",
+                "content": "Administrators manage every review on the website from Interactions » Member Reviews . The number next to Member Reviews in the menu counts the reviews waiting for a decision: reviews that are Pending (waiting for the member) or in Admin Review (waiting for an administrator). To see only those reviews, pick Admin Review or Pending in the status filter above the list.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000682630-approving-member-reviews-from-the-admin"
+            },
+            {
+                "title": "Setting Up How Member Reviews Are Approved On The Website",
+                "content": "Require All Reviews To be Approved by Admin First: SET TO YES Ability to Accept and Delete Reviews: SET TO NO Every review is set to Admin Review . Since members cannot accept or delete reviews, only the admin decides: the status choices for these reviews are Accepted , Admin Review and Declined , and Pending is not offered. When the admin changes a review to Accepted , the Change Review Status window asks whether to send email notifications. » Approving Member Reviews from the Admin",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website"
+            },
+            {
+                "title": "Admin Role Permissions",
+                "content": "As the website grows, new employees will be hired to fill various administrative roles. Typically these employees do not need full access to the website’s entire back-end admin area. Admin Role Permissions allows the website owner to define specific types of admins (moderator, billing specialist, etc.). Once defined, restrict these admins to specific admin areas.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions"
+            },
+            {
+                "title": "Interactions » Member Reviews",
+                "content": "This option is available only when the Members-Only Content add-on is active on the website. It makes review pages visible only to logged-in members.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049272-finance-membership-plans-profile-page",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682630-approving-member-reviews-from-the-admin",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-004",
+        "requirement": "The system must require a reason or comment to be provided when a listing is rejected or returned to the business owner for corrections.",
+        "relevant_documentation": [
+            {
+                "title": "How to Verify a Listing",
+                "content": "Once the administrator has set the member to Verified, a confirmation message is displayed to the member within their dashboard. The text displayed in the post-verification confirmation message can be edited under Settings » Text Labels. The following three labels control this message: Label Name Description Verified Title Label The heading displayed in the verified confirmation message. Verified Paragraph 1 Label The first paragraph of the verified confirmation message. Verified Paragraph 2 Label The second paragraph of the verified confirmation message. Reference : Settings » Text Labels : Verified Title Label : Verified Paragraph 1 Label : Verified Paragraph 2 Label :",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+                "title": "Changelog - June 2018",
+                "content": "Also, we removed an error message that was showing on Member Profile pages when the member used a Promo Code to sign up for the site. We fixed an issue with the Stripe Payment Gateway that was causing the System to not store Credit Card Information when 100% off Coupon Codes are used for a paid Product. We fixed the issue of the filename of Members changing when a user claimed a listing. We fixed an issue which was affecting the aesthetics of the Reviews page in the Admin area when the User Consent Tools are activate on a site. We fixed an issue with the One Click Social Login and the Claimable Business Listings Add-Ons that was causing a duplicate member to be created when a user tried to claim a Listing using a social media account. We fixed an issue which was affecting the normal behavior of the Include Posts from Non-Searchable Members setting in the Homepage Section Order area of the Design Settings page in the Admin area.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000093677-changelog-june-2018"
+            },
+            {
+                "title": "11/03/17 - Software Updates",
+                "content": "To activate this new module, navigate to the Admin Area >> Finance >> Manage Products >> Click on the Edit Button of the Product, navigate to the Additional Settings tab and search for the Show Add Content in Dashboard setting. Widget Involved: Bootstrap Theme - Account - Member Dashboard The Multi-Location Listings Add-On is now available. Widgets Involved: Bootstrap Theme - Account - Checklist Wizard Bootstrap Theme - Account - Member Dashboard Bootstrap Theme - Account - Menu Tabs We released a security update that affects the Reply to Member Reviews Add-On. Widgets Involved: Account - Save Actions Bootstrap Theme - Account - Reviews Bootstrap Theme - Member Profile - Read Review We fixed an issue that was affecting the Reply to Inquiry functionality in the Form Inquiries section of the Admin Area. We released a security update that affects the Automatic Lead Matching Add-On. Widgets Involved System - SaveForm Bootstrap - Lead Form - Extra Settings",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000037287-11-03-17-software-updates"
+            },
+            {
+                "title": "Install User Consent Tools (GDPR) - Dashboard Installer",
+                "content": "GDPR compliance depends on both recording consent and asking for it. The user_consent columns give each member listing, review, contact, lead, and form inquiry a place to store the consent captured at submission time. The consent checkbox fields put an explicit opt-in on the signup, upgrade, review, contact, lead, and newsletter forms, so visitors actively agree before submitting. Skipping the installer will not break the current site, but the forms will not present a consent checkbox and there will be no column to store consent against these records.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109094-install-user-consent-tools-gdpr-dashboard-installer"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "While email addresses are not guaranteed to be included, they may occasionally be found and included with the data. Are email addresses included? While email addresses are not guaranteed to be included, they may occasionally be found and included with the data. What if a business doesn’t want to be listed on my site? If a business you’ve imported requests to be removed from your site, it’s best practice to comply with the request and remove the listing. This helps create a safe, transparent, and respectful experience for everyone involved. What if a business doesn’t want to be listed on my site? If a business you’ve imported requests to be removed from your site, it’s best practice to comply with the request and remove the listing. This helps create a safe, transparent, and respectful experience for everyone involved. Why didn’t all my data get imported?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093677-changelog-june-2018",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000037287-11-03-17-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109094-install-user-consent-tools-gdpr-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-005",
+        "requirement": "Business owners must complete email verification after registration prior to submitting listings.",
+        "relevant_documentation": [
+            {
+                "title": "How to Verify a Listing",
+                "content": "Once the member has been set to Verified in the Quick Edit module, the administrator can notify the member by sending the built-in verified confirmation email. The email template to use is: business-listing-verified This template can be customized within the email templates settings before sending.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+                "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+                "content": "Important Note: If the Send Copy of Email to Default Website Email Address checkbox setting is checked and if the member clicks on the Resend Verification Email via their member dashboard, the copy of the email will be sent out to the default website email address (each time the button (1) is clicked). If this setting is unchecked, only the member will receive this verification email each time the button is clicked.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            },
+            {
+                "title": "06/16/17 - Software Updates",
+                "content": "If your license was purchased before this week, you can activate it by following these instructions: Navigate to the site Admin >> Toolbox >> Form Manager Search for the Newsletter Form >> Edit Form Settings Activate Email Settings Use this email template: newsletter-signup-user Forms Involved: Website - Newsletter Footer Website - Newsletter Sidebar Widgets Involved: Bootstrap Theme - Module - Newsletter Actions The \"Send Verification Email\" Box is now based on text labels. Forms Involved: Bootstrap Theme Framework The Account Notification Manger as now based on a text label. Widgets Involved: Bootstrap Theme - Account - Status Notifications",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000031120-06-16-17-software-updates"
+            },
+            {
+                "title": "Update Verify Listing Form - Dashboard Installer",
+                "content": "The verify listing form now uses the contact-us and contact-form-submission email templates and appends submissions to Form Inquiries. There is nothing to reconfigure afterward, though the form and its email templates can be reviewed to confirm they read as intended.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer"
+            },
+            {
+                "title": "Instant Business Data",
+                "content": "While email addresses are not guaranteed to be included, they may occasionally be found and included with the data. Are email addresses included? While email addresses are not guaranteed to be included, they may occasionally be found and included with the data. What if a business doesn’t want to be listed on my site? If a business you’ve imported requests to be removed from your site, it’s best practice to comply with the request and remove the listing. This helps create a safe, transparent, and respectful experience for everyone involved. What if a business doesn’t want to be listed on my site? If a business you’ve imported requests to be removed from your site, it’s best practice to comply with the request and remove the listing. This helps create a safe, transparent, and respectful experience for everyone involved. Why didn’t all my data get imported?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000031120-06-16-17-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-006",
+        "requirement": "The platform must provide a self-service password reset mechanism for registered users.",
+        "relevant_documentation": [
+            {
+                "title": "Changing a Members Password",
+                "content": "Every Brilliant Directories website includes a default password retrieval page accessible at /login/retrieval . Members can use this page to request a password reset email if their current password has been forgotten. To reset a password via the retrieval page: The member navigates to the site's /login/retrieval page. The member enters their registered login email address in the field provided. The member clicks \"Get My Password\" . The system sends a password reset email to that address. The member opens the email and clicks the reset link. The reset link redirects the member to a page where a new password can be set.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password"
+            },
+            {
+                "title": "Encrypt Member Passwords - Dashboard Installer",
+                "content": "Existing members keep their passwords and stay logged in — the upgrade changes how passwords are stored, not the passwords themselves. To confirm everything works, use the Forgot Password link on the site's login page with a test member account and verify the reset email arrives.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109013-encrypt-member-passwords-dashboard-installer"
+            },
+            {
+                "title": "Enhancing Security with Two-Factor Authentication (2FA)",
+                "content": "Getting started with 2FA is straightforward. Users should follow these steps: Log In: Begin by entering the username and password. Provide Additional Verification: After the initial login, users will be prompted to provide a second form of verification. This will involve receiving a code via email, which is required to log in to the admin section of the website. If users wish for the browser to remember their password for the next 7 days, they can select the checkbox to remember the device. If the user logs in from a different device, the system will prompt for the code sent via email once more. The One Time Passcode will be sent to the Username email.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100753-enhancing-security-with-two-factor-authentication-2fa-"
+            },
+            {
+                "title": "Web Page \"Page Types\"",
+                "content": "Every Brilliant Directories website will come with a default URL called /login/retrieval, where members can receive an email to update their password if they forget it. This option allows you to customize the elements on this page.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000000921-web-page-page-types-"
+            },
+            {
+                "title": "Admin Login",
+                "content": "Click on \" I forgot my password\" : Enter the Account Email Address and click on \"Send Password Reset Email »\" : Shortly, the \" Reset Password \" email will be sent: The link will redirect to this page where the new password is entered:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028835-admin-login"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109013-encrypt-member-passwords-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100753-enhancing-security-with-two-factor-authentication-2fa-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000000921-web-page-page-types-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028835-admin-login"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-007",
+        "requirement": "A single business owner account must be able to create and manage multiple business listings/branches.",
+        "relevant_documentation": [
+            {
+                "title": "Claimable Business Listings",
+                "content": "On the Sign Ups & Upgrades select under Account Type : \" Claim \"",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "Quick Create Wizard - Create New Member",
+                "content": "Here the admin will need to select whether this member represents a company or an individual. For more information about listing types What are Listing Types and the Differences Between Company vs. Individual Profiles",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000105769-quick-create-wizard-create-new-member"
+            },
+            {
+                "title": "Settings » Advanced Settings » Sign Ups & Billing",
+                "content": "Members can have multiple accounts with the same email address (but they need different passwords).",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing"
+            },
+            {
+                "title": "Admin Role Permissions",
+                "content": "The first step is to create an Admin Role. This role can then be assigned to one or more Admin account. To create a Role, click on the \" N ew Admin Role + \" button:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions"
+            },
+            {
+                "title": "Multi-Member Manager",
+                "content": "Navigate to Finance >> Membership Plans: Click on \"Edit\" for the membership plan that can have access to the multi-listing add-on: Click on the \"Post Publishing\" tab, and then check the boxes for the Sub Accounts feature: Activate - This will activate this add-on for this membership level. Hide Parent Account - this will hide main account but it will display all the sub accounts that were created. Show Sub-Account Tab - This will activate a tab in the member's main account showing a link to the sub accounts. The admin can also limit the number of sub accounts members can have by toggling the \"Max Limit\" number.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000030828-multi-member-manager"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105769-quick-create-wizard-create-new-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000030828-multi-member-manager"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-008",
+        "requirement": "The system must send an automated email notification to the business owner whenever a customer submits an enquiry.",
+        "relevant_documentation": [
+            {
+                "title": "Edit Form Settings » Email Notifications",
+                "content": "Email User After Submission If enabled, an email will be sent to the user after submitting the form. This will only work if the following field is added to the form, which comes by default in the Contact Us, Coming Soon, and Report This Post (add-on) forms. Variable: inquiry_email ** This field is not necessary for Listing (Contact Details, Additional Details, About) or Post Type (Properties, Articles, Classifieds, etc) forms. The reason is that the member does not need an email notification if they just filled out the form for a post they want to publish. ** The Admin of the site would be the only one that needs the notification that the form has been filled out. The setting for this is explained below. The Newsletter and Get Matched forms will automatically send out emails to the submitter, this is hardcoded in the system code.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications"
+            },
+            {
+                "title": "Billing Reminder Email Settings",
+                "content": "These are the events that will trigger an email to be sent. More options are planned for the future, but currently, the events that will trigger an email to be sent are: New Payments Received - This email will be sent to the member when a payment is received for an invoice. If the payment is for an invoice generated at the same time the payment is received (EG: a new paid member signup or a membership upgrade), a copy of this email will also be sent to the Admin of the site. If the payment received was for a scheduled invoice (EG: a monthly or yearly subscription payment, payment after a free trial expires, etc), a copy of the Payment Received email will not be sent to the Admin of the site. This email can only be sent with the \"Same Day (Instant)\" option selected for the \"Send Email When\" setting.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000069276-billing-reminder-email-settings"
+            },
+            {
+                "title": "Quick Create Wizard - Create Invoice",
+                "content": "Email Invoice opens the compose window in a pop-up, already filled in. Nothing is sent until Send is clicked, so the email can be checked or changed first. The member's email address is the recipient. The [REMINDER] Upcoming Payment Notice email template is selected, with its subject. The message shows this invoice's description, total due and due date. The sender is the site's own sender name and email address.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice"
+            },
+            {
+                "title": "Auto-Match Workflows » Additional Notifications Settings",
+                "content": "These emails go to the matched members. Email Member After Accepting Lead : Emails members the full lead, including the visitor's contact details, after they accept or buy it. Email Member When a Lead Is Sold Out : Emails a member who tries to accept a lead once every spot is filled (the lead reached its Maximum Accepted Matches ).",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000067996-auto-match-workflows-additional-notifications-settings"
+            },
+            {
+                "title": "Billing Reminder Emails - From A Member's Perspective",
+                "content": "If the same invoice is still past due, the system will then send the third past due reminder. Email sent to the member: NOTE: If the Admin of the website modifies the member's billing subscription, then the email notifications process will be stopped automatically.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000069319-billing-reminder-emails-from-a-member-s-perspective"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000069276-billing-reminder-email-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000067996-auto-match-workflows-additional-notifications-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000069319-billing-reminder-emails-from-a-member-s-perspective"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-009",
+        "requirement": "Customers must receive an on-screen confirmation message indicating their enquiry was submitted successfully.",
+        "relevant_documentation": [
+            {
+                "title": "In-Depth Look into Form Fields and their Settings",
+                "content": "This setting determines whether the field must be completed before the form can be submitted (1). When it is on, a red asterisk appears next to the field label on the form (2).",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000059251-in-depth-look-into-form-fields-and-their-settings"
+            },
+            {
+                "title": "Report This Page",
+                "content": "When clicked on Report This Page button, a pop-up module will appear: When filled and submitted, a confirmation message will appear: Website owner can access these messages via Emails --> Form Inquries : The admin will be able to differentiate Form Inquiries by checking its Origin Form field. Inquiries that comes via Report This Page add-on will have the report_post_form variable name on it (as it is highlighted on the image above). The admin will also able to know which page that this is reported on via Origin URL field (also highlighted on the image above). Clicking on View Inquiry will display the full details of the message received:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000056398-report-this-page"
+            },
+            {
+                "title": "How to Verify a Listing",
+                "content": "Submitted verification requests are stored in the Forms Inbox and can be reviewed by the administrator before a verification decision is made. Reference: Emails » Forms Inbox",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+                "title": "Update Verify Listing Form - Dashboard Installer",
+                "content": "The updated settings let the verify listing form use proper email templates for both the visitor confirmation and the admin notification, and routing it through the Save Form widget with the renamed inquiry_email field means submissions are appended to the site's Form Inquiries. Without these changes the form cannot take advantage of those template and inquiry-tracking features.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer"
+            },
+            {
+                "title": "Edit Form Settings » Email Notifications",
+                "content": "Email User After Submission If enabled, an email will be sent to the user after submitting the form. This will only work if the following field is added to the form, which comes by default in the Contact Us, Coming Soon, and Report This Post (add-on) forms. Variable: inquiry_email ** This field is not necessary for Listing (Contact Details, Additional Details, About) or Post Type (Properties, Articles, Classifieds, etc) forms. The reason is that the member does not need an email notification if they just filled out the form for a post they want to publish. ** The Admin of the site would be the only one that needs the notification that the form has been filled out. The setting for this is explained below. The Newsletter and Get Matched forms will automatically send out emails to the submitter, this is hardcoded in the system code.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000059251-in-depth-look-into-form-fields-and-their-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000056398-report-this-page",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-010",
+        "requirement": "Business owners must not be able to delete listings directly; they must submit a deletion request subject to admin review and approval.",
+        "relevant_documentation": [
+            {
+                "title": "Admin Role Permissions",
+                "content": "The \" Owner \" role is only assigned to the license holder and has access to all Admin functionality. This Role is not editable. Any accounts with the \" Owner \" role cannot be deleted from the site.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions"
+            },
+            {
+                "title": "How To Manage Leads Sent To Claim Listings",
+                "content": "• Encourage them to claim and manage their listing. Since the lead notification email contains access to the member account, the business owner should immediately secure the account by updating the password. During the call: 1. Ask the business owner to open the lead notification email. 2. Have them click the link included in the email. 3. Navigate to Account >> Change Password. 4. Assist them in creating a new password. For detailed instructions, refer to: Changing a Members Password After the business owner has successfully accessed the account, manually move the member from the Claim Listing membership level to the appropriate active membership level. This ensures the listing is no longer treated as an unclaimed profile. If the business owner is not interested in managing the listing: • Remove the listing from the directory. • Follow up with the lead submitter. • Offer to connect them with alternative businesses listed on the website.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000007991-how-to-manage-leads-sent-to-claim-listings"
+            },
+            {
+                "title": "What are Listing Types and the Differences Between Company vs. Individual Profiles",
+                "content": "To not allow members to change their listing type, first, identify the Contact Details Form being used for this membership plan under Member's Dashboard tab and click on Edit Form : And customize the form to change the Type of Field of the listing_type field from Dropdown List to be Hidden Field : Pre-selecting a listing type via membership plan and making this field a hidden field will make sure these members will always be a specific listing type. This can be a very helpful workaround if a membership plan is dedicated to only businesses.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000086978-what-are-listing-types-and-the-differences-between-company-vs-individual-profiles"
+            },
+            {
+                "title": "My Members » Smart Lists",
+                "content": "Manually deletes a single smart list at a time.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000071871-my-members-smart-lists"
+            },
+            {
+                "title": "Settings » Domain Manager » Usage and Storage Cleanup",
+                "content": "The administrator must have permission to view website resources. Download any export or backup files that must be retained before running cleanup. Export files are also deleted automatically 24 hours after they are made.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000098735-settings-domain-manager-usage-and-storage-cleanup"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000007991-how-to-manage-leads-sent-to-claim-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000086978-what-are-listing-types-and-the-differences-between-company-vs-individual-profiles",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000071871-my-members-smart-lists",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000098735-settings-domain-manager-usage-and-storage-cleanup"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-011",
+        "requirement": "The initial release of the website must be implemented in English only.",
+        "relevant_documentation": [
+            {
+                "title": "How To Edit/Change Default Language of Websites",
+                "content": "Please note that for multi-lingual websites, we recommend using the \" Google Website Translator \" add-on. This tool allows visitors to seamlessly switch between different languages, providing a more user-friendly experience.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000682670-how-to-edit-change-default-language-of-websites"
+            },
+            {
+                "title": "How to Localize the Website",
+                "content": "Go into Settings >> General Settings >> Localization:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000003018-how-to-localize-the-website"
+            },
+            {
+                "title": "Add Support For Spanish Text Labels - Dashboard Installer",
+                "content": "The installer appears when the website_labels table is missing one or more of the three language columns. Each language is its own step with its own check, so a site that already has the Spanish column but not the French or German ones will still see this installer until all three are in place. This is a legacy condition: sites created before multi-language label support existed will typically have all three steps pending, and that is expected.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer"
+            },
+            {
+                "title": "Google Website Translator",
+                "content": "Growing and managing an international directory or membership website can be challenging… especially if the members and users speak different languages. The Google Website Translator add-on will add a drop-down menu to the website, allowing users to select their language. Once selected, Google Translate will be used to translate the front-end of the website to the user’s selected language. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Google Website Translator Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000044521-google-website-translator"
+            },
+            {
+                "title": "Settings » Advanced Settings » Global",
+                "content": "Will modify text if the language of the website should be read from the right side of the page to the left.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682670-how-to-edit-change-default-language-of-websites",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000003018-how-to-localize-the-website",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000044521-google-website-translator",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-012",
+        "requirement": "The website must feature a fully responsive design optimized for mobile phone users.",
+        "relevant_documentation": [
+            {
+                "title": "Settings » Advanced Settings » Global",
+                "content": "If enabled, the first web page visited from a mobile device will display a brief loading message, which helps improve page speed metrics.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+            },
+            {
+                "title": "Design Settings » Homepage » Select Content to Display » About Website and Join Offer",
+                "content": "This setting controls if this section will be displayed on mobile devices or not. No This will show the section on mobile devices. Yes This will hide the section on mobile devices",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000098610-design-settings-homepage-select-content-to-display-about-website-and-join-offer"
+            },
+            {
+                "title": "Optimizing Website Performance",
+                "content": "When the advanced setting Front-End Optimization: Mobile Preloader (front_end_optimization_mobile_preloader) is enabled, the first page visited from a mobile device will display a brief loading screen. This feature helps improve perceived page speed and performance metrics. The loading screen appears only once per device during the initial visit and does not display again while navigating the site from the same device. An example of this behavior is illustrated in the GIF below: To activate the setting, go to Settings >> Advanced Settings:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance"
+            },
+            {
+                "title": "How to use Bootstrap",
+                "content": "You only need to change the code once to make it work on your Desktop, Tablet, smart phone and more. Saves time (When loading, developing and more) Compatible with future Web technologies Bootstrap is simply an amazing way to get your site the way you want it, adapt any visual changes very quickly and not worry about developing 3 or more types of code to make it work on different devices. It does this and more for you. In the case you do not wish to apply this code by yourself or do not have the knowledge to get started, we offer training sessions and through the market place, 3rd party developers that can develop the responsive deign for you the way you want. Please watch the following video showcasing the potential of the Grid System for your Brilliant Directories platform: Creating Static Pages with the Bootstrap Grid System",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000005863-how-to-use-bootstrap"
+            },
+            {
+                "title": "Design Settings » Header Design",
+                "content": "These settings will apply for all mobile devices, with these settings hide or display the following sections:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000044979-design-settings-header-design"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000098610-design-settings-homepage-select-content-to-display-about-website-and-join-offer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000005863-how-to-use-bootstrap",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000044979-design-settings-header-design"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-013",
+        "requirement": "The enquiry form must include anti-spam protection (such as CAPTCHA) to prevent automated submissions.",
+        "relevant_documentation": [
+            {
+                "title": "Spam Form Protector Add-On",
+                "content": "Spammers will often submit messages or sign up using disposable email addresses. It is recommended to block these on sites experiencing higher levels of unwanted sign-ups.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046616-spam-form-protector-add-on"
+            },
+            {
+                "title": "Guide 8. How to Enable Form Security with Google reCaptcha",
+                "content": "1. Sign in to the Gmail Account being used for the business. 2. Go to: https://www.google.com/recaptcha/admin/create 3. Provide a label name for the reCAPTCHA key. Add the URL of the website. 4. IMPORTANT: You must select \"reCAPTCHA v2\" and the \"I'm not a robot\" option. reCAPTCHA v2 > \"I'm not a robot\" Checkbox: 5. Provide the URL of the website and/or temporary URL if applicable. Use only the domain without HTTP / HTTPS and www . e.g : loveanimalsandplants.com 6. Accept the Terms of Service. 7. Click on Submit Please see these steps Live: 8. Copy the Site Key Provided. 9. Copy the Secret Key Provided.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000019817-guide-8-how-to-enable-form-security-with-google-recaptcha"
+            },
+            {
+                "title": "How to Prevent and Minimize Unwanted Spam Emails",
+                "content": "Read more: Members-Only Content This add-on provides full control over who can access the website’s content by requiring designated “members” to log in before being able to view certain pages. In this case the pages with the forms can be protected.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000099550-how-to-prevent-and-minimize-unwanted-spam-emails"
+            },
+            {
+                "title": "Changelog - December 2021",
+                "content": "We fixed an issue which was preventing the system from submitting the \"Website - Lead Form - Get Matched\" form when the form was customized and using the new \" Security - Google reCaptcha \" form field type in some cases. In all, over 90 feature enhancements and software updates were released this month. In all, over 90 feature enhancements and software updates were released this month.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000093719-changelog-december-2021"
+            },
+            {
+                "title": "Setup Essentials - Required Steps to Setup the Directory",
+                "content": "In order to have the public forms protected from spam, a reCAPTCHA key must be added to the site. As Google describes it, \"reCAPTCHA is a free service that protects the website from spam and abuse. reCAPTCHA uses an advanced risk analysis engine and adaptive CAPTCHAs to keep automated software from engaging in abusive activities on the site. It does this while letting the valid users pass through with ease.\" Read more about reCAPTCHA here. Set Up Google reCAPTCHA Key NOTE: Before completing this step, a live domain name must be connected first. Please see: How To Move The Site To A Live Domain.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046616-spam-form-protector-add-on",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000019817-guide-8-how-to-enable-form-security-with-google-recaptcha",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000099550-how-to-prevent-and-minimize-unwanted-spam-emails",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093719-changelog-december-2021",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-014",
+        "requirement": "Payment processing and subscription billing features are strictly excluded from the first version.",
+        "relevant_documentation": [
+            {
+                "title": "Manual Billing Management - Accept Cash, Bank Transfers, or Unsupported Payment Gateways",
+                "content": "When clicking \"Yes, continue\" it will generate the next invoice immediately. So if today is 11/29/2020 and the next invoice should be paid on 11/29/2021 (a year later ) that unpaid invoice will appear in the \"Upcoming Payments\" section of the Transaction History for a whole year and this might be confusing for the owner of the site, especially when there are a lot of upcoming payments. In summary, selecting No preserves the normal billing scheduler and it will be easier for the admin to handle the next payments. 10. Regardless of choosing \"Yes or No\" in the step above, the system will mark the invoice as \"Paid\": To learn how to cancel/stop orders (Subscriptions) read this article: How Do I Cancel Payment Subscriptions - Orders",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051955-manual-billing-management-accept-cash-bank-transfers-or-unsupported-payment-gateways"
+            },
+            {
+                "title": "Settings » Advanced Settings » Sign Ups & Billing",
+                "content": "Select the types of transactions where member credits can be applied. If an item is unchecked, member credits will not be used for those types of transactions.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing"
+            },
+            {
+                "title": "Mandatory Fields For Member Imports",
+                "content": "The following fields are optional for standard member imports. However, when importing existing subscription information, both fields must be provided together. IMPORTANT: Subscription and billing fields are optional and are not required for standard member imports. However, if importing subscription information, both subscription_start_date and billing_cycle must be included together.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports"
+            },
+            {
+                "title": "Free Trial Period",
+                "content": "Credit-card fields are hidden during checkout. The member must add a valid payment method before paid billing begins. If payment cannot be collected when the trial ends, the member is marked as Past Due .",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period"
+            },
+            {
+                "title": "Easy Coupon Codes",
+                "content": "If set to YES ( YES - Require Card ), the credit card fields still show when the code brings the checkout total to 0.00: If set to NO ( NO - Hide Credit Card Fields ), the credit card fields are hidden when the code brings the checkout total to 0.00, so the signup completes without billing information.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000032881-easy-coupon-codes"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051955-manual-billing-management-accept-cash-bank-transfers-or-unsupported-payment-gateways",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000032881-easy-coupon-codes"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-015",
+        "requirement": "The admin dashboard must display listing counts, including total registered businesses and listing statuses.",
+        "relevant_documentation": [
+            {
+                "title": "Finance » Membership Plans - Member Dashboard",
+                "content": "If set to YES, the system will display the Manage Listing module in the member's dashboard.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049066-finance-membership-plans-member-dashboard"
+            },
+            {
+                "title": "Admin Dashboard Modules",
+                "content": "In order for these stats to show, the site will need to have the Member Profile Analytics add-on . In this section, the admin will be able to see the top 10 ways visitors engage with members who have Profile Statistics enabled, with the total number of interactions, and will have the ability to filter by different timeframes.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules"
+            },
+            {
+                "title": "API Reference - Membership Plans",
+                "content": "Field Type Description show_dashboard_steps integer Whether the getting-started steps are shown on the member dashboard show_dashboard_progress_bar integer Whether the profile completion progress bar is shown show_dashboard_manage_listing integer Whether the Manage Listing panel is shown show_dashboard_account_details integer Whether the Account Details panel is shown show_dashboard_qr_code integer Whether the profile QR code is shown show_dashboard_member_badge integer Whether the member badge is shown show_dashboard_transaction_history integer Whether transaction history is shown show_add_content integer Whether the Add Content control is shown show_business_toolkit integer Whether the business toolkit is shown show_subaccounts_tab integer Whether the sub-accounts tab is shown hide_parent_accounts integer Whether parent accounts are hidden from sub-account holders delete_sub_accounts integer Whether members may delete their own sub-accounts hide_billing_links integer Whether billing",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000108102-api-reference-membership-plans"
+            },
+            {
+                "title": "Account Dashboard",
+                "content": "Selecting My Active Sites displays a list of all currently active websites within the account. This section allows management and access to each live site. Other tabs appear beside it only when the account has websites in them: Ready to Activate , Add-Ons to Install , Inactive Sites and Invites . This section includes information pertaining to each individual site: Sort Dropdown – Displays sorting options for the website list (Site ID Highest/Lowest, Name A–Z/Z–A, Revenue Highest/Lowest, Members Highest/Lowest). Website Count Indicator – Displays the total number of websites associated with the account. Role Filter – Filters websites by assigned role (Owner or Collaborator). Search Field (Filter Name or ID) – Filters websites by website name or Site ID. View Toggle (Grid/List) – Switches between grid view and list view display formats. Site ID Badge – Displays the unique Site ID assigned to the website.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard"
+            },
+            {
+                "title": "Description of each data table under _directory database",
+                "content": "Log of all website activity shown on the Dashboard >> Activity Tracker page in the Admin area.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000085676-description-of-each-data-table-under-directory-database"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049066-finance-membership-plans-member-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108102-api-reference-membership-plans",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000085676-description-of-each-data-table-under-directory-database"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M2-016",
+        "requirement": "Hosting infrastructure and domain registration must be determined and finalized.",
+        "relevant_documentation": [
+            {
+                "title": "Settings » Domain Manager",
+                "content": "Tab Purpose Domain Check the address, registrar, expiration, connection method, nameservers, and record details. Connect or change the domain, connect a WordPress website, and choose the web address style. SSL Check the security certificate and secure website connection. Install or recheck a certificate when the corresponding action is available. Emails Check the sending address, SPF, DKIM, and sender authentication. Mailboxes Check incoming mail routing and manage supported website mailboxes. DNS Manage records for a connected Cloudflare zone or BD-hosted DNS, or inspect public records when DNS is hosted elsewhere. Cloudflare Connect the Cloudflare account and manage the available Cloudflare settings. Diagnostics Inspect detailed connection and certificate findings and website update information. Speed Run a website performance check and review saved results. Usage Review resource usage, available limits, and supported storage cleanup options.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000682661-settings-domain-manager"
+            },
+            {
+                "title": "Setup Essentials - Required Steps to Setup the Directory",
+                "content": "All new Brilliant Directories websites will be connected to a \"Staging URL\", which is a temporary URL that can be used while the site is being built. One of the advantages of having a staging URL is that the site can be worked on without impacting the eventual domain. Some users prefer to wait until their website has all of the proper keywords and settings configured to avoid having their websites indexed before it is ready. Once the site is ready, follow the steps to connect the domain here: Connecting a Domain with the Domain Manager After completing Phase 1 of 2 with the 3 setups shown above, the last 3 will show like below as Phase 2 of 2 to complete the full setup.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory"
+            },
+            {
+                "title": "How to Connect a Domain to a Brilliant Directories Website",
+                "content": "The Point Domain stage reports where the address currently points, says where the records are added, and lists each record with its own Pointed or Not pointed yet status. Copy the site's own target from this screen; an example address from documentation is not a usable target. Instructions opens the step-by-step guide below the records, and Use a different address returns to Check It . Records are added wherever the domain's DNS is answered, which is not always the company where the domain was bought. The stage decides from the domain's nameservers: When it recognizes the DNS provider, it names it: at the provider, such as Cloudflare or GoDaddy. When the nameservers belong to a host it does not recognize, it reads Add the record below with your DNS host, which answers from the first nameserver, such as a.iana-servers.net . Below the records, it lists every nameserver, says that is where the record goes, and names the registrar separately.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000019271-how-to-connect-a-domain-to-a-brilliant-directories-website"
+            },
+            {
+                "title": "Moving Your Website to a New Server (Site Transfer Wizard)",
+                "content": "The transfer wizard automates the parts of a server move that used to require support tickets: it detects how your domain is currently pointed (CNAME/ALIAS record, A record, or a connected Cloudflare account) and adjusts the guided steps to match, so you only see the instructions that apply to your setup. The process supports cPanel-hosted configurations and includes a streamlined Cloudflare connection flow.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109014-moving-your-website-to-a-new-server-site-transfer-wizard-"
+            },
+            {
+                "title": "Settings » Domain Manager » Emails and Sender Authentication",
+                "content": "Locate the Sender Authentication card. If setup is offered, follow its setup action to generate the site's records. Review the status, type, host, and value of each displayed record. If the panel offers automatic publication, review and apply that action. If manual publication is required, add the records at the active DNS provider. Click Re-check after the records are saved. The panel can publish records when the DNS is hosted by Brilliant Directories or the correct Cloudflare zone is connected. DNS hosted elsewhere still requires a change at that provider. During a domain switch, the system attempts the same authentication setup and reports whether manual work remains. A record should be entered using all of its displayed fields: Type: The type shown for that record Name: The exact Name / Host shown Value: The exact generated value shown Some DNS providers automatically append the domain to a host entry. Check the resulting complete hostname so the domain is not appended twice.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000090615-settings-domain-manager-emails-and-sender-authentication"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682661-settings-domain-manager",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000019271-how-to-connect-a-domain-to-a-brilliant-directories-website",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109014-moving-your-website-to-a-new-server-site-transfer-wizard-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000090615-settings-domain-manager-emails-and-sender-authentication"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-001",
+        "requirement": "Develop mobile applications for Android and iOS to enable users to search for businesses, planned as a secondary phase following the initial website launch.",
+        "relevant_documentation": [
+            {
+                "title": "How to Turn The Brilliant Directories Directory Website into a Mobile Application for Apple & Android",
+                "content": "Publishing a mobile app requires developer accounts with the app stores. These accounts, review processes, and any associated fees are managed directly between you and the app store provider.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000008202-how-to-turn-the-brilliant-directories-directory-website-into-a-mobile-application-for-apple-android"
+            },
+            {
+                "title": "Brilliant Directories Mobile App: Manage Your Website From Anywhere",
+                "content": "The revenue search tools make it easier to locate a specific payment when multiple transactions are available. Revenue records can be filtered using options such as: User Email User Name Product Name For example, selecting User Email and entering a member's email address can quickly narrow the transaction list to payments associated with that member.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109533-brilliant-directories-mobile-app-manage-your-website-from-anywhere"
+            },
+            {
+                "title": "How to Enable Maps",
+                "content": "Google Cloud Screen Does Not Match This Article -- Google may update labels, layouts, and setup screens at any time. If the screen looks different, focus on the goal listed in each step. The main requirements are still the same: billing must be active, the required APIs must be enabled, the API key must be created, and the key must be restricted to the correct website domains. Google Shows a Questionnaire -- The questionnaire is part of Google’s setup process. Answer the questions based on the website or project being connected. Brilliant Directories does not require one specific answer pattern for the Google questionnaire. SDK Options Appear in Google -- For a standard Brilliant Directories website setup, SDK options are not needed. Ignore iOS SDK, Android SDK, Navigation SDK, Fleet Engine, and mobile app setup options unless a separate custom mobile app project specifically requires them.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000108610-how-to-enable-maps"
+            },
+            {
+                "title": "06/20/2025 - Software Updates",
+                "content": "Updated the \"Header Search\" Design Setting in the \"Header Mobile-View Settings\" section to include a new option called \"Compact on Mobile\" . This option displays a search icon next to the menu icon on mobile; when clicked, it toggles the search header open. Widget Involved: Bootstrap Theme - Custom Appearance Settings Bootstrap Theme - Header - Main Menu Added new Website & Organization schema that now loads on all frontend pages to improve SEO and enhance structured data for better visibility in search engine results. Widgets Involved: Bootstrap Theme - Footer - Scripts Bootstrap Theme - Social Media Links Bootstrap Theme Framework",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000104941-06-20-2025-software-updates"
+            },
+            {
+                "title": "Guide 9. How to Enable Maps with Google Maps API",
+                "content": "Google Cloud Screen Does Not Match This Article -- Google may update labels, layouts, and setup screens at any time. If the screen looks different, focus on the goal listed in each step. The main requirements are still the same: billing must be active, the required APIs must be enabled, the API key must be created, and the key must be restricted to the correct website domains. Google Shows a Questionnaire -- The questionnaire is part of Google’s setup process. Answer the questions based on the website or project being connected. Brilliant Directories does not require one specific answer pattern for the Google questionnaire. SDK Options Appear in Google -- For a standard Brilliant Directories website setup, SDK options are not needed. Ignore iOS SDK, Android SDK, Navigation SDK, Fleet Engine, and mobile app setup options unless a separate custom mobile app project specifically requires them.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000019818-guide-9-how-to-enable-maps-with-google-maps-api"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008202-how-to-turn-the-brilliant-directories-directory-website-into-a-mobile-application-for-apple-android",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109533-brilliant-directories-mobile-app-manage-your-website-from-anywhere",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108610-how-to-enable-maps",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104941-06-20-2025-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000019818-guide-9-how-to-enable-maps-with-google-maps-api"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-002",
+        "requirement": "Implement a tiered subscription model for business owners consisting of one free plan and two paid plans with enhanced visibility.",
+        "relevant_documentation": [
+            {
+                "title": "How to Structure and Maximize Value Across 3 Member Tiers",
+                "content": "Use these three membership tiers as a flexible starting point. Adjust pricing, visibility, and access based on the needs of the target audience or niche. Encourage upgrades by clearly communicating the added value of each plan and by showing examples of premium features in use. Feature Basic Premium Elite Directory Listing ✔ ✔ ✔ Search Placement Standard Featured Top Logo & Media Limited Full Full Social Links ✔ ✔ ✔ Custom Profile URL ✔ ✔ ✔ Post Articles / Events Limited Unlimited Unlimited Instant Leads ✔ ✔ Priority Dashboard Access Basic Full Full + Analytics Profile Ads Shown Optional Removed Spotlight Feature ✔ Optional ✔ Support Standard Standard Concierge Recognition Badges — — Verified",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000106349-how-to-structure-and-maximize-value-across-3-member-tiers"
+            },
+            {
+                "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+                "content": "Membership Plans can be \" Free \" or \" Paid \", but if the site has the Claimable Business Listings add-on enabled, a third option called ‘Claim’ will appear. Some settings vary depending on the account type. For example, selecting the \"Free\" option will hide settings that only apply to paid membership plans. Below is a more detailed explanation:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            },
+            {
+                "title": "How to Create New Membership Plans - Add Free or Paid Membership Plans",
+                "content": "Also in the Sign Ups & Upgrades tab, make sure to select \"Sign Up Email Sent\" --> \"Welcome-basic\" and also make sure the \"After Sign Up, Set Account Status As:\" is set to \"Inactive Account, Requires Email Verification\". This way, members must verify their email addresses before their accounts become active 4. When everything has been set up, create a test member. To do this, scroll up and click the \"Sign Up Page\" button: The 'Select a Payment Option' section will no longer appear and the system will display this form where members can add their email and password. Additional documentation for setting up recurring payments is available here: Setting up Recurring Payments To create one-time subscriptions, read this article: Setting up One Time Payments To edit the amounts displayed on the /join page, read these articles: Side-By-Side Pricing Plans: How To Link Membership Plans To The Price Matrix Guide 5. How to Edit Public Pricing Page (the /join page)",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046487-how-to-create-new-membership-plans-add-free-or-paid-membership-plans"
+            },
+            {
+                "title": "Claimable Business Listings",
+                "content": "Start generating passive revenue with the Claimable Business Listing Add-On. This tool converts imported business data into paying members – a strategy used by Yelp and Yellow Pages. When they find their business profile on the website, they can pay the website to CLAIM that listing and take over the account and add more relevant information about their business. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Claimable Business Listings Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "Sell Digital Products & Services",
+                "content": "The payment type also allows the admin to choose a recurrent subscription, when this option is selected additional fields appear in the form to choose what will be the payment cycles and the amount that will be charged. The options available are: monthly, quarterly, semi-annually, and annually. Multiple cycles can be enabled, at least one option must be selected. The checkout process for recurring subscriptions goes as follows: The user will have the option to choose the cycle they want to subscribe for this product: *If credits or are available these will be automatically applied towards the total cost of the purchase, this is valid for the default Digital Products post type as well as its cloned versions.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000106349-how-to-structure-and-maximize-value-across-3-member-tiers",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046487-how-to-create-new-membership-plans-add-free-or-paid-membership-plans",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-003",
+        "requirement": "Provide both monthly and annual billing frequency options for paid business subscription plans.",
+        "relevant_documentation": [
+            {
+                "title": "Sell Digital Products & Services",
+                "content": "The payment type also allows the admin to choose a recurrent subscription, when this option is selected additional fields appear in the form to choose what will be the payment cycles and the amount that will be charged. The options available are: monthly, quarterly, semi-annually, and annually. Multiple cycles can be enabled, at least one option must be selected. The checkout process for recurring subscriptions goes as follows: The user will have the option to choose the cycle they want to subscribe for this product: *If credits or are available these will be automatically applied towards the total cost of the purchase, this is valid for the default Digital Products post type as well as its cloned versions.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+            },
+            {
+                "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+                "content": "Members who select this option will be billed every 12 months. Entering a value greater than 0 will enable this payment option. This subscription is recurring as well. To set up recurring subscriptions, we recommend reading the following documentation: Setting up Recurring Payments If the website’s currency format or currency suffix/prefix needs to be changed, see this article: Settings » General Settings » Localization",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            },
+            {
+                "title": "API Reference - Users",
+                "content": "billing_cycle string Renewal interval for the subscription. One of monthly , quarterly , semiannually , annually , biennially , or triennially . Matched without regard to capitalization. Not every website offers all six intervals. Membership plans store a separate price for each one, and plans that have no price set for the requested interval reject it, so checking the plan's pricing before choosing a cycle avoids the error. Older websites commonly carry only a monthly and a yearly price, which means the quarterly, semiannual, biennial and triennial values are rejected on those sites.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000108047-api-reference-users"
+            },
+            {
+                "title": "Quick Create Wizard - Create Invoice",
+                "content": "Choose Create Invoice / Request Money for a one-time invoice, or Start Subscription for recurring billing. Both lead through similar steps.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice"
+            },
+            {
+                "title": "Setting up One Time Payments",
+                "content": "When everything has been set up, make a test by creating a new member. To do this, scroll up and click on the \"Sign Up Page\" button: Now, in the \"Select a Payment Option\" should be the amount added to the membership plan settings as a one-time payment: NOTES: If need to create a one-time fee + a recurring payment, add a price to the \"One-time Setup Fee\" and to the monthly, yearly, semi-yearly, and quarterly options. To learn how to set up recurring payments, check this article: Setting up Recurring Payments To create Free Membership Plans read this documentation: Setting up Free Membership Plans To edit the amounts displayed on the /join page, read these articles: Side-By-Side Pricing Plans: How To Link Membership Plans To The Price Matrix Guide 5. How to Edit Public Pricing Page (the /join page)",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000043478-setting-up-one-time-payments"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108047-api-reference-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000043478-setting-up-one-time-payments"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-004",
+        "requirement": "Automatically downgrade business listings to the free plan and disable paid features upon subscription expiration rather than removing the listing.",
+        "relevant_documentation": [
+            {
+                "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+                "content": "Membership Plans can be \" Free \" or \" Paid \", but if the site has the Claimable Business Listings add-on enabled, a third option called ‘Claim’ will appear. Some settings vary depending on the account type. For example, selecting the \"Free\" option will hide settings that only apply to paid membership plans. Below is a more detailed explanation:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            },
+            {
+                "title": "How to Cancel a Brilliant Directories Subscription",
+                "content": "The Change Plan button opens the available plan options for the selected website. Go to the Website Plans tab. Locate the website that needs to be updated. Click Change Plan . Review the available plan options. Select the preferred plan option when ready to make a change. The Change Plan screen displays the current plan, available plan options, plan pricing, and usage comparisons. Plan changes may apply immediately and may include prorated billing depending on the selected change.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription"
+            },
+            {
+                "title": "How to Setup Upgrade/Downgrade Options for Membership Plans",
+                "content": "If the membership plan a member upgrades to includes a Free Trial, the free trial will also be applied during the upgrade process. This means members upgrading to that plan will receive the same trial period as they would during a new sign-up, according to the membership plan's Free Trial settings and this will show in the member dashboard when upgrading:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans"
+            },
+            {
+                "title": "Upgrades/Downgrades From Members Perspective",
+                "content": "For an upgrade to a plan without a free trial, the pop-up lists the Subtotal , any tax that applies to the member, and the Total that is charged when the member clicks Click to Continue : When the new plan includes a free trial for plan changes: if the Free Trial Period add-on is active and the new plan has Enable Free Trial Period (Plan Changes) turned on with a Number of Free Trial Days (Plan Changes) above 0 (see Finance » Membership Plans - Sign Ups & Upgrades ), the pop-up still lists the Subtotal and Total of the new plan (including its one-time setup fee, if it has one), and below them it also shows: Due Now 0.00, because nothing is charged when the member changes plans. The length of the trial, for example \"This plan includes a 90 DAY FREE TRIAL\".",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective"
+            },
+            {
+                "title": "Free Trial Period",
+                "content": "Free trials can also apply when an existing member upgrades to an eligible membership plan. The destination plan must have the free trial enabled and must be configured as an available upgrade option. When the member selects the plan from the Upgrade/Downgrade page, the trial duration and payment start date appear with the plan’s payment information: For instructions on making the plan available during an upgrade, see How to Setup Upgrade/Downgrade Options for Membership Plans .",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-005",
+        "requirement": "Integrate an online payment gateway (tentatively Razorpay) to process business owner subscription payments.",
+        "relevant_documentation": [
+            {
+                "title": "Setting Up Razorpay",
+                "content": "Log in to the Brilliant Directories Admin . Navigate to Finance → Payment Settings . Click Add a New Payment Gateway . Select Razorpay from the list of available payment gateways.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000103082-setting-up-razorpay"
+            },
+            {
+                "title": "Supported Payment Gateways",
+                "content": "Of the thousands of Brilliant Directories websites that have a payment gateway connected, users have rarely reported issues when setting up Stripe, even if they have had issues trying to set up a different payment gateway in the past. Website Member Experience: Once Stripe is connected as the website payment gateway, members of the site never know that Stripe is being used to process payments. Members never have to leave the website to pay, and the website's name shows up on their credit card statement. When Stripe attempts to process payments from the members, it has an extremely high rate of successful transactions, being able to capture payment successfully.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000006843-supported-payment-gateways"
+            },
+            {
+                "title": "Setting Up PayFast (South Africa) As Your Payment Gateway",
+                "content": "Before processing live transactions, test payments can be completed using the PayFast sandbox environment. To access the sandbox, navigate to https://sandbox.payfast.co.za and sign in using the PayFast account email address. After signing in, the sandbox environment provides a Merchant ID, Merchant Key, Buyer Email, and Buyer Pass for testing purposes. These credentials should be saved, as they will be required during the test payment process.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000043027-setting-up-payfast-south-africa-as-your-payment-gateway"
+            },
+            {
+                "title": "Finance » Payment Settings - Setting Up A Payment Gateway",
+                "content": "Customer ID's can be imported during the member import process .",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway"
+            },
+            {
+                "title": "Sell Digital Products & Services",
+                "content": "The payment type also allows the admin to choose a recurrent subscription, when this option is selected additional fields appear in the form to choose what will be the payment cycles and the amount that will be charged. The options available are: monthly, quarterly, semi-annually, and annually. Multiple cycles can be enabled, at least one option must be selected. The checkout process for recurring subscriptions goes as follows: The user will have the option to choose the cycle they want to subscribe for this product: *If credits or are available these will be automatically applied towards the total cost of the purchase, this is valid for the default Digital Products post type as well as its cloned versions.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000103082-setting-up-razorpay",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000006843-supported-payment-gateways",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000043027-setting-up-payfast-south-africa-as-your-payment-gateway",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673830-finance-payment-settings-setting-up-a-payment-gateway",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-006",
+        "requirement": "Send automated WhatsApp notifications to business owners when customers submit new enquiries and upon listing approval or rejection.",
+        "relevant_documentation": [
+            {
+                "title": "Auto-Match Workflows » Additional Notifications Settings",
+                "content": "More information on sending members SMS lead notifications: How To Send SMS Notifications To Members When They Receive a Lead",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000067996-auto-match-workflows-additional-notifications-settings"
+            },
+            {
+                "title": "How To Send SMS Notifications To Members When They Receive a Lead",
+                "content": "Before configuring SMS notifications, make sure you have: The Automatic Lead Matching Add-On enabled on your website. An active account with an Email-to-SMS provider such as TextMagic. We recommend TextMagic.com and will use this platform as an example in this tutorial.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000040224-how-to-send-sms-notifications-to-members-when-they-receive-a-lead"
+            },
+            {
+                "title": "Member Leads » Lead Settings » Notifications",
+                "content": "Navigate to Interactions » Member Leads (1). Click Lead Settings (2) at the top of the page. In the Lead Settings drawer, click Notifications under Lead Rules in the side menu. The Notifications settings have two tabs: Admin : Controls notifications sent to the website administrators. Visitor : Controls notifications sent to the visitor who submits the lead form. With the Automatic Lead Matching add-on, open the Lead Rules tab of the drawer, click Edit beside a rule and then click Notifications . Each rule has more notification options there (see Auto-Match Workflows » Additional Notifications Settings ).",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000008056-member-leads-lead-settings-notifications"
+            },
+            {
+                "title": "Edit Form Settings » Email Notifications",
+                "content": "Email User After Submission If enabled, an email will be sent to the user after submitting the form. This will only work if the following field is added to the form, which comes by default in the Contact Us, Coming Soon, and Report This Post (add-on) forms. Variable: inquiry_email ** This field is not necessary for Listing (Contact Details, Additional Details, About) or Post Type (Properties, Articles, Classifieds, etc) forms. The reason is that the member does not need an email notification if they just filled out the form for a post they want to publish. ** The Admin of the site would be the only one that needs the notification that the form has been filled out. The setting for this is explained below. The Newsletter and Get Matched forms will automatically send out emails to the submitter, this is hardcoded in the system code.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications"
+            },
+            {
+                "title": "Account Dashboard » Notification Settings",
+                "content": "Website notifications – Shows alerts in the Account Dashboard notification bell. Use the switch on the right of the channel to turn it on or off, and the arrow to expand or collapse its options. The label next to the channel name shows its current state. All my websites – Covers every website on the account, including any website added later. Notify me about – Turns each type of activity on or off for this channel: New member signups , New payments , Plan changes , New leads , New reviews , Form inquiries , Support messages and Member logins . Send a test notification – Sends a sample notification through the channel to confirm it works. Desktop notifications – Browser pop-ups on this computer, even when the dashboard is closed. Click Enable desktop notifications and allow notifications when the browser asks. The channel then has its own website and activity options. Mobile app (in-app) – Push notifications on the ManageMyDirectory.com mobile app.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000067996-auto-match-workflows-additional-notifications-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000040224-how-to-send-sms-notifications-to-members-when-they-receive-a-lead",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008056-member-leads-lead-settings-notifications",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-007",
+        "requirement": "Provide a reporting dashboard in the main admin panel to view subscription revenue, active and expired plans, payment history, and business counts per plan.",
+        "relevant_documentation": [
+            {
+                "title": "Admin Dashboard Modules",
+                "content": "The website analytics section will display analytics such as signups, logins, leads, reviews, posts, and comments. The admin will be able to select a timeframe and whether the results should be displayed daily, weekly, or monthly. The admin will be able to choose between the Website Analytics and the Financial Analytics. The Financial Analytics includes information such as Payments , Refunds , Upcoming , Past Due and Stopped . The Top Membership Plans section shows all the membership plans and how many members are in each membership plans:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules"
+            },
+            {
+                "title": "Member Profile Analytics",
+                "content": "Also the admin can login as any member in that specific Membership Level, on the left sidebar look for Profile Statistics click on it and the profile views per month will be shown: Click on the month to check more detailed stats, it will display the views per day: Social media clicks and website link clicks will also be recorded and added to the report. They will not show up if no clicks have been registered. The Visual Chart can be placed anywhere in the Member Dashboard. For example, adding [widget=Bootstrap Theme - Account - Listing Statistics Chart] per Membership Plan under Member's Dashboard » Custom Dashboard Content » Dashboard Header Content : set the dropdown to Use Text Editor (1), paste the shortcode into the editor (2) and save the plan:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics"
+            },
+            {
+                "title": "Account Dashboard",
+                "content": "Accounts that own at least one website on the Essentials, Builder or Pro plan, or a free trial website, also see a Payments menu in the header, with Website Plans , Billing History and Payment Methods . Other accounts do not see this menu.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard"
+            },
+            {
+                "title": "Finance » Transaction History",
+                "content": "At the top right is the \"Income Reports\" button, which has 3 options: Daily Income Report Monthly Income Report Recurring Income Estimator These reports cannot be downloaded. However, the tables can be selected and copied, then the information can be pasted into an Excel sheet.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history"
+            },
+            {
+                "title": "Account Dashboard: Activate Site",
+                "content": "Website URL – Displays the primary domain associated with the website (if available). Website URL – Displays the primary domain associated with the website (if available). Plan Label – Displays the associated subscription plan (e.g., Lifetime Plan). Plan Label – Displays the associated subscription plan (e.g., Lifetime Plan). Add-Ons Indicators – Displays active add-ons associated with the website (e.g., VIP Add-Ons Club, Instant Business Records). Add-Ons Indicators – Displays active add-ons associated with the website (e.g., VIP Add-Ons Club, Instant Business Records). Creation Date – Displays the original website creation date when available. Creation Date – Displays the original website creation date when available.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000081625-account-dashboard-activate-site"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000081625-account-dashboard-activate-site"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-008",
+        "requirement": "Restrict access to subscription and payment data exclusively to the main admin, preventing regional reviewers from viewing financial details.",
+        "relevant_documentation": [
+            {
+                "title": "Finance » Membership Plans - Post Publishing",
+                "content": "These settings allow the definition of publishing rules and restrictions for each membership plan. 1. CAN POST: If this option is checked, members of this plan will have the ability to publish these types of posts. If this option is not checked, members in this membership plan will not be able to publish these types of posts. Admin-Only Alert: Some post types display the message “ ALERT: Only assign to website admin. ” This alert indicates that these posts are restricted and have certain settings that should only be managed by the site administrator. For example, digital products are configured so payments are received by the site admin rather than individual users., making it important that only the admin manages these settings. 2.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048893-finance-membership-plans-post-publishing"
+            },
+            {
+                "title": "Changelog - June 2018",
+                "content": "We added Consent Management (GDPR) support for the Lead, Contact Us, and Newsletter forms. Click here for more information. We added functionality to automatically terminate all Products and cancel all unpaid and past-due invoices when a member clicks the \"Close my Account\" button in the Member Dashboard. Also, we added the same functionality when an Admin deletes a member from the Admin area. We released the Free Trial Period Add-On. Click here for more information. We released the Limit Posts per Member Add-On. Click here for more information. We added the option to accept Quarterly Payments for paid products. In order to use this new feature, navigate to the Admin >> Finance >> Manage Products >> Edit >> Pricing tab. We released the Limit Max Photos Per Album Add-On. Click here for more information. We added a Member Profile Stats and a Member Content tab to the Members Details page in the Admin area. This shows the profile stats and posts published by the selected member.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000093677-changelog-june-2018"
+            },
+            {
+                "title": "Design Settings » Homepage » Select Content to Display » Streaming Reviews",
+                "content": "This setting allows administrators to limit the displayed posts to specific membership plans. Administrators can select the desired membership plans from the provided list.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000100357-design-settings-homepage-select-content-to-display-streaming-reviews"
+            },
+            {
+                "title": "Europe's General Data Protection Regulation (GDPR) Compliance",
+                "content": "Identify any 3rd parties that will also process or store their personal data. By default, the only other 3rd party that would be sent their data from a Brilliant Directories website would be a payment gateway. If the website owner provides access to member data to another 3rd party, this must be clear in the consent as well. It must be clear that members can withdraw this consent at any point, and how to do so.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance"
+            },
+            {
+                "title": "Block Traffic by Country",
+                "content": "This will deactivate the setting from allowing or blocking specific countries. Sign ups from all countries are allowed.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000098368-block-traffic-by-country"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048893-finance-membership-plans-post-publishing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093677-changelog-june-2018",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100357-design-settings-homepage-select-content-to-display-streaming-reviews",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000098368-block-traffic-by-country"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-009",
+        "requirement": "Enable business owners to pay a separate fee to promote or sponsor their listings near the top of search results independently of their base subscription plan.",
+        "relevant_documentation": [
+            {
+                "title": "Claimable Business Listings",
+                "content": "Start generating passive revenue with the Claimable Business Listing Add-On. This tool converts imported business data into paying members – a strategy used by Yelp and Yellow Pages. When they find their business profile on the website, they can pay the website to CLAIM that listing and take over the account and add more relevant information about their business. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Claimable Business Listings Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+            },
+            {
+                "title": "Finance » Membership Plans - Search Visibility",
+                "content": "Important Note: This is an add-on that needs to be activated first on-site. More information about this add-on can be found here . Select which other members these members can search for: The easiest way to determine which options to select is to answer the following question: \"Who can these members search for?\" Select the checkboxes that answer this question. If all options are selected or all options are deselected, these members can search for all valid listings. For example, if these members can search \"Featured\" listings, just select the \"Featured\" membership:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility"
+            },
+            {
+                "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+                "content": "For membership plans that will purchase leads, enter the amount members must pay in order to purchase the lead. If the membership plan is free, charging for leads is recommended. If it is paid we recommend setting up a cheaper amount or allowing them to receive leads for free.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            },
+            {
+                "title": "Finance » Manage Offers",
+                "content": "Adding a custom affiliate link is optional — it's a perk for directory owners who want to earn a commission, but it is not required to display offers to members. Most solutions include a link to register for their affiliate program. Once approved, the admin can paste the affiliate link into the “Use Your Own Affiliate Link” field for that solution. This will override the default link and ensure credit and commission are received for any referrals made by members.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000104741-finance-manage-offers"
+            },
+            {
+                "title": "Sell Digital Products & Services",
+                "content": "And the digital products will appear under the \"Additonal Subscriptions\" which includes a search filter: NOTE: If the memebrship plan subscription was created through the admin, it will appear at the bottom as an \"additional subscription\". The Primary Memebership will only show plans that were chosen by the user through the signup page or the upgrade page. The information regarding the purchase will also display in the member's payment history in the admin and the invoice. It shows the title of the post followed by a hyphen and the post type name:",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104741-finance-manage-offers",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-010",
+        "requirement": "Project implementation timeline must not exceed a duration of six months.",
+        "relevant_documentation": [
+            {
+                "title": "Free Trial Period",
+                "content": "In Number of Free Trial Days , enter the duration of the trial. For example, enter 7 to offer a seven-day free trial. Click Save Changes when the configuration is complete.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period"
+            },
+            {
+                "title": "What The Brilliant Directories Support Team Can Help With",
+                "content": "My last training session was 25 minutes long, does the extra 5 minutes roll over to extend other training sessions?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with"
+            },
+            {
+                "title": "Mandatory Fields For Member Imports",
+                "content": "Field Variable: subscription_start_date Defines the subscription start date for an imported member on a paid membership plan. This field must be provided together with billing_cycle . Accepted date formats: YYYY-MM-DD (example: 2024-06-15) YYYYMMDD (example: 20240615) The website's configured date format (e.g. MM/DD/YYYY or DD/MM/YYYY) The subscription start date cannot be more than one billing cycle in the past or more than 10 years in the future.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports"
+            },
+            {
+                "title": "Changelog - December 2022",
+                "content": "In all, over 60 feature enhancements and software updates were released this month.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000093732-changelog-december-2022"
+            },
+            {
+                "title": "Prorated Discounts and Credits for Membership Plan Changes",
+                "content": "In the examples above, we went over the scenarios where the user decides to change their plan within the same day. What if this user decides to change their plan after a few days instead?",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000094635-prorated-discounts-and-credits-for-membership-plan-changes"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000568062-mandatory-fields-for-member-imports",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093732-changelog-december-2022",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000094635-prorated-discounts-and-credits-for-membership-plan-changes"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    },
+    {
+        "requirement_id": "REQ-M3-011",
+        "requirement": "The first release of the website platform must support English language only.",
+        "relevant_documentation": [
+            {
+                "title": "How To Edit/Change Default Language of Websites",
+                "content": "Please note that for multi-lingual websites, we recommend using the \" Google Website Translator \" add-on. This tool allows visitors to seamlessly switch between different languages, providing a more user-friendly experience.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/5000682670-how-to-edit-change-default-language-of-websites"
+            },
+            {
+                "title": "Changelog - January 2025",
+                "content": "T he default Email Templates are now compatible with the Default Website Language Setting. I n all, over 80 feature enhancements and software updates were released this month.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000103330-changelog-january-2025"
+            },
+            {
+                "title": "Add Support For Spanish Text Labels - Dashboard Installer",
+                "content": "The installer appears when the website_labels table is missing one or more of the three language columns. Each language is its own step with its own check, so a site that already has the Spanish column but not the French or German ones will still see this installer until all three are in place. This is a legacy condition: sites created before multi-language label support existed will typically have all three steps pending, and that is expected.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer"
+            },
+            {
+                "title": "Google Website Translator",
+                "content": "Growing and managing an international directory or membership website can be challenging… especially if the members and users speak different languages. The Google Website Translator add-on will add a drop-down menu to the website, allowing users to select their language. Once selected, Google Translate will be used to translate the front-end of the website to the user’s selected language. Websites with the VIP Add-Ons Club automatically have this add-on available: Join The VIP Add-Ons Club Purchase Individually: Google Website Translator Add-On",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000044521-google-website-translator"
+            },
+            {
+                "title": "Settings » Advanced Settings » Global",
+                "content": "Will modify text if the language of the website should be read from the right side of the page to the left.",
+                "citation": "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+            }
+        ],
+        "source_citations": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682670-how-to-edit-change-default-language-of-websites",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000103330-changelog-january-2025",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000044521-google-website-translator",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+        ],
+        "support_status": "NEEDS_REVIEW",
+        "custom_development_may_be_required": "UNKNOWN",
+        "additional_information_needed": true,
+        "review_note": "Relevant documentation was retrieved. Automated semantic verification was not performed. A human reviewer must confirm whether the feature is supported."
+    }
+]

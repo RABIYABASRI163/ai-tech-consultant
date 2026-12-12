@@ -1,0 +1,764 @@
+{
+    "estimates": [
+        {
+            "requirement_id": "REQ-M1-001",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Allow business owners to submit their business details, including business name, phone number, address, photos, description, and services provided.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-002",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Implement an administrative approval workflow where submitted business listings must be reviewed and approved by the internal team before appearing publicly on the website.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-003",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Enable customers to search for businesses filtered by location and business category.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-004",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Enable customers to search directly for a business by its name.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-005",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Display the contact phone number of the business on its listing so customers can contact them directly.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-006",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Provide an enquiry option on business listings allowing customers to send a message to the business owner.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M1-007",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The user interface must be clean, uncluttered, and simple enough for non-technical users to navigate effortlessly.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-008",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The website must be fully responsive and optimized for mobile devices while remaining functional on laptops and desktops.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-009",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Provide admin portal functionality allowing internal team members to view, edit listing information, or request corrections from business owners.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M1-010",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Target delivery and launch timeframe for the initial version of the website is within three months.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M1-011",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Enable registered business owners to update their profile and listing details (e.g., phone numbers or addresses) after creation.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-001",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Users must be able to search for businesses by category and location only, omitting search by business name.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-002",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The system must support an approval workflow where a main admin assigns submitted listings to regional reviewers based on location, while retaining full override authority.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-003",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Regional reviewers must have permissions to review, approve, reject, or request corrections from listing owners, while only the main admin possesses full direct editing access.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-004",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The system must require a reason or comment to be provided when a listing is rejected or returned to the business owner for corrections.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-005",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Business owners must complete email verification after registration prior to submitting listings.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-006",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The platform must provide a self-service password reset mechanism for registered users.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-007",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: A single business owner account must be able to create and manage multiple business listings/branches.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-008",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The system must send an automated email notification to the business owner whenever a customer submits an enquiry.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-009",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Customers must receive an on-screen confirmation message indicating their enquiry was submitted successfully.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-010",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Business owners must not be able to delete listings directly; they must submit a deletion request subject to admin review and approval.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-011",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The initial release of the website must be implemented in English only.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-012",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The website must feature a fully responsive design optimized for mobile phone users.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-013",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The enquiry form must include anti-spam protection (such as CAPTCHA) to prevent automated submissions.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-014",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Payment processing and subscription billing features are strictly excluded from the first version.",
+                    "estimated_hours": 24,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 24,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-015",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The admin dashboard must display listing counts, including total registered businesses and listing statuses.",
+                    "estimated_hours": 16,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 16,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M2-016",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Hosting infrastructure and domain registration must be determined and finalized.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-001",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Develop mobile applications for Android and iOS to enable users to search for businesses, planned as a secondary phase following the initial website launch.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-002",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Implement a tiered subscription model for business owners consisting of one free plan and two paid plans with enhanced visibility.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-003",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Provide both monthly and annual billing frequency options for paid business subscription plans.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-004",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Automatically downgrade business listings to the free plan and disable paid features upon subscription expiration rather than removing the listing.",
+                    "estimated_hours": 24,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 24,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M3-005",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Integrate an online payment gateway (tentatively Razorpay) to process business owner subscription payments.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-006",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Send automated WhatsApp notifications to business owners when customers submit new enquiries and upon listing approval or rejection.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-007",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Provide a reporting dashboard in the main admin panel to view subscription revenue, active and expired plans, payment history, and business counts per plan.",
+                    "estimated_hours": 24,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 24,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M3-008",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Restrict access to subscription and payment data exclusively to the main admin, preventing regional reviewers from viewing financial details.",
+                    "estimated_hours": 24,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 24,
+            "estimate_status": "TENTATIVE"
+        },
+        {
+            "requirement_id": "REQ-M3-009",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Enable business owners to pay a separate fee to promote or sponsor their listings near the top of search results independently of their base subscription plan.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-010",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: Project implementation timeline must not exceed a duration of six months.",
+                    "estimated_hours": null,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": null,
+            "estimate_status": "NEEDS_CLARIFICATION"
+        },
+        {
+            "requirement_id": "REQ-M3-011",
+            "development_tasks": [
+                {
+                    "task": "Analyze, implement, test and document: The first release of the website platform must support English language only.",
+                    "estimated_hours": 12,
+                    "assumptions": [
+                        "Preliminary rule-based estimate.",
+                        "Actual effort depends on technical design."
+                    ],
+                    "dependencies": [
+                        "Requirement clarification",
+                        "Technical review"
+                    ],
+                    "client_confirmation_required": true
+                }
+            ],
+            "total_estimated_hours": 12,
+            "estimate_status": "TENTATIVE"
+        }
+    ]
+}
