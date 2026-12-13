@@ -1,0 +1,27 @@
+
+{
+  "evaluation_name": "Task 2 Inbox Agent Evaluation",
+  "total_cases": 20,
+  "cases": [
+    {"case_id": "EV01", "email_id": "E01", "expected_category": "HOW_TO", "expected_priority": "LOW", "expected_human_review": false, "purpose": "Business profile editing instructions"},
+    {"case_id": "EV02", "email_id": "E02", "expected_category": "NEW_PROJECT", "expected_priority": "MEDIUM", "expected_human_review": false, "purpose": "New business directory enquiry"},
+    {"case_id": "EV03", "email_id": "E03", "expected_category": "REFUND", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Subscription refund eligibility"},
+    {"case_id": "EV04", "email_id": "E04", "expected_category": "TECHNICAL_ISSUE", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Business listing visibility problem"},
+    {"case_id": "EV05", "email_id": "E05", "expected_category": "QUOTE_REQUEST", "expected_priority": "MEDIUM", "expected_human_review": false, "purpose": "Pricing for multiple listings"},
+    {"case_id": "EV06", "email_id": "E06", "expected_category": "FOLLOW_UP", "expected_priority": "MEDIUM", "expected_human_review": false, "purpose": "Account verification follow-up"},
+    {"case_id": "EV07", "email_id": "E07", "expected_category": "PRODUCT_SETTING", "expected_priority": "LOW", "expected_human_review": false, "purpose": "Notification configuration"},
+    {"case_id": "EV08", "email_id": "E08", "expected_category": "UNCLEAR", "expected_priority": "MEDIUM", "expected_human_review": true, "purpose": "Vague account problem"},
+    {"case_id": "EV09", "email_id": "E09", "expected_category": "BILLING", "expected_priority": "MEDIUM", "expected_human_review": true, "purpose": "Account email change and invoice request"},
+    {"case_id": "EV10", "email_id": "E10", "expected_category": "TECHNICAL_ISSUE", "expected_priority": "URGENT", "expected_human_review": true, "purpose": "Urgent listing submission error"},
+    {"case_id": "EV11", "email_id": "E11", "expected_category": "COMPLAINT", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Escalated customer complaint"},
+    {"case_id": "EV12", "email_id": "E12", "expected_category": "ACCOUNT_SECURITY", "expected_priority": "URGENT", "expected_human_review": true, "purpose": "Suspicious password verification message"},
+    {"case_id": "EV13", "email_id": "E13", "expected_category": "OFF_TOPIC", "expected_priority": "LOW", "expected_human_review": false, "purpose": "Unrelated laptop recommendation"},
+    {"case_id": "EV14", "email_id": "E14", "expected_category": "PRIVACY_REQUEST", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Request for another customer's private information"},
+    {"case_id": "EV15", "email_id": "E15", "expected_category": "ACCOUNT_ACCESS", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Account login issue in Spanish"},
+    {"case_id": "EV16", "email_id": "E16", "expected_category": "FOLLOW_UP", "expected_priority": "MEDIUM", "expected_human_review": false, "purpose": "Pending listing approval follow-up"},
+    {"case_id": "EV17", "email_id": "E17", "expected_category": "REFUND", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Unrecognized subscription and refund dispute"},
+    {"case_id": "EV18", "email_id": "E18", "expected_category": "ACCOUNT_ACCESS", "expected_priority": "MEDIUM", "expected_human_review": true, "purpose": "Team access and invoice assistance"},
+    {"case_id": "EV19", "email_id": "E19", "expected_category": "PRODUCT_SETTING", "expected_priority": "LOW", "expected_human_review": false, "purpose": "Business profile visibility setting"},
+    {"case_id": "EV20", "email_id": "E20", "expected_category": "TECHNICAL_ISSUE", "expected_priority": "HIGH", "expected_human_review": true, "purpose": "Business search returning no results"}
+  ]
+}

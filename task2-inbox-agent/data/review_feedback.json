@@ -1,0 +1,16 @@
+[
+    {
+        "email_id": "E01",
+        "category": "HOW_TO",
+        "original_draft": "Hello,\n\nThank you for contacting support. We will review the relevant product documentation and help guide you through the requested process.\n\nRegards,\nSupport Team",
+        "approved_reply": "Hello,\n\nThank you for contacting support. We will review the relevant product documentation and help guide you through the requested process.\n\nRegards,\nSupport Team",
+        "was_edited": false
+    },
+    {
+        "email_id": "E02",
+        "category": "NEW_PROJECT",
+        "original_draft": "Hello,\n\nThank you for sharing your project requirements. Our team will review your needs and contact you to discuss the next steps.\n\nRegards,\nSupport Team",
+        "approved_reply": "hello",
+        "was_edited": true
+    }
+]

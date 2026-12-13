@@ -1,0 +1,65 @@
+
+{
+    "type": "object",
+    "properties": {
+        "email_id": {
+            "type": "string"
+        },
+        "category": {
+            "type": "string",
+            "enum": [
+                "HOW_TO",
+                "TECHNICAL_ISSUE",
+                "BILLING",
+                "REFUND",
+                "COMPLAINT",
+                "NEW_PROJECT",
+                "QUOTE_REQUEST",
+                "FOLLOW_UP",
+                "PRODUCT_SETTING",
+                "FEATURE_REQUEST",
+                "ACCOUNT_ACCESS",
+                "ACCOUNT_SECURITY",
+                "PRIVACY_REQUEST",
+                "DATA_EXPORT",
+                "CANCELLATION",
+                "SPAM",
+                "OFF_TOPIC",
+                "UNCLEAR",
+                "OTHER"
+            ]
+        },
+        "priority": {
+            "type": "string",
+            "enum": [
+                "LOW",
+                "MEDIUM",
+                "HIGH",
+                "URGENT"
+            ]
+        },
+        "sentiment": {
+            "type": "string",
+            "enum": [
+                "POSITIVE",
+                "NEUTRAL",
+                "NEGATIVE"
+            ]
+        },
+        "requires_human_review": {
+            "type": "boolean"
+        },
+        "review_reason": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "email_id",
+        "category",
+        "priority",
+        "sentiment",
+        "requires_human_review",
+        "review_reason"
+    ],
+    "additionalProperties": false
+}

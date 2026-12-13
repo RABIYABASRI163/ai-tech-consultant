@@ -1,0 +1,402 @@
+[
+    {
+        "email_id": "E01",
+        "category": "HOW_TO",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": false,
+        "review_reason": ""
+    },
+    {
+        "email_id": "E02",
+        "category": "NEW_PROJECT",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "New project request needs sales review."
+    },
+    {
+        "email_id": "E03",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Refund eligibility requires human review."
+    },
+    {
+        "email_id": "E04",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E05",
+        "category": "QUOTE_REQUEST",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Pricing details require confirmation."
+    },
+    {
+        "email_id": "E06",
+        "category": "FOLLOW_UP",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Previous support interaction must be checked."
+    },
+    {
+        "email_id": "E07",
+        "category": "PRODUCT_SETTING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": false,
+        "review_reason": ""
+    },
+    {
+        "email_id": "E08",
+        "category": "UNCLEAR",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Insufficient details to identify the exact account issue."
+    },
+    {
+        "email_id": "E09",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E10",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E11",
+        "category": "COMPLAINT",
+        "priority": "HIGH",
+        "sentiment": "NEGATIVE",
+        "requires_human_review": true,
+        "review_reason": "Customer complaint needs human attention."
+    },
+    {
+        "email_id": "E12",
+        "category": "ACCOUNT_SECURITY",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Potential phishing or credential theft requires immediate investigation."
+    },
+    {
+        "email_id": "E13",
+        "category": "OFF_TOPIC",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Request is outside product support."
+    },
+    {
+        "email_id": "E14",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Privacy request requires human review and verification."
+    },
+    {
+        "email_id": "E15",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account or team access requires investigation."
+    },
+    {
+        "email_id": "E16",
+        "category": "FOLLOW_UP",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Previous support interaction must be checked."
+    },
+    {
+        "email_id": "E17",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Refund eligibility requires human review."
+    },
+    {
+        "email_id": "E18",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account or team access requires investigation."
+    },
+    {
+        "email_id": "E19",
+        "category": "PRODUCT_SETTING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": false,
+        "review_reason": ""
+    },
+    {
+        "email_id": "E20",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E21",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Privacy request requires human review and verification."
+    },
+    {
+        "email_id": "E22",
+        "category": "BILLING",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E23",
+        "category": "QUOTE_REQUEST",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Pricing details require confirmation."
+    },
+    {
+        "email_id": "E24",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account or team access requires investigation."
+    },
+    {
+        "email_id": "E25",
+        "category": "FEATURE_REQUEST",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Feature availability requires review."
+    },
+    {
+        "email_id": "E26",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E27",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Privacy request requires human review and verification."
+    },
+    {
+        "email_id": "E28",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E29",
+        "category": "ACCOUNT_SECURITY",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account permissions or security issue requires investigation."
+    },
+    {
+        "email_id": "E30",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E31",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E32",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E33",
+        "category": "DATA_EXPORT",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Data export requires verification and review."
+    },
+    {
+        "email_id": "E34",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account or team access requires investigation."
+    },
+    {
+        "email_id": "E35",
+        "category": "COMPLAINT",
+        "priority": "HIGH",
+        "sentiment": "NEGATIVE",
+        "requires_human_review": true,
+        "review_reason": "Customer complaint needs human attention."
+    },
+    {
+        "email_id": "E36",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E37",
+        "category": "ACCOUNT_SECURITY",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account permissions or security issue requires investigation."
+    },
+    {
+        "email_id": "E38",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Refund eligibility requires human review."
+    },
+    {
+        "email_id": "E39",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E40",
+        "category": "UNCLEAR",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Insufficient details to identify the exact account issue."
+    },
+    {
+        "email_id": "E41",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E42",
+        "category": "BILLING",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E43",
+        "category": "FEATURE_REQUEST",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Feature availability requires review."
+    },
+    {
+        "email_id": "E44",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Technical issue requires investigation."
+    },
+    {
+        "email_id": "E45",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E46",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Refund eligibility requires human review."
+    },
+    {
+        "email_id": "E47",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Billing issue requires account verification."
+    },
+    {
+        "email_id": "E48",
+        "category": "FOLLOW_UP",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Previous support interaction must be checked."
+    },
+    {
+        "email_id": "E49",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Account or team access requires investigation."
+    },
+    {
+        "email_id": "E50",
+        "category": "UNCLEAR",
+        "priority": "URGENT",
+        "sentiment": "NEUTRAL",
+        "requires_human_review": true,
+        "review_reason": "Email contains insufficient information."
+    }
+]

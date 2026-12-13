@@ -1,0 +1,902 @@
+[
+    {
+        "email_id": "E01",
+        "subject": "How can I update my business profile?",
+        "category": "HOW_TO",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting support. We will review the relevant product documentation and help guide you through the requested process.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021796-how-to-edit-member-dashboard-forms-add-custom-fields",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049066-finance-membership-plans-member-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100652-edit-member-url-dashboard-internal-pages",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100252-06-07-2024-software-update"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": false,
+        "review_status": "READY_FOR_REVIEW",
+        "sent": false
+    },
+    {
+        "email_id": "E02",
+        "subject": "Need help creating a business directory",
+        "category": "NEW_PROJECT",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for sharing your project requirements. Our team will review your needs and contact you to discuss the next steps.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051027-setup-essentials-required-steps-to-setup-the-directory",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000085676-description-of-each-data-table-under-directory-database",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E03",
+        "subject": "Request for a refund",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting us about your refund request. Our team will review the relevant transaction and refund eligibility before confirming the next steps.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000101329-website-terms-and-conditions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000043027-setting-up-payfast-south-africa-as-your-payment-gateway"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E04",
+        "subject": "My business listing is not visible",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087005-troubleshooting-listing-is-not-public-or-active",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100503-setup-wizard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109086-install-jobs-post-support-dashboard-installer"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E05",
+        "subject": "Pricing for multiple business listings",
+        "category": "QUOTE_REQUEST",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for your interest. Our team will review your requirements and confirm the applicable pricing or quotation.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000009324-side-by-side-pricing-plans-how-to-add-a-second-pricing-page",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000034719-side-by-side-pricing-plans-simple-style-guide-for-elements",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104741-finance-manage-offers"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E06",
+        "subject": "Re: Account verification",
+        "category": "FOLLOW_UP",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for following up. Our support team will review the previous interaction and provide an update.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093698-changelog-march-2020",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093696-changelog-january-2020",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000068610-03-13-20-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E07",
+        "subject": "How do I change notification settings?",
+        "category": "PRODUCT_SETTING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for your question about product settings. Our support team will review the relevant documentation and guide you through the available options.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000067343-my-account",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000078795-form-settings-overview"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": false,
+        "review_status": "READY_FOR_REVIEW",
+        "sent": false
+    },
+    {
+        "email_id": "E08",
+        "subject": "Need help with something",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000086306-member-credits-system",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000013336-member-signups-errors-and-notifications"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E09",
+        "subject": "Update account and download invoice",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000674169-how-to-download-invoices",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000041145-modifying-invoices",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000047892-downloadable-pdf-invoices-add-on",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000069276-billing-reminder-email-settings"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E10",
+        "subject": "Unable to submit business listing",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087005-troubleshooting-listing-is-not-public-or-active",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000001966-how-to-submit-a-support-ticket",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000078670-adding-google-tag-manager-and-google-tags",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093251-04-14-2023-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E11",
+        "subject": "Extremely disappointed with the service",
+        "category": "COMPLAINT",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry for the inconvenience. Thank you for bringing this matter to our attention. Our support team will review the issue and follow up with you.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000001966-how-to-submit-a-support-ticket",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000077123-01-22-21-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048833-support-help",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109393-08-07-2026-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E12",
+        "subject": "Suspicious account verification message",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry you are having trouble accessing your account. Our support team will review the issue and help you restore access after verifying your account.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000013336-member-signups-errors-and-notifications",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046616-spam-form-protector-add-on",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100235-emails-email-outbox",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109761-settings-domain-manager-diagnostics"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E13",
+        "subject": "Need advice about choosing a laptop",
+        "category": "OFF_TOPIC",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting us. Your request appears to be outside the scope of our product support. We recommend contacting the appropriate service provider.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100524-dedicated-server-hosting",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000000238-recommended-image-sizes-homepage-background-image-profile-image-logo-image-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000106349-how-to-structure-and-maximize-value-across-3-member-tiers",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000043160-stripe-or-paypal-express-standard-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E14",
+        "subject": "Request for another business owner's information",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for contacting us. Privacy-related requests require verification and review by our authorized team. We cannot disclose another customer's private information. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108104-api-reference-marketing-offers",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000067343-my-account",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000094712-changelog-june-2023",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673913-purchasing-leads"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E15",
+        "subject": "Problema con mi cuenta",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry you are having trouble accessing your account. Our support team will review the issue and help you restore access after verifying your account.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104764-list-of-variables-per-webhook",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000001966-how-to-submit-a-support-ticket",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000072584-free-trial-payment-intents-stripe",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000099685-design-settings-homepage-select-content-to-display-streaming-featured-blog-article-slider"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E16",
+        "subject": "Re: Business listing approval",
+        "category": "FOLLOW_UP",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for following up. Our support team will review the previous interaction and provide an update.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093696-changelog-january-2020",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000094712-changelog-june-2023",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107245-01-02-2026-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E17",
+        "subject": "Refund needed for my account",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting us about your refund request. Our team will review the relevant transaction and refund eligibility before confirming the next steps.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000069505-how-to-edit-update-subscriptions-for-members-with-recurring-subscriptions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E18",
+        "subject": "Help with team access and invoice",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110340-settings-advanced-settings-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000047892-downloadable-pdf-invoices-add-on",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000041145-modifying-invoices"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E19",
+        "subject": "Change business profile visibility",
+        "category": "PRODUCT_SETTING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for your question about product settings. Our support team will review the relevant documentation and guide you through the available options.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000053996-require-complete-profiles-how-to-hide-incomplete-profiles",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000074107-settings-general-settings-search-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049272-finance-membership-plans-profile-page",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": false,
+        "review_status": "READY_FOR_REVIEW",
+        "sent": false
+    },
+    {
+        "email_id": "E20",
+        "subject": "Business search is returning no results",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087484-troubleshooting-member-location-search-result-issues",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087573-troubleshooting-member-category-search-result-issues",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087485-troubleshooting-member-keyword-search-result-issues",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107589-02-06-2026-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E21",
+        "subject": "Request to permanently delete my personal data",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for contacting us. Privacy-related requests require verification and review by our authorized team. We cannot disclose another customer's private information. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104764-list-of-variables-per-webhook",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108047-api-reference-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E22",
+        "subject": "Need to move to a different subscription plan",
+        "category": "BILLING",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E23",
+        "subject": "Thinking of moving to another platform",
+        "category": "QUOTE_REQUEST",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for your interest. Our team will review your requirements and confirm the applicable pricing or quotation.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048836-finance-membership-plans-overview",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093647-changelog-september-2015",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000006843-supported-payment-gateways"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E24",
+        "subject": "Unable to log in after changing my password",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry you are having trouble accessing your account. Our support team will review the issue and help you restore access after verifying your account.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109949-account-dashboard-change-password",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028835-admin-login",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000047561-my-members-search-members-actions-dropdown",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109023-recover-password-reset-page-dashboard-installer"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E25",
+        "subject": "Option to export business enquiries",
+        "category": "FEATURE_REQUEST",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for sharing your feature suggestion. Our team will review its feasibility and check whether a suitable option is already available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000039479-export-member-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000079365-smart-list-export-functionality-for-member-reviews",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000070238-emails-newsletter-overview",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000071871-my-members-smart-lists"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E26",
+        "subject": "Charged twice for the same subscription",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000091511-finance-search-subscriptions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109509-08-21-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000077123-01-22-21-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046936-account-details-section-for-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000072584-free-trial-payment-intents-stripe"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E27",
+        "subject": "Need to change the registered email address",
+        "category": "PRIVACY_REQUEST",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for contacting us. Privacy-related requests require verification and review by our authorized team. We cannot disclose another customer's private information. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109760-settings-domain-manager-mailboxes-and-email-routing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000014019-manage-your-website-s-email-accounts-with-microsoft-365",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000034035-how-to-change-email-mx-records"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E28",
+        "subject": "Documents are not uploading",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107674-my-support-tickets",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093688-changelog-june-2019",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000001966-how-to-submit-a-support-ticket",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000000876-my-content-media-manager",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051559-11-18-18-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E29",
+        "subject": "Login notification from an unknown device",
+        "category": "ACCOUNT_SECURITY",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this account security concern. We take access and permission issues seriously. Our authorized support team must investigate this before any account changes are made. Please do not share your password.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109947-account-dashboard-login-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109949-account-dashboard-change-password",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000005145-website-notifications-activity-tracker"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E30",
+        "subject": "Please stop my upcoming subscription renewal",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E31",
+        "subject": "Pregunta sobre mi factura",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109027-add-support-for-spanish-text-labels-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000091681-how-to-import-posts-via-csv-file",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104764-list-of-variables-per-webhook",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000019667-froala-text-editor-versions-and-their-upload-functionalities"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E32",
+        "subject": "Pages are taking too long to load",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000065957-12-27-19-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104341-changelog-april-2025",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110356-changelog-october-2026"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E33",
+        "subject": "Need a copy of my business data before closing",
+        "category": "DATA_EXPORT",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for your data export request. Our team will verify your account ownership and review the available export options before confirming the process and expected timeline.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000682629-can-i-get-a-backup-of-my-website-data-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000039479-export-member-data",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000098735-settings-domain-manager-usage-and-storage-cleanup"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E34",
+        "subject": "Help with team access and invoice details",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000047892-downloadable-pdf-invoices-add-on",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110340-settings-advanced-settings-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E35",
+        "subject": "Still waiting for a response to my previous issue",
+        "category": "COMPLAINT",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry for the inconvenience. Thank you for bringing this matter to our attention. Our support team will review the issue and follow up with you.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093696-changelog-january-2020",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109204-07-17-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048833-support-help",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000001966-how-to-submit-a-support-ticket"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E36",
+        "subject": "API requests are returning an error",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108046-api-reference-getting-started",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000088768-developer-hub-generate-and-manage-api-keys",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108660-api-reference-refresh-cache",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000088887-api-overview-and-testing-the-api-from-admin-area",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108047-api-reference-users"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E37",
+        "subject": "Team member can access more information than expected",
+        "category": "ACCOUNT_SECURITY",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this account security concern. We take access and permission issues seriously. Our authorized support team must investigate this before any account changes are made. Please do not share your password.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000064113-admin-role-permissions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000073190-admin-accounts-invite-admin-",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110340-settings-advanced-settings-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000619186-member-profile-analytics",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109083-update-admin-role-settings-dashboard-installer"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E38",
+        "subject": "Any update on my refund request?",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting us about your refund request. Our team will review the relevant transaction and refund eligibility before confirming the next steps.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000043027-setting-up-payfast-south-africa-as-your-payment-gateway",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000088819-07-29-22-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E39",
+        "subject": "Our company details are showing incorrectly",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110356-changelog-october-2026",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104830-06-13-2025-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107759-changelog-february-2026",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100252-06-07-2024-software-update",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E40",
+        "subject": "Please fix this immediately",
+        "category": "UNCLEAR",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for contacting support. Could you please provide more details about the issue, including the steps you followed and any error messages? Our support team will investigate.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109975-10-02-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109949-account-dashboard-change-password",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109947-account-dashboard-login-settings"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E41",
+        "subject": "Please review the attached error report",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104272-error-reporting-for-php-and-widgets-forms-and-menus",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093251-04-14-2023-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110053-changelog-september-2026",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093696-changelog-january-2020",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E42",
+        "subject": "Can I upgrade without losing my current settings?",
+        "category": "BILLING",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E43",
+        "subject": "Can you build a custom mobile application for our company?",
+        "category": "FEATURE_REQUEST",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for sharing your feature suggestion. Our team will review its feasibility and check whether a suitable option is already available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000008202-how-to-turn-the-brilliant-directories-directory-website-into-a-mobile-application-for-apple-android",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109533-brilliant-directories-mobile-app-manage-your-website-from-anywhere",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108610-how-to-enable-maps",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046838-about-website-and-join-offer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000028644-claimable-business-listings"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E44",
+        "subject": "Not working",
+        "category": "TECHNICAL_ISSUE",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nThank you for reporting this technical issue. Our support team will investigate the reported behavior. Please share any relevant error message or additional steps to reproduce the issue if available.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000049125-admin-dashboard-modules",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109018-install-activity-tracker-dashboard-installer",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109947-account-dashboard-login-settings",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E45",
+        "subject": "Re: Incorrect subscription charge",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000091511-finance-search-subscriptions",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109509-08-21-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000051955-manual-billing-management-accept-cash-bank-transfers-or-unsupported-payment-gateways"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E46",
+        "subject": "I want to dispute my recent subscription payment",
+        "category": "REFUND",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for contacting us about your refund request. Our team will review the relevant transaction and refund eligibility before confirming the next steps.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000046936-account-details-section-for-members",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000094635-prorated-discounts-and-credits-for-membership-plan-changes"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E47",
+        "subject": "Need help with invoice and website issue",
+        "category": "BILLING",
+        "priority": "MEDIUM",
+        "draft_reply": "Hello,\n\nThank you for bringing this billing concern to our attention. Our billing team needs to verify the account and transaction details before providing a resolution. Your request has been flagged for human review.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000087569-06-03-22-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000105901-08-29-2025-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000088110-07-01-22-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000093679-changelog-august-2018"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E48",
+        "subject": "Three days without access to my account",
+        "category": "FOLLOW_UP",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for following up. Our support team will review the previous interaction and provide an update.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109204-07-17-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110356-changelog-october-2026",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000101803-changelog-september-2024"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E49",
+        "subject": "Unable to access the platform this morning",
+        "category": "ACCOUNT_ACCESS",
+        "priority": "HIGH",
+        "draft_reply": "Hello,\n\nWe are sorry you are having trouble accessing your account. Our support team will review the issue and help you restore access after verifying your account.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000104272-error-reporting-for-php-and-widgets-forms-and-menus",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000108142-04-03-2026-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000083018-10-15-21-software-updates",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000070212-errors-connecting-to-main-database-or-website-database",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000086161-02-25-22-software-updates"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    },
+    {
+        "email_id": "E50",
+        "subject": "Urgent: Please check my account renewal",
+        "category": "UNCLEAR",
+        "priority": "URGENT",
+        "draft_reply": "Hello,\n\nThank you for contacting support. Could you please provide more details about the issue, including the steps you followed and any error messages? Our support team will investigate.\n\nRegards,\nSupport Team",
+        "knowledge_sources": [
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109948-account-dashboard-verified-users",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000109946-account-dashboard-update-profile",
+            "https://support.brilliantdirectories.com/support/solutions/articles/12000081625-account-dashboard-activate-site"
+        ],
+        "documentation_retrieved": true,
+        "requires_human_review": true,
+        "review_status": "PENDING",
+        "sent": false
+    }
+]

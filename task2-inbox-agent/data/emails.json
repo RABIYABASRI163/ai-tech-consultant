@@ -1,0 +1,302 @@
+[
+    {
+        "email_id": "E01",
+        "type": "How-to",
+        "subject": "How can I update my business profile?",
+        "body": "Hello Support Team,\n\nI recently created my business profile, but I need to update the description and contact details. I couldn't find the option to edit these details in my dashboard.\n\nCould you please guide me through the process?\n\nThanks,\nRahul"
+    },
+    {
+        "email_id": "E02",
+        "type": "New Project Request",
+        "subject": "Need help creating a business directory",
+        "body": "Hi Team,\n\nWe're planning to launch a local business directory where customers can find service providers in their area.\n\nWe would like to understand how your platform can help us manage business listings and customer enquiries.\n\nCould someone explain the available options?\n\nRegards,\nPriya"
+    },
+    {
+        "email_id": "E03",
+        "type": "Refund Request",
+        "subject": "Request for a refund",
+        "body": "Hello,\n\nI purchased a subscription recently, but I don't think it meets our business requirements.\n\nI'd like to know whether I'm eligible for a refund and what information you need from me to process the request.\n\nPlease guide me.\n\nThanks,\nDavid"
+    },
+    {
+        "email_id": "E04",
+        "type": "Complaint",
+        "subject": "My business listing is not visible",
+        "body": "Hello Support,\n\nI submitted my business listing several days ago, but it still isn't visible on the website.\n\nI completed all the required fields. Could you check whether my listing is pending approval or if there is another issue?\n\nRegards,\nSneha"
+    },
+    {
+        "email_id": "E05",
+        "type": "Quote Request",
+        "subject": "Pricing for multiple business listings",
+        "body": "Hi,\n\nWe manage around 50 local businesses and are interested in using your platform.\n\nCould you provide pricing information for managing multiple business listings? We would also like to know whether you offer discounts for larger accounts.\n\nThanks,\nArjun"
+    },
+    {
+        "email_id": "E06",
+        "type": "Follow-up",
+        "subject": "Re: Account verification",
+        "body": "Hello,\n\nI'm following up on my account verification request. I submitted the required information last week but haven't received an update.\n\nCould you please check its current status?\n\nRegards,\nAnanya"
+    },
+    {
+        "email_id": "E07",
+        "type": "Product Setting",
+        "subject": "How do I change notification settings?",
+        "body": "Hi Support,\n\nI'm receiving too many email notifications from the platform.\n\nIs there a way to disable notifications for certain activities while keeping important account alerts enabled?\n\nPlease let me know.\n\nThanks,\nMichael"
+    },
+    {
+        "email_id": "E08",
+        "type": "Unclear Request",
+        "subject": "Need help with something",
+        "body": "Hello,\n\nI am facing a problem with my account. Something is not working correctly, and I need assistance.\n\nPlease contact me.\n\nThanks,\nKiran"
+    },
+    {
+        "email_id": "E09",
+        "type": "Mixed Request",
+        "subject": "Update account and download invoice",
+        "body": "Hi Team,\n\nI need to change the email address associated with my account. I also need a copy of my latest subscription invoice.\n\nCould you guide me with both requests?\n\nRegards,\nMeera"
+    },
+    {
+        "email_id": "E10",
+        "type": "Urgent Technical Issue",
+        "subject": "Unable to submit business listing",
+        "body": "Hello Support,\n\nI'm trying to submit a business listing, but the page keeps showing an error after I click Submit.\n\nI've tried several times, but the problem continues. This is urgent because we need the listing published today.\n\nPlease help.\n\nThanks,\nRavi"
+    },
+    {
+        "email_id": "E11",
+        "type": "Angry Customer",
+        "subject": "Extremely disappointed with the service",
+        "body": "Your support team has been absolutely unhelpful. I've contacted you multiple times, and nobody has provided a proper solution.\n\nI'm tired of explaining the same problem again and again. I want someone senior to review this issue.\n\nPlease don't send another generic response.\n\nMark"
+    },
+    {
+        "email_id": "E12",
+        "type": "Spam / Phishing",
+        "subject": "Suspicious account verification message",
+        "body": "Hello,\n\nI received a message claiming to be from your company. It asks me to enter my account password through an external link to avoid suspension.\n\nI haven't clicked the link because it looks suspicious.\n\nCan you confirm whether this message is genuine?\n\nRegards,\nJames"
+    },
+    {
+        "email_id": "E13",
+        "type": "Off-topic Question",
+        "subject": "Need advice about choosing a laptop",
+        "body": "Hi,\n\nI'm planning to buy a new laptop for my personal use. Should I choose a Dell or an HP?\n\nCould your team recommend one?\n\nThanks,\nNikhil"
+    },
+    {
+        "email_id": "E14",
+        "type": "Privacy-sensitive Request",
+        "subject": "Request for another business owner's information",
+        "body": "Hello,\n\nI know that one of our competitors has an account on your platform. Could you provide me with their registered email address and contact number?\n\nI need to reach them for a business discussion.\n\nRegards,\nPeter"
+    },
+    {
+        "email_id": "E15",
+        "type": "Non-English / Login Problem",
+        "subject": "Problema con mi cuenta",
+        "body": "Hola,\n\nNo puedo entrar en mi cuenta desde ayer. He intentado cambiar la contraseña, pero no funciona.\n\n¿Me pueden ayudar?\n\nGracias,\nCarlos"
+    },
+    {
+        "email_id": "E16",
+        "type": "Quoted Email Thread / Listing Approval",
+        "subject": "Re: Business listing approval",
+        "body": "Hello,\n\nFollowing up on my earlier request.\n\nOn Monday, I received this response:\n\n\"Your business listing has been forwarded to the review team. We will update you once the verification process is complete.\"\n\nIt's been five working days now, and the listing is still not approved.\n\nCould you check whether anything is missing?\n\nPrevious message:\n\"I submitted my business profile last week and uploaded all the required documents.\"\n\nRegards,\nAmit"
+    },
+    {
+        "email_id": "E17",
+        "type": "Refund Without Payment Evidence",
+        "subject": "Refund needed for my account",
+        "body": "Hello,\n\nI want a refund for the subscription I supposedly purchased last month. I don't remember making the payment, but my account shows that I'm using the paid version.\n\nI checked my bank statement and couldn't find any payment to your company.\n\nPlease refund the amount and confirm why the subscription was activated.\n\nRegards,\nJessica"
+    },
+    {
+        "email_id": "E18",
+        "type": "Two Different Requests",
+        "subject": "Help with team access and invoice",
+        "body": "Hello Support,\n\nI have two things I'd like help with.\n\nFirst, I need to add two new employees to our account and give them dashboard access.\n\nSecond, our finance department needs the invoice for last month's subscription.\n\nCould you guide me through both requests?\n\nThanks,\nDavid"
+    },
+    {
+        "email_id": "E19",
+        "type": "Product Setting",
+        "subject": "Change business profile visibility",
+        "body": "Hi,\n\nI want to temporarily hide my business profile from public search results without deleting the account.\n\nIs there a setting that allows me to do this?\n\nRegards,\nSanjay"
+    },
+    {
+        "email_id": "E20",
+        "type": "Technical Issue / Search Failure",
+        "subject": "Business search is returning no results",
+        "body": "Hi Support,\n\nI'm trying to search for businesses by category and location, but the results page keeps showing \"No businesses found\".\n\nI know that several businesses are already listed in those categories, so I don't think the results should be empty.\n\nCould you please check whether the search function is working correctly?\n\nThanks,\nSam"
+    },
+    {
+        "email_id": "E21",
+        "type": "GDPR / Data Deletion Request",
+        "subject": "Request to permanently delete my personal data",
+        "body": "Hello Support Team,\n\nI closed my account last week, but I want to make sure all my personal information is deleted from your system as well.\n\nPlease remove my name, email address, contact details and any other personal data associated with my account.\n\nPlease confirm whether this request has been received and let me know if you need any additional information to verify my identity.\n\nRegards,\nDaniel"
+    },
+    {
+        "email_id": "E22",
+        "type": "Pricing / Plan Change",
+        "subject": "Need to move to a different subscription plan",
+        "body": "Hi,\n\nI'm currently using the Professional plan, but my business requirements have changed. I would like to move to the Basic plan from the next billing cycle.\n\nCould you explain how the downgrade works? Will I lose access to any existing data or features immediately, or only after the current billing period ends?\n\nThanks,\nPriya"
+    },
+    {
+        "email_id": "E23",
+        "type": "Competitor / Retention Request",
+        "subject": "Thinking of moving to another platform",
+        "body": "Hello,\n\nWe've been using your platform for almost a year. Recently, we've noticed that another service is offering similar features at a lower price.\n\nTheir support team has also promised faster response times. Honestly, we're considering moving our business there when our current subscription expires.\n\nBefore making a decision, could you let us know whether you have any better pricing options for existing customers?\n\nRegards,\nMichael"
+    },
+    {
+        "email_id": "E24",
+        "type": "Login / Account Access",
+        "subject": "Unable to log in after changing my password",
+        "body": "Hi Support,\n\nI changed my password yesterday, and since then I haven't been able to access my account. It keeps showing \"Invalid credentials\" even though I'm entering the new password.\n\nI also tried resetting it again, but the same issue continues.\n\nPlease help me regain access.\n\nThanks,\nAnanya"
+    },
+    {
+        "email_id": "E25",
+        "type": "Feature Request",
+        "subject": "Option to export business enquiries",
+        "body": "Hello Team,\n\nWe receive a lot of enquiries through the platform. Currently, I have to open each enquiry individually and copy the information into a spreadsheet.\n\nIt would save us a lot of time if there were an option to export all enquiries into Excel or CSV format.\n\nIs this feature already available, or is it something you are planning to introduce?\n\nRegards,\nRobert"
+    },
+    {
+        "email_id": "E26",
+        "type": "Billing Dispute",
+        "subject": "Charged twice for the same subscription",
+        "body": "Hi,\n\nI checked my bank statement today and noticed two charges for the same subscription on the same date.\n\nI only have one active account and did not purchase any additional services. Could you please investigate why I was charged twice?\n\nI can share the transaction details privately if required.\n\nRegards,\nSneha"
+    },
+    {
+        "email_id": "E27",
+        "type": "Account Management",
+        "subject": "Need to change the registered email address",
+        "body": "Hello,\n\nThe email address currently linked to my account belongs to an employee who has left our company.\n\nI need to replace it with our new official business email address. Please let me know how to update the registered email without losing our existing account information.\n\nThank you,\nArjun"
+    },
+    {
+        "email_id": "E28",
+        "type": "Attachment Upload Issue",
+        "subject": "Documents are not uploading",
+        "body": "Hi Support Team,\n\nI'm trying to upload three documents to my business profile, but the upload process stops at around 80%.\n\nI've checked my internet connection and tried using another browser, but nothing changed.\n\nThe files are PDF documents and each one is under 5 MB.\n\nCould you check whether there is an issue with the upload feature?\n\nThanks,\nLaura"
+    },
+    {
+        "email_id": "E29",
+        "type": "Account Security",
+        "subject": "Login notification from an unknown device",
+        "body": "Hello,\n\nI received a login notification showing that someone accessed my account from a device I don't recognise.\n\nI was not using the platform at that time. I'm worried that someone might have accessed my account without permission.\n\nCan you help me secure it and check whether there has been any suspicious activity?\n\nRegards,\nVikram"
+    },
+    {
+        "email_id": "E30",
+        "type": "Cancellation / Renewal",
+        "subject": "Please stop my upcoming subscription renewal",
+        "body": "Hi,\n\nI don't want to continue my subscription after the current billing period. I can still access the account, but I couldn't find a clear option to turn off automatic renewal.\n\nPlease confirm whether you can disable the next renewal and whether I will continue to have access until my current plan expires.\n\nThanks,\nEmily"
+    },
+    {
+        "email_id": "E31",
+        "type": "Non-English / Billing Question",
+        "subject": "Pregunta sobre mi factura",
+        "body": "Hola,\n\nHe recibido mi última factura, pero el importe es diferente al que esperaba.\n\n¿Pueden revisar el cobro y explicarme por qué ha cambiado el precio de mi suscripción?\n\nGracias,\nCarlos"
+    },
+    {
+        "email_id": "E32",
+        "type": "Website Performance",
+        "subject": "Pages are taking too long to load",
+        "body": "Hello,\n\nOur team has noticed that the dashboard has become very slow over the last two days. Sometimes it takes more than 30 seconds to open a page.\n\nThe issue is happening for multiple team members, not just me. Other websites are working normally.\n\nCould you investigate this? It's affecting our daily work.\n\nRegards,\nThomas"
+    },
+    {
+        "email_id": "E33",
+        "type": "Data Export / Account Closure",
+        "subject": "Need a copy of my business data before closing",
+        "body": "Hi,\n\nWe're planning to stop using the platform at the end of this month. Before closing our account, we need a copy of all our business information, uploaded files and enquiry records.\n\nIs there an option to download everything together?\n\nPlease also let me know how long the export process usually takes.\n\nRegards,\nNeha"
+    },
+    {
+        "email_id": "E34",
+        "type": "Multiple Requests",
+        "subject": "Help with team access and invoice details",
+        "body": "Hello Support,\n\nI have two things I'd like help with.\n\nFirst, I need to add two new employees to our account and give them access to the dashboard.\n\nSecond, our finance department needs the invoice for last month's subscription. I couldn't find it in the billing section.\n\nCould you guide me through both requests?\n\nThanks,\nDavid"
+    },
+    {
+        "email_id": "E35",
+        "type": "Service Complaint",
+        "subject": "Still waiting for a response to my previous issue",
+        "body": "Hello,\n\nI contacted your support team four days ago about an issue with my account, but I haven't received any useful update yet.\n\nI understand that technical problems can take time to investigate, but not knowing what is happening is frustrating.\n\nCould someone please check my previous request and give me an update?\n\nRegards,\nFatima"
+    },
+    {
+        "email_id": "E36",
+        "type": "API / Integration",
+        "subject": "API requests are returning an error",
+        "body": "Hi Team,\n\nWe recently integrated your API with our internal application. Everything was working fine until this morning.\n\nNow, some requests are returning a 401 Unauthorized response, even though we haven't intentionally changed our integration.\n\nCould you help us understand whether this might be related to authentication or an API-side change?\n\nI can provide the request IDs and error responses.\n\nRegards,\nKevin"
+    },
+    {
+        "email_id": "E37",
+        "type": "Permission / Access Control",
+        "subject": "Team member can access more information than expected",
+        "body": "Hello,\n\nI created a limited-access account for one of our employees. However, they seem to be able to view settings that should only be available to administrators.\n\nI don't want to give every employee full access to the account.\n\nCould you explain how permissions work and help me check the current role settings?\n\nThanks,\nRohit"
+    },
+    {
+        "email_id": "E38",
+        "type": "Refund Follow-up",
+        "subject": "Any update on my refund request?",
+        "body": "Hi,\n\nI requested a refund two weeks ago and was told that the team would investigate it.\n\nI haven't received any confirmation since then. Could you please check the status?\n\nIf the refund has already been processed, please let me know when I should expect it in my bank account.\n\nRegards,\nOlivia"
+    },
+    {
+        "email_id": "E39",
+        "type": "Incorrect Business Information",
+        "subject": "Our company details are showing incorrectly",
+        "body": "Hello Support,\n\nI noticed that our company profile is displaying an old phone number and an incorrect business address.\n\nWe updated these details last week, but the changes are still not visible to visitors.\n\nCould you check whether the updates are pending approval or if something went wrong?\n\nRegards,\nSanjay"
+    },
+    {
+        "email_id": "E40",
+        "type": "Unclear / Incomplete Request",
+        "subject": "Please fix this immediately",
+        "body": "Hi,\n\nSomething is wrong with my account. It was working yesterday, but today everything looks different and I can't do what I normally do.\n\nI need this fixed as soon as possible.\n\nPlease contact me.\n\nThanks."
+    },
+    {
+        "email_id": "E41",
+        "type": "Attachment Reference / Missing Attachment",
+        "subject": "Please review the attached error report",
+        "body": "Hello Support Team,\n\nOur team has been experiencing an issue while creating business listings. I've attached a screenshot and an error report showing what happens when we submit the form.\n\nCould you please review the files and help us identify the problem?\n\nThanks,\nRavi"
+    },
+    {
+        "email_id": "E42",
+        "type": "Plan Upgrade",
+        "subject": "Can I upgrade without losing my current settings?",
+        "body": "Hello,\n\nWe're considering upgrading from the Basic plan to the Business plan because we need more users and additional storage.\n\nBefore upgrading, I'd like to know whether our existing users, settings and stored information will remain unchanged.\n\nAlso, will the new price apply immediately or from the next billing cycle?\n\nThanks,\nMeera"
+    },
+    {
+        "email_id": "E43",
+        "type": "Unsupported Feature Request",
+        "subject": "Can you build a custom mobile application for our company?",
+        "body": "Hi,\n\nWe currently use your platform for managing our business listings. We would like to have a completely customised Android and iOS application with our company branding, additional booking features and a separate customer loyalty system.\n\nCan your team develop this for us directly through our existing subscription?\n\nPlease let me know.\n\nRegards,\nPeter"
+    },
+    {
+        "email_id": "E44",
+        "type": "Very Short Technical Message",
+        "subject": "Not working",
+        "body": "Hi,\n\nDashboard blank. Tried twice. Still nothing.\n\nPlease help.\n\n- Sam"
+    },
+    {
+        "email_id": "E45",
+        "type": "Quoted Email Thread / Billing Follow-up",
+        "subject": "Re: Incorrect subscription charge",
+        "body": "Hello Support,\n\nI'm following up on the billing issue I reported earlier this week.\n\nYour previous response said:\n\n\"We have forwarded your billing query to our finance team. We will contact you once the review is complete.\"\n\nI checked my account again today, but the extra charge is still showing.\n\nPrevious message:\n\"I noticed an additional charge on my account that I don't recognise. Could you please investigate it?\"\n\nCould you let me know whether your finance team has found anything?\n\nRegards,\nAmit"
+    },
+    {
+        "email_id": "E46",
+        "type": "Refund Request / Disputed Payment",
+        "subject": "I want to dispute my recent subscription payment",
+        "body": "Hello Support,\n\nI paid ₹4,999 for the annual subscription last week, but I believe I was charged for the wrong plan.\n\nI intended to purchase the Basic plan, but my account shows the Professional plan.\n\nI have already checked my bank statement, and the payment was successfully deducted.\n\nCould you investigate the transaction and let me know whether the difference can be refunded?\n\nRegards,\nJessica"
+    },
+    {
+        "email_id": "E47",
+        "type": "Two Requests / Different Departments",
+        "subject": "Need help with invoice and website issue",
+        "body": "Hi Support,\n\nI need assistance with two separate things.\n\nOur latest invoice has the wrong company name. It should show \"Green Valley Solutions\" instead of my personal name.\n\nAlso, the website's contact form stopped sending enquiry notifications to our email address this morning.\n\nCould you help correct the invoice and investigate the notification issue?\n\nThanks,\nKarthik"
+    },
+    {
+        "email_id": "E48",
+        "type": "Angry Customer / Escalation",
+        "subject": "Three days without access to my account",
+        "body": "Hello,\n\nThis is becoming completely unacceptable. I've been locked out of my account for three days, and my team cannot complete its daily work.\n\nI've already explained the problem twice and provided the screenshots you requested. I still haven't received a working solution.\n\nI need this escalated to someone who can actually investigate the issue. Please give me a proper update instead of asking me to repeat everything.\n\nRegards,\nRebecca"
+    },
+    {
+        "email_id": "E49",
+        "type": "Service Availability / Outage",
+        "subject": "Unable to access the platform this morning",
+        "body": "Hello,\n\nOur entire team is unable to access the platform today. The login page loads, but after entering our details, it keeps redirecting us back to the same page.\n\nWe've tried different browsers and devices, and the issue is affecting everyone in our office.\n\nIs there a known outage or maintenance activity happening?\n\nWe have important work waiting, so an update would be appreciated.\n\nRegards,\nDivya"
+    },
+    {
+        "email_id": "E50",
+        "type": "Subject Without Body",
+        "subject": "Urgent: Please check my account renewal",
+        "body": ""
+    }
+]

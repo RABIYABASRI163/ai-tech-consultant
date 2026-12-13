@@ -1,0 +1,16 @@
+TASK 2 - REPLY DRAFTING EVALUATION
+========================================
+Total drafts: 50
+
+all_drafts_present: PASS
+no_empty_drafts: PASS
+documentation_retrieved: PASS
+sources_present: PASS
+no_emails_sent: PASS
+sensitive_emails_flagged: PASS
+
+Checks passed: 6/6
+Check pass rate: 100.00%
+
+Method: Deterministic workflow validation.
+Note: This checks completeness and safety, not factual reply quality.

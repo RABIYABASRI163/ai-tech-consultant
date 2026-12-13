@@ -1,0 +1,29 @@
+[
+    {
+        "email_id": "E01",
+        "category": "HOW_TO",
+        "action": "A",
+        "review_status": "APPROVED_NOT_SENT",
+        "reviewed_reply": "Hello,\n\nThank you for contacting support. We will review the relevant product documentation and help guide you through the requested process.\n\nRegards,\nSupport Team",
+        "reviewed_at": "2026-12-13T09:09:23.336074+00:00",
+        "sent": false
+    },
+    {
+        "email_id": "E02",
+        "category": "NEW_PROJECT",
+        "action": "E",
+        "review_status": "EDITED_APPROVED_NOT_SENT",
+        "reviewed_reply": "hello",
+        "reviewed_at": "2026-12-13T09:09:33.573134+00:00",
+        "sent": false
+    },
+    {
+        "email_id": "E03",
+        "category": "REFUND",
+        "action": "R",
+        "review_status": "REJECTED",
+        "reviewed_reply": null,
+        "reviewed_at": "2026-12-13T09:09:36.811498+00:00",
+        "sent": false
+    }
+]

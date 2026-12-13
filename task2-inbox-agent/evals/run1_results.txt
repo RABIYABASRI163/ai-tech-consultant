@@ -1,0 +1,6 @@
+TASK 2 - CLASSIFICATION EVALUATION
+Evaluation cases: 20
+Correct: 20
+Incorrect: 0
+Category accuracy: 100.0%
+Method: Local deterministic rule-based classifier
