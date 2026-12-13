@@ -1,4 +1,3 @@
-
 import json
 from pathlib import Path
 
@@ -40,30 +39,45 @@ matrix = np.array(
 
 # 4. Retrieve the five most relevant chunks
 def get_top_chunks(question):
-
-    # Convert the question into an embedding
     question_embedding = model.encode(
         [question],
         normalize_embeddings=True
     )[0]
 
-    # Calculate similarity scores
     scores = matrix @ question_embedding
-
-    # Find the five highest-scoring chunks
-    top_indices = np.argsort(-scores)[:5]
+    ranked_indices = np.argsort(-scores)
 
     results = []
+    seen_articles = set()
 
-    for index in top_indices:
+    for index in ranked_indices:
         chunk = chunks[ids[index]]
 
+        title = chunk["article_title"]
+        url = chunk.get("url", "")
+        content = chunk["text"].strip()
+
+        # Skip empty or link-only chunks
+        if not content or content.startswith("Link:"):
+            continue
+
+        # Avoid returning multiple chunks from the same article
+        article_key = url or title
+
+        if article_key in seen_articles:
+            continue
+
+        seen_articles.add(article_key)
+
         results.append({
-            "text": chunk["text"],
-            "article_title": chunk["article_title"],
-            "url": chunk.get("url", ""),
+            "text": content,
+            "article_title": title,
+            "url": url,
             "section": chunk.get("section", ""),
             "score": float(scores[index])
         })
+
+        if len(results) == 5:
+            break
 
     return results

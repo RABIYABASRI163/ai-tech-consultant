@@ -1,0 +1,62 @@
+Additional observation – Cloudflare search test
+
+Question: How do I connect Cloudflare?
+
+API status: 200 OK
+Results returned: 5
+
+Issue:
+The first retrieved chunk contains only a link line and does not
+provide an explanation. This is a chunk-quality issue.
+
+Expected improvement:
+Filter or deprioritize chunks that contain only links and improve
+retrieval of meaningful explanatory content.
+
+TASK 3 - KNOWLEDGE CHECKER INTEGRATION TEST
+
+Feature:
+Businesses can claim imported listings and add more relevant information.
+
+Result:
+PASS - Task 3 successfully connected to Task 1 Knowledge Brain API.
+
+Observations:
+1. Retrieved the relevant Claimable Business Listings article.
+2. Duplicate article filtering is working.
+3. Link-only chunks are removed.
+4. Five different articles are returned.
+5. Further relevance improvements may be needed.
+
+
+Status: Integration test passed.
+
+
+TASK 1 - KNOWLEDGE BRAIN RETRIEVAL EVALUATION
+
+Dataset: 20 evaluation questions
+Method: Semantic search using all-MiniLM-L6-v2 embeddings
+Ranking: Cosine similarity
+Filtering: Link-only chunks and duplicate articles removed
+
+Baseline:
+Hit@1: 6/20 (30%)
+Hit@5: 13/20 (65%)
+
+Latest evaluation:
+Hit@1: 11/20 (55%)
+Hit@5: 15/20 (75%)
+
+Improvement:
+Hit@1: +25 percentage points
+Hit@5: +10 percentage points
+
+Repeated evaluation:
+Run 2 and Run 3 produced identical results.
+
+Limitations:
+Five questions did not retrieve the expected article within
+the top five results. Further improvements to chunking,
+query matching, and retrieval ranking are needed.
+
+Status: Retrieval improvement verified.
