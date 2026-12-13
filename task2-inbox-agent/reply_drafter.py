@@ -80,7 +80,7 @@ def retrieve_documentation(question):
     try:
         response = requests.post(
             KNOWLEDGE_API,
-            json={"question": question},
+            json={"query": question},
             timeout=30
         )
 
